@@ -1,0 +1,412 @@
+[
+  {
+    "id": "QMOA-001",
+    "title": "Five parties with one variable local dimension",
+    "parties": "5",
+    "strength": "2",
+    "status": "Scoped candidate / overlap",
+    "formula": "(m,q,q,q,q)",
+    "summary": "For integers m,q ≥ 2, existence holds iff q ≥ 3 and 2 ≤ m ≤ q², or q = 2 and m ∈ {2,4}. For q ≥ 3 the four-party m = 1 counterpart also exists. Equimodular states are available.",
+    "proof": "proofs/QMOA-001.md"
+  },
+  {
+    "id": "QMOA-002",
+    "title": "Five local dimensions that are powers of a common integer",
+    "parties": "5",
+    "strength": "2",
+    "status": "Scoped candidate / overlap",
+    "formula": "(q^e₁,…,q^e₅)",
+    "summary": "With q ≥ 2 and 1 ≤ e₁ ≤ … ≤ e₅, existence holds iff e₄ + e₅ ≤ e₁ + e₂ + e₃; equimodular realizations are available.",
+    "proof": "proofs/QMOA-002.md"
+  },
+  {
+    "id": "QMOA-003",
+    "title": "Five parties with three equal local dimensions",
+    "parties": "5",
+    "strength": "2",
+    "status": "Scoped candidate / overlap",
+    "formula": "(a,b,q,q,q)",
+    "summary": "For 2 ≤ a ≤ b ≤ q, any of q = bt with 1 ≤ t ≤ a, (b,q) = (2g,3g) with g ≥ 2, or q dividing ab is sufficient. Equimodular realizations are available.",
+    "proof": "proofs/QMOA-003.md"
+  },
+  {
+    "id": "QMOA-004",
+    "title": "Five-party common-factor construction",
+    "parties": "5",
+    "strength": "2",
+    "status": "Scoped candidate / overlap",
+    "formula": "(a,ahb,ahq,ahq,ahq)",
+    "summary": "For 2 ≤ a ≤ b ≤ q, g = gcd(b,q), and positive h, the condition b² + q² − abq ≤ g² is sufficient.",
+    "proof": "proofs/QMOA-004.md"
+  },
+  {
+    "id": "QMOA-005",
+    "title": "Five-party construction with first dimension two",
+    "parties": "5",
+    "strength": "2",
+    "status": "Scoped candidate / overlap",
+    "formula": "(2,ns,(n+1)s,(n+1)s,(n+1)s)",
+    "summary": "Exists for all integers n,s ≥ 2.",
+    "proof": "proofs/QMOA-005.md"
+  },
+  {
+    "id": "QMOA-006",
+    "title": "Two sufficient conditions involving common factors",
+    "parties": "5",
+    "strength": "2",
+    "status": "Scoped candidate / overlap",
+    "formula": "(h,gu,gv,gv,gv); (a,ag,vg,vg,vg)",
+    "summary": "Two sufficient common-factor constructions, subject to the auxiliary bound K(g), quotient–remainder conditions and, where required, orthogonal Latin squares. Consult the exact hypotheses.",
+    "proof": "proofs/QMOA-006.md"
+  },
+  {
+    "id": "QMOA-007",
+    "title": "Five-party construction with a larger common factor",
+    "parties": "5",
+    "strength": "2",
+    "status": "Scoped candidate / overlap",
+    "formula": "(a,b,q,q,q)",
+    "summary": "Write g = gcd(b,q), u = b/g, v = q/g. For 2 ≤ a ≤ b ≤ q, v = 1 or 2 suffices. For v ≥ 3 require u²+v²−auv ≤ 1, g ≥ a² and an index-one OA(g²,5,g,2).",
+    "proof": "proofs/QMOA-007.md"
+  },
+  {
+    "id": "QMOA-008",
+    "title": "Five-party local-dimension product construction",
+    "parties": "5",
+    "strength": "2",
+    "status": "Scoped candidate / overlap",
+    "formula": "(m,Qx,Qy,Qz,Qxyz)",
+    "summary": "For Q ≥ 2, 1 ≤ x ≤ y ≤ z and m ≥ 2, z² ≤ m ≤ Q² is necessary. Sufficiency additionally depends on K(Q), z = 1 or the special Q = 2 cases; see the theorem.",
+    "proof": "proofs/QMOA-008.md"
+  },
+  {
+    "id": "QMOA-009",
+    "title": "Product constructions from orthogonal arrays",
+    "parties": "5",
+    "strength": "2",
+    "status": "Scoped candidate / overlap",
+    "formula": "(a,g,ug,uxg,u²yg)",
+    "summary": "A necessary lower bound is a ≥ u²xy. The theorem gives sufficient OA-based and square-factor cases with additional hypotheses.",
+    "proof": "proofs/QMOA-009.md"
+  },
+  {
+    "id": "QMOA-010",
+    "title": "Five-party construction with two dimension multipliers",
+    "parties": "5",
+    "strength": "2",
+    "status": "Scoped candidate / overlap",
+    "formula": "(m,Q,Q,sQ,tQ)",
+    "summary": "For 2 ≤ s ≤ t, st ≤ m ≤ sQ²/t is necessary. It is sufficient under stated divisibility and parity conditions; a separate square-factor reduction uses K(Q/h).",
+    "proof": "proofs/QMOA-010.md"
+  },
+  {
+    "id": "QMOA-011",
+    "title": "Five-party common-factor criterion",
+    "parties": "5",
+    "strength": "2",
+    "status": "Scoped candidate / overlap",
+    "formula": "(a,b,c,d,e)",
+    "summary": "A common-factor certificate based on gcds of the dimensions and iterative factor extraction. In particular, a,b,c dividing both d,e and abc ≥ de suffices under the ordered-dimension hypotheses.",
+    "proof": "proofs/QMOA-011.md"
+  },
+  {
+    "id": "QMOA-012",
+    "title": "Five-party corollary with common base dimension",
+    "parties": "5",
+    "strength": "2",
+    "status": "Internal corollary",
+    "formula": "(Q,Q,Q,Qs,Qt)",
+    "summary": "For Q ≥ 2 and 1 ≤ s ≤ t, existence holds iff st ≤ Q.",
+    "proof": "proofs/QMOA-012.md"
+  },
+  {
+    "id": "QMOA-013",
+    "title": "Five-party orthogonal-projection construction",
+    "parties": "5",
+    "strength": "2",
+    "status": "Scoped candidate / overlap",
+    "formula": "(m,Q,Q,sQ,tQ)",
+    "summary": "Orthogonal projection at the first subsystem gives explicit dimensions m from the theorem's integer constraints. In particular, for 2 ≤ s ≤ t with t dividing Q, the upper endpoint m = sQ²/t exists.",
+    "proof": "proofs/QMOA-013.md"
+  },
+  {
+    "id": "QMOA-014",
+    "title": "Five-party orthogonal projection with divisibility conditions",
+    "parties": "5",
+    "strength": "2",
+    "status": "Scoped candidate / overlap",
+    "formula": "(m,Q,Q,sQ,tQ)",
+    "summary": "Projection from m = sQ²/t yields further dimensions subject to the stated divisibility, batch and parity conditions; the source gives exact endpoints.",
+    "proof": "proofs/QMOA-014.md"
+  },
+  {
+    "id": "QMOA-015",
+    "title": "Five-party parameters involving dimensions 12 or 18",
+    "parties": "5",
+    "strength": "2",
+    "status": "Parameter summary",
+    "formula": "(m,Q,Q,2Q,3Q)",
+    "summary": "At Q = 12 and 18, the source lists 41 and 89 parameter choices, respectively. This is a parameter summary, not an independent novelty count.",
+    "proof": "proofs/QMOA-015.md"
+  },
+  {
+    "id": "QMOA-016",
+    "title": "Four special five-party dimension tuples",
+    "parties": "5",
+    "strength": "2",
+    "status": "Scoped candidate / overlap",
+    "formula": "(2,3,4,4,4); (3,6,8,8,8); (2,3,3,3,6); (2,8,9,12,12)",
+    "summary": "Four specific dimension tuples with recorded constructions.",
+    "proof": "proofs/QMOA-016.md"
+  },
+  {
+    "id": "QMOA-017",
+    "title": "Five parties with dimensions (3,3,4,4,4)",
+    "parties": "5",
+    "strength": "2",
+    "status": "Priority pending",
+    "formula": "(3,3,4,4,4)",
+    "summary": "A specific five-party existence result. Priority remains pending.",
+    "proof": "proofs/QMOA-017.md"
+  },
+  {
+    "id": "QMOA-018",
+    "title": "Two tensor-product families of five-party parameters",
+    "parties": "5",
+    "strength": "2",
+    "status": "Internal corollary",
+    "formula": "(2s,2gs,3gm,3gs,3gs); (2s,3s,4m,4s,4s)",
+    "summary": "Both families exist if s ≥ 3 and 1 ≤ m ≤ s², or s = 2 and m ∈ {2,4}; g ≥ 2 in the first family.",
+    "proof": "proofs/QMOA-018.md"
+  },
+  {
+    "id": "QMOA-019",
+    "title": "Five parties with dimensions (2,8s,9s,12s,12s)",
+    "parties": "5",
+    "strength": "2",
+    "status": "Scoped candidate / overlap",
+    "formula": "(2,8s,9s,12s,12s)",
+    "summary": "Ordinary existence for every integer s ≥ 1.",
+    "proof": "proofs/QMOA-019.md"
+  },
+  {
+    "id": "QMOA-020",
+    "title": "Five parties with dimensions (2,s,s,s,2s) and (2,6s,6s,8s,9s)",
+    "parties": "5",
+    "strength": "2",
+    "status": "Scoped candidate / overlap",
+    "formula": "(2,s,s,s,2s); (2,6s,6s,8s,9s)",
+    "summary": "Ordinary existence in both families for every integer s ≥ 2.",
+    "proof": "proofs/QMOA-020.md"
+  },
+  {
+    "id": "QMOA-021",
+    "title": "Five parties with dimensions (2,q−1,q,q,q)",
+    "parties": "5",
+    "strength": "2",
+    "status": "Scoped candidate / overlap",
+    "formula": "(2,q−1,q,q,q)",
+    "summary": "For q ≥ 4, sufficient branches are q ∈ {4,27,33}; 4 divides q and q ≥ 12; odd composite q ≥ 39 with q ≠ 49; or q = hm with h even, m ≥ 3 odd, and three mutually orthogonal Latin squares of order h.",
+    "proof": "proofs/QMOA-021.md"
+  },
+  {
+    "id": "QMOA-022",
+    "title": "General strength-two classification with one variable initial dimension",
+    "parties": "General",
+    "strength": "2",
+    "status": "Scoped candidate / overlap",
+    "formula": "(m,q^[n])",
+    "summary": "For n ≥ 5, q ≥ 2, and either q ≥ 3 or n even, strength-two existence holds iff 2 ≤ m ≤ q^(n−2), for every positive row count R.",
+    "proof": "proofs/QMOA-022.md"
+  },
+  {
+    "id": "QMOA-023",
+    "title": "Strength-two construction with an odd number of qubit subsystems",
+    "parties": "General",
+    "strength": "2",
+    "status": "Scoped candidate / overlap",
+    "formula": "(m,2^[n])",
+    "summary": "For odd n ≥ 5, all 2 ≤ m ≤ Lₙ exist, where L₅ = 6, L₇ = 24, L₉ = 100, and Lₙ = 13·2^(n−6) for n ≥ 11. The bound is exact for n = 5.",
+    "proof": "proofs/QMOA-023.md"
+  },
+  {
+    "id": "QMOA-024",
+    "title": "Six-party results with dimensions (a,b,q,q,q,q)",
+    "parties": "6",
+    "strength": "2",
+    "status": "Scoped candidate / overlap",
+    "formula": "(a,b,q,q,q,q)",
+    "summary": "For 2 ≤ a ≤ b, sufficient if ab ≤ q², or q ≥ 3, q ≢ 2 mod 4 and b ≤ q². For a = 2, further results include exact b ≤ 2q² under the stated square-factor hypothesis and b ≤ (3q²−q)/2 for odd q ≥ 3.",
+    "proof": "proofs/QMOA-024.md"
+  },
+  {
+    "id": "QMOA-025",
+    "title": "Seven-party strength-two classification with dimensions (m,d,d,q,q,q,q)",
+    "parties": "7",
+    "strength": "2",
+    "status": "Scoped candidate / overlap",
+    "formula": "(m,d,d,q,q,q,q)",
+    "summary": "For q ≥ 3, q ≢ 2 mod 4, 2 ≤ d ≤ q and R ≥ 1, existence holds iff 2 ≤ m ≤ d²q².",
+    "proof": "proofs/QMOA-025.md"
+  },
+  {
+    "id": "QMOA-026",
+    "title": "General dimension construction using linear codes",
+    "parties": "General",
+    "strength": "k",
+    "status": "Scoped candidate / overlap",
+    "formula": "(m,d₁,…,dₙ)",
+    "summary": "Layered prime-power exponent and coprime-polynomial conditions yield a bound K on the first dimension. The source characterizes when the upper bound is exact.",
+    "proof": "proofs/QMOA-026.md"
+  },
+  {
+    "id": "QMOA-027",
+    "title": "Local dimensions for maximal strength in an odd number of parties",
+    "parties": "General",
+    "strength": "k",
+    "status": "Scoped candidate / overlap",
+    "formula": "(m,q^[2k])",
+    "summary": "For k ≥ 2, factor q into maximal prime powers qλ. If each satisfies qλ ≥ 2k−1 or is odd with k ≤ qλ−1, existence holds iff 2 ≤ m ≤ q² for all R ≥ 1.",
+    "proof": "proofs/QMOA-027.md"
+  },
+  {
+    "id": "QMOA-028",
+    "title": "Local dimensions with common prime-power factors",
+    "parties": "General",
+    "strength": "k",
+    "status": "Scoped candidate / overlap",
+    "formula": "(m,d₁,…,dₙ)",
+    "summary": "Overlapping prime-power subsystems and two Hamming-distance labeling maps give sufficient bounds gM ≤ m ≤ gB. The exact layer and disjoint-translate requirements are in the source.",
+    "proof": "proofs/QMOA-028.md"
+  },
+  {
+    "id": "QMOA-029",
+    "title": "Sufficient conditions for long arrays",
+    "parties": "General",
+    "strength": "k",
+    "status": "Scoped candidate / overlap",
+    "formula": "(m,d₁,…,dₙ)",
+    "summary": "For an active set of size 2k+ν, ν ≥ 1, prime-power r ≥ max(n,s₁,…,sₙ) and prime q ≥ r^k+r^(k−1), the stated dimension family exists for 2 ≤ m ≤ q^(ν+1) floor(q/r^(k−1)).",
+    "proof": "proofs/QMOA-029.md"
+  },
+  {
+    "id": "QMOA-030",
+    "title": "General heterogeneous strength-two construction",
+    "parties": "General",
+    "strength": "2",
+    "status": "Scoped candidate / overlap",
+    "formula": "(a₁,…,aℓ,q,q,q,qh)",
+    "summary": "With h = product of aᵢ ≥ 2, the strength-two construction holds if q ≥ max aᵢ² for positive R.",
+    "proof": "proofs/QMOA-030.md"
+  },
+  {
+    "id": "QMOA-031",
+    "title": "Exact existence criterion for odd-party arrays with multiple auxiliary dimensions",
+    "parties": "General",
+    "strength": "k",
+    "status": "Scoped candidate / overlap",
+    "formula": "(m,Q^[k],Qs₁,…,Qsₖ)",
+    "summary": "Set M = product of sᵢ, s = min sᵢ. Under all three divisibility, prime-power and size hypotheses of QMOA-031, the exact range is M ≤ m ≤ Q²s²/M.",
+    "proof": "proofs/QMOA-031.md"
+  },
+  {
+    "id": "QMOA-032",
+    "title": "Reduced sufficient threshold for the general construction",
+    "parties": "General",
+    "strength": "k",
+    "status": "Scoped candidate / overlap",
+    "formula": "(m,Q^[k],Qs₁,…,Qsₖ)",
+    "summary": "Under s dividing every sᵢ and the three reduced-threshold hypotheses in QMOA-032, the exact range is M ≤ m ≤ Q²s²/M. M and s are as in QMOA-031.",
+    "proof": "proofs/QMOA-032.md"
+  },
+  {
+    "id": "QMOA-033",
+    "title": "Prime-power auxiliary-dimension corollary",
+    "parties": "General",
+    "strength": "k",
+    "status": "Internal corollary",
+    "formula": "(m,Q^[k],Qs₁,…,Qsₖ)",
+    "summary": "Prime-power auxiliary factors sᵢ = p^aᵢ yield the same exact interval under the explicit p=2 or odd-p thresholds of the source. Internal corollary.",
+    "proof": "proofs/QMOA-033.md"
+  },
+  {
+    "id": "QMOA-034",
+    "title": "Exact seven-party strength-three classification",
+    "parties": "7",
+    "strength": "3",
+    "status": "Scoped candidate / overlap",
+    "formula": "(m,4q,4q,4q,8q,8q,8q)",
+    "summary": "For every integer q ≥ 4 with v₃(q) ≠ 1 and every positive row count R, existence holds iff 8 ≤ m ≤ 8q². At q = 4 all 121 admissible values m = 8,…,128 are covered, superseding the earlier 93-value subset.",
+    "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/main/qmoa-dec23-strength3.md"
+  },
+  {
+    "id": "QMOA-035",
+    "title": "Five-party construction with an auxiliary integer factor",
+    "parties": "5",
+    "strength": "2",
+    "status": "Scoped candidate / overlap",
+    "formula": "(m,aQt,Qs,Qu,QS)",
+    "summary": "With s = a²h and S = tsu, a³h² ≤ m ≤ aK(Q) and a dividing m are sufficient under the source's hypotheses. A square-factor branch relaxes divisibility.",
+    "proof": "proofs/QMOA-035.md"
+  },
+  {
+    "id": "QMOA-036",
+    "title": "Seven-party strength three: six four-dimensional parties",
+    "parties": "7",
+    "strength": "3",
+    "status": "Scoped candidate / overlap",
+    "formula": "(m,4,4,4,4,4,4)",
+    "summary": "All integers 2 ≤ m ≤ 16 exist at strength three for each positive R.",
+    "proof": "proofs/QMOA-036.md"
+  },
+  {
+    "id": "QMOA-037",
+    "title": "Seven-party strength three: six parties of dimension six or ten",
+    "parties": "7",
+    "strength": "3",
+    "status": "Scoped candidate / overlap",
+    "formula": "(m,q,q,q,q,q,q)",
+    "summary": "At strength three, q = 6 allows m ∈ {2,…,24} ∪ {27}; q = 10 allows 2 ≤ m ≤ 65. These are ordinary existence results for any positive R.",
+    "proof": "proofs/QMOA-037.md"
+  },
+  {
+    "id": "QMOA-038",
+    "title": "Conditional strength-three extension by a factor of six",
+    "parties": "7",
+    "strength": "3",
+    "status": "Internal corollary",
+    "formula": "(m,6s,6s,6s,6s,6s,6s)",
+    "summary": "Conditional on the specified common equimodular six-party three-uniform states and cross-trace hypothesis, 2 ≤ m ≤ 23s² or m = 3h, 1 ≤ h ≤ 9s², yields strength-three existence.",
+    "proof": "proofs/QMOA-038.md"
+  },
+  {
+    "id": "QMOA-039",
+    "title": "Strength-three extension to composite dimensions with factor four",
+    "parties": "7",
+    "strength": "3",
+    "status": "Internal corollary",
+    "formula": "(m,q,q,q,q,q,q)",
+    "summary": "For q = 4u with odd u > 1 and every maximal prime-power factor of u at least 5, strength-three existence holds iff 2 ≤ m ≤ q². Internal tensor-product corollary.",
+    "proof": "proofs/QMOA-039.md"
+  },
+  {
+    "id": "QMOA-040",
+    "title": "Seven-party strength-three ternary-factor extension",
+    "parties": "7",
+    "strength": "3",
+    "status": "Scoped candidate / overlap",
+    "formula": "(m,4q,4q,4q,8q,8q,8q)",
+    "summary": "For q = 3t, t ≥ 4 and 3 ∤ t, existence holds for 8 ≤ m ≤ 8q²−204 or 72 ≤ m ≤ 8q² with 9 | m; the explicit finite sumset adds further upper-end values. At most 111 admissible values per q remain undecided by these constructions.",
+    "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/main/qmoa-dec23-strength3.md"
+  },
+  {
+    "id": "QMOA-041",
+    "title": "Seven-party strength-three constructions at q = 6",
+    "parties": "7",
+    "strength": "3",
+    "status": "Scoped candidate / overlap",
+    "formula": "(m,24,24,24,48,48,48)",
+    "summary": "Existence for m = 8(a+3b+9c), a,b,c nonnegative integers with 1 ≤ a+b+c ≤ 4 (26 distinct values). Sufficient conditions only.",
+    "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/main/qmoa-dec23-strength3.md"
+  }
+]

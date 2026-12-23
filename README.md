@@ -1,6 +1,6 @@
 # Quantum Mixed Orthogonal Arrays: Existence Results
 
-**gexi · Version 1.1.0 · 23 December 2026**
+**gexi · Living register · 23 December 2026** (frozen research archive V1.1.0)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25553970.svg)](https://doi.org/10.5281/zenodo.25553970) · [All versions (concept DOI)](https://doi.org/10.5281/zenodo.25553969) · [ORCID](https://orcid.org/0009-0009-3316-5622)
 
@@ -10,6 +10,14 @@
 
 An existence-results archive for heterogeneous quantum mixed orthogonal arrays (QMOAs), using the double-sum definition of Pang, Zhang and Zhang. It records theorem statements, mathematical proofs, computational certificates and scoped comparisons with the literature. The AME existence archive, comprehensive quantum-combinatorial archive and separate literature survey are not duplicated here.
 
+## Latest research increment — 23 December 2026
+
+**[Seven-party strength-three classification and certificates](qmoa-dec23-strength3.md)** · [Live register](results-live.json)
+
+- QMOA-034 now covers every admissible integer m for q ≥ 4, v₃(q) ≠ 1, with 8 ≤ m ≤ 8q². At q=4: 121/121, replacing the earlier 93/121 subset.
+- QMOA-040 and QMOA-041 supply sufficient ternary-factor constructions including 26 values at q=6. They do not settle every q with v₃(q)=1.
+- 41 living ordinary records and 5 separate strengthened records; these are not independent new theorems. The 39 archived records and V1.1.0 DOI remain frozen.
+
 ## Research highlights
 - Exact ordinary existence criteria and explicit constructions for five-party heterogeneous local dimensions, including (3,3,4,4,4), (2,8s,9s,12s,12s) for s≥1, and (2,6s,6s,8s,9s) for s≥2.
 - Strength-two constructions in six and seven parties, plus general odd-party existence criteria with multiple auxiliary dimensions (QMOA-031 and QMOA-032). The exact conditions and threshold formulas are in the proof notes.
@@ -17,7 +25,7 @@ An existence-results archive for heterogeneous quantum mixed orthogonal arrays (
 - Five separately recorded strengthened results on full-support equimodular states, orthogonal rows and complete bases. These do not constitute five extra ordinary existence families.
 
 ## Scope and evidence
-The ordinary register contains 39 records: 32 partially overlapping results, five internal corollaries, one parameter summary and one priority-pending record. These are not 39 independent new theorems. Literature-derived ranges and internal overlaps are credited; a construction-specific obstruction does not prove global novelty or nonexistence. Proof status and literature coverage are kept separate in the [registry](results.json) and [audit](theorem-audit.csv). Some proof checks remain incomplete; no formal proof-assistant verification or external peer review is claimed.
+The frozen ordinary register contains 39 records: 32 partially overlapping results, five internal corollaries, one parameter summary and one priority-pending record. These are not 39 independent new theorems. Literature-derived ranges and internal overlaps are credited; a construction-specific obstruction does not prove global novelty or nonexistence. Proof status and literature coverage are kept separate in the [registry](results.json) and [audit](theorem-audit.csv). Some proof checks remain incomplete; no formal proof-assistant verification or external peer review is claimed.
 
 The archive uses the [Pang double-sum definition](https://doi.org/10.1587/transfun.2020EAL2007); for ordinary results it does not impose row orthogonality or rowwise uniformity. See [definition and equivalence](definition.md). The preserved source theorem statements and proof notes are in Chinese with mathematical LaTeX, so the proofs are not altered by translation. No complete paper PDF or TeX manuscript is included.
 
@@ -58,12 +66,14 @@ The archive uses the [Pang double-sum definition](https://doi.org/10.1587/transf
 | [QMOA-031](proofs/QMOA-031.md) | Exact existence criterion for odd-party arrays with multiple auxiliary dimensions | General | general k | Partial overlap / scoped candidate |
 | [QMOA-032](proofs/QMOA-032.md) | Reduced sufficient threshold for the general construction | General | general k | Partial overlap / scoped candidate |
 | [QMOA-033](proofs/QMOA-033.md) | Prime-power auxiliary-dimension corollary | General | general k | Internal corollary |
-| [QMOA-034](proofs/QMOA-034.md) | Seven-party strength-three family with 93 parameters at Q=16 | General | 3 | Partial overlap / scoped candidate |
+| [QMOA-034](qmoa-dec23-strength3.md) | Exact seven-party strength-three classification; 121 values at q=4 | 7 parties | 3 | Scoped candidate / overlap (live; [archived subset](https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-034.md)) |
 | [QMOA-035](proofs/QMOA-035.md) | Five-party construction with an auxiliary integer factor | 5 parties | 2 | Partial overlap / scoped candidate |
 | [QMOA-036](proofs/QMOA-036.md) | Seven-party strength three: six four-dimensional parties | 7 parties | 3 | Partial overlap / scoped candidate |
 | [QMOA-037](proofs/QMOA-037.md) | Seven-party strength three: six parties of dimension six or ten | 7 parties | 3 | Partial overlap / scoped candidate |
 | [QMOA-038](proofs/QMOA-038.md) | Conditional strength-three extension by a factor of six | 7 parties | 3 | Internal corollary |
 | [QMOA-039](proofs/QMOA-039.md) | Strength-three extension to composite dimensions with factor four | 7 parties | 3 | Internal corollary |
+| [QMOA-040](qmoa-dec23-strength3.md) | Ternary-factor sufficient range | 7 parties | 3 | Scoped candidate / overlap (live) |
+| [QMOA-041](qmoa-dec23-strength3.md) | 26 values at q=6 | 7 parties | 3 | Scoped candidate / overlap (live) |
 
 ## Strengthened results
 

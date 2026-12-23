@@ -1,0 +1,4 @@
+4 3559 16 36 all checks passed
+8 2632 15 36 all checks passed
+ternary and integer checks passed
+literature comparison graph witnesses passed
