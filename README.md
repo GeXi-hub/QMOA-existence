@@ -4,6 +4,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25553970.svg)](https://doi.org/10.5281/zenodo.25553970) · [All versions (concept DOI)](https://doi.org/10.5281/zenodo.25553969) · [ORCID](https://orcid.org/0009-0009-3316-5622)
 
+**[Explore the interactive QMOA Existence Atlas](https://gexi-hub.github.io/QMOA-existence/)** · Search by subsystem count, strength and attribution; browse the seven-party parameter map.
+
 **[Download the complete versioned archive](https://github.com/GeXi-hub/QMOA-existence/releases/tag/v1.1.0)** · 126 files · SHA-256: `a8847a4bfaca0fccce1dac79649667c426de975071df4bf453ee3a3fc25af2cc`
 
 An existence-results archive for heterogeneous quantum mixed orthogonal arrays (QMOAs), using the double-sum definition of Pang, Zhang and Zhang. It records theorem statements, mathematical proofs, computational certificates and scoped comparisons with the literature. The AME existence archive, comprehensive quantum-combinatorial archive and separate literature survey are not duplicated here.
@@ -72,7 +74,7 @@ See [five strengthened records](seven-strengthened.md), [machine-readable regist
 - [Core candidates and coverage boundaries](core-candidates-v110.md)
 - [Latest audit](audit-v110.md), [foundation checks](verification-v110.txt) and [references](references.md).
 - [Integrity-check script](verify_registry.py). The exact finite checks accompany their original proof notes; registry checks do not verify general proofs.
-- [Original interactive atlas preview](index.html) (Chinese mathematical records; MathJax requires network access).
+- [Original V1.1.0 atlas preview](https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/index.html) (archived source, Chinese mathematical records).
 
 Original code: [MIT](LICENSE-CODE); original proof notes and data: [CC BY 4.0](LICENSE-RESULTS.md). Third-party rights are retained. See [citation metadata](CITATION.cff).
 
