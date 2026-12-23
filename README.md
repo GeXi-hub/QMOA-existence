@@ -1,0 +1,75 @@
+# Quantum Mixed Orthogonal Arrays: Existence Results
+
+**gexi · Version 1.1.0 · 23 December 2026**
+
+An existence-results archive for heterogeneous quantum mixed orthogonal arrays (QMOAs), using the double-sum definition of Pang, Zhang and Zhang. It records theorem statements, mathematical proofs, computational certificates and scoped comparisons with the literature. The AME existence archive, comprehensive quantum-combinatorial archive and separate literature survey are not duplicated here.
+
+## Research highlights
+- Exact ordinary existence criteria and explicit constructions for five-party heterogeneous local dimensions, including (3,3,4,4,4), (2,8s,9s,12s,12s) for s≥1, and (2,6s,6s,8s,9s) for s≥2.
+- Strength-two constructions in six and seven parties, plus general odd-party existence criteria with multiple auxiliary dimensions (QMOA-031 and QMOA-032). The exact conditions and threshold formulas are in the proof notes.
+- Seven-party strength-three constructions with local dimensions (m,q,q,q,q,q,q), notably the q=4,6,10 cases in QMOA-036 and QMOA-037.
+- Five separately recorded strengthened results on full-support equimodular states, orthogonal rows and complete bases. These do not constitute five extra ordinary existence families.
+
+## Scope and evidence
+The ordinary register contains 39 records: 32 partially overlapping results, five internal corollaries, one parameter summary and one priority-pending record. These are not 39 independent new theorems. Literature-derived ranges and internal overlaps are credited; a construction-specific obstruction does not prove global novelty or nonexistence. Proof status and literature coverage are kept separate in the [registry](results.json) and [audit](theorem-audit.csv). Some proof checks remain incomplete; no formal proof-assistant verification or external peer review is claimed.
+
+The archive uses the [Pang double-sum definition](https://doi.org/10.1587/transfun.2020EAL2007); for ordinary results it does not impose row orthogonality or rowwise uniformity. See [definition and equivalence](definition.md). The preserved source theorem statements and proof notes are in Chinese with mathematical LaTeX, so the proofs are not altered by translation. No complete paper PDF or TeX manuscript is included.
+
+## Ordinary existence register
+
+| Record | Subject | Parties | Strength | Attribution status |
+|---|---|---|---|---|
+| [QMOA-001](proofs/QMOA-001.md) | Five parties with one variable local dimension | 5 parties | 2 | Partial overlap / scoped candidate |
+| [QMOA-002](proofs/QMOA-002.md) | Five local dimensions that are powers of a common integer | 5 parties | 2 | Partial overlap / scoped candidate |
+| [QMOA-003](proofs/QMOA-003.md) | Five parties with three equal local dimensions | 5 parties | 2 | Partial overlap / scoped candidate |
+| [QMOA-004](proofs/QMOA-004.md) | Five-party common-factor construction | 5 parties | 2 | Partial overlap / scoped candidate |
+| [QMOA-005](proofs/QMOA-005.md) | Five-party construction with first dimension two | 5 parties | 2 | Partial overlap / scoped candidate |
+| [QMOA-006](proofs/QMOA-006.md) | Two sufficient conditions involving common factors | 5 parties | 2 | Partial overlap / scoped candidate |
+| [QMOA-007](proofs/QMOA-007.md) | Five-party construction with a larger common factor | 5 parties | 2 | Partial overlap / scoped candidate |
+| [QMOA-008](proofs/QMOA-008.md) | Five-party local-dimension product construction | 5 parties | 2 | Partial overlap / scoped candidate |
+| [QMOA-009](proofs/QMOA-009.md) | Product constructions from orthogonal arrays | 5 parties | 2 | Partial overlap / scoped candidate |
+| [QMOA-010](proofs/QMOA-010.md) | Five-party construction with two dimension multipliers | 5 parties | 2 | Partial overlap / scoped candidate |
+| [QMOA-011](proofs/QMOA-011.md) | Five-party common-factor criterion | 5 parties | 2 | Partial overlap / scoped candidate |
+| [QMOA-012](proofs/QMOA-012.md) | Five-party corollary with common base dimension | 5 parties | 2 | Internal corollary |
+| [QMOA-013](proofs/QMOA-013.md) | Five-party orthogonal-projection construction | 5 parties | 2 | Partial overlap / scoped candidate |
+| [QMOA-014](proofs/QMOA-014.md) | Five-party orthogonal projection with divisibility conditions | 5 parties | 2 | Partial overlap / scoped candidate |
+| [QMOA-015](proofs/QMOA-015.md) | Five-party parameters involving dimensions 12 or 18 | 5 parties | 2 | Parameter summary |
+| [QMOA-016](proofs/QMOA-016.md) | Four special five-party dimension tuples | 5 parties | 2 | Partial overlap / scoped candidate |
+| [QMOA-017](proofs/QMOA-017.md) | Five parties with dimensions (3,3,4,4,4) | 5 parties | 2 | Priority pending |
+| [QMOA-018](proofs/QMOA-018.md) | Two tensor-product families of five-party parameters | 5 parties | 2 | Internal corollary |
+| [QMOA-019](proofs/QMOA-019.md) | Five parties with dimensions (2,8s,9s,12s,12s) | 5 parties | 2 | Partial overlap / scoped candidate |
+| [QMOA-020](proofs/QMOA-020.md) | Five parties with dimensions (2,s,s,s,2s) and (2,6s,6s,8s,9s) | 5 parties | 2 | Partial overlap / scoped candidate |
+| [QMOA-021](proofs/QMOA-021.md) | Five parties with dimensions (2,q−1,q,q,q) | 5 parties | 2 | Partial overlap / scoped candidate |
+| [QMOA-022](proofs/QMOA-022.md) | General strength-two classification with one variable initial dimension | General | 2 | Partial overlap / scoped candidate |
+| [QMOA-023](proofs/QMOA-023.md) | Strength-two construction with an odd number of qubit subsystems | General | 2 | Partial overlap / scoped candidate |
+| [QMOA-024](proofs/QMOA-024.md) | Six-party results with dimensions (a,b,q,q,q,q) | 6 parties | 2 | Partial overlap / scoped candidate |
+| [QMOA-025](proofs/QMOA-025.md) | Seven-party strength-two classification with dimensions (m,d,d,q,q,q,q) | 7 parties | 2 | Partial overlap / scoped candidate |
+| [QMOA-026](proofs/QMOA-026.md) | General dimension construction using linear codes | General | general k | Partial overlap / scoped candidate |
+| [QMOA-027](proofs/QMOA-027.md) | Local dimensions for maximal strength in an odd number of parties | General | general k | Partial overlap / scoped candidate |
+| [QMOA-028](proofs/QMOA-028.md) | Local dimensions with common prime-power factors | General | general k | Partial overlap / scoped candidate |
+| [QMOA-029](proofs/QMOA-029.md) | Sufficient conditions for long arrays | General | general k | Partial overlap / scoped candidate |
+| [QMOA-030](proofs/QMOA-030.md) | General heterogeneous strength-two construction | General | 2 | Partial overlap / scoped candidate |
+| [QMOA-031](proofs/QMOA-031.md) | Exact existence criterion for odd-party arrays with multiple auxiliary dimensions | General | general k | Partial overlap / scoped candidate |
+| [QMOA-032](proofs/QMOA-032.md) | Reduced sufficient threshold for the general construction | General | general k | Partial overlap / scoped candidate |
+| [QMOA-033](proofs/QMOA-033.md) | Prime-power auxiliary-dimension corollary | General | general k | Internal corollary |
+| [QMOA-034](proofs/QMOA-034.md) | Seven-party strength-three family with 93 parameters at Q=16 | General | 3 | Partial overlap / scoped candidate |
+| [QMOA-035](proofs/QMOA-035.md) | Five-party construction with an auxiliary integer factor | 5 parties | 2 | Partial overlap / scoped candidate |
+| [QMOA-036](proofs/QMOA-036.md) | Seven-party strength three: six four-dimensional parties | 7 parties | 3 | Partial overlap / scoped candidate |
+| [QMOA-037](proofs/QMOA-037.md) | Seven-party strength three: six parties of dimension six or ten | 7 parties | 3 | Partial overlap / scoped candidate |
+| [QMOA-038](proofs/QMOA-038.md) | Conditional strength-three extension by a factor of six | 7 parties | 3 | Internal corollary |
+| [QMOA-039](proofs/QMOA-039.md) | Strength-three extension to composite dimensions with factor four | 7 parties | 3 | Internal corollary |
+
+## Strengthened results
+
+See [five strengthened records](seven-strengthened.md), [machine-readable register](strengthened-results.json) and [supporting mathematics](proofs/seven8-positive-support.md). These properties require their own hypotheses and are not inferred from ordinary existence.
+
+## Reproducibility
+
+- [Core candidates and coverage boundaries](core-candidates-v110.md)
+- [Latest audit](audit-v110.md), [foundation checks](verification-v110.txt) and [references](references.md).
+- [Integrity-check script](verify_registry.py). The exact finite checks accompany their original proof notes; registry checks do not verify general proofs.
+- [Original interactive atlas preview](index.html) (Chinese mathematical records; MathJax requires network access).
+
+Original code: [MIT](LICENSE-CODE); original proof notes and data: [CC BY 4.0](LICENSE-RESULTS.md). Third-party rights are retained. See [citation metadata](CITATION.cff).
+
+ChatGPT assisted with organizing research records, drafting and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation. ChatGPT is not an author.

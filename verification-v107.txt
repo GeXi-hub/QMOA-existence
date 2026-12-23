@@ -1,0 +1,27 @@
+CAZAC: exact subgroup histogram for n<=100, every nonzero shift
+both graph families: 6 fibre slopes, 6 cuts and 8 error-space determinants exact
+L* recurrence and threshold d<=400 checked
+divisor factor allocation checked for all divisors of 4 example dimension products
+S7-01 finite q=5,7,9: 9641 rows; columns true: [373, 13, 1, 13, 264]
+both necessary models fail and not Bell divisor: 9055
+q=3, odd: 12 labels, 12 exact cross cancellations PASS
+q=5, odd: 35 labels, 40 exact cross cancellations PASS
+six-body endpoint (2,35,5,5,5,5): all 15 exact reductions PASS
+q=7, odd: 70 labels, 84 exact cross cancellations PASS
+q=15, odd: 330 labels, 420 exact cross cancellations PASS
+q=12, full: 288 labels, 576 exact cross cancellations PASS
+q=45, full: 4050 labels, 8100 exact cross cancellations PASS
+q=60, full: 7200 labels, 14400 exact cross cancellations PASS
+Generalized endpoint arithmetic: 570450 integer witnesses PASS
+Binary graph (2,4,4,4,8): all ten cut ranks PASS
+five-body (2,4,4,8,4): all ten exact reductions PASS
+five-body (2,5,5,10,5): all ten exact reductions PASS
+exact finite-field checks q= 3 labels= 12 nonzero-cross cases= 12
+six-body endpoint (2,12,3,3,3,3): all 15 exact reductions PASS
+seven-body (36,2,2,3,3,3,3): all 21 exact reductions PASS
+seven-body (81,3,3,3,3,3,3): all 21 exact reductions PASS
+exact finite-field checks q= 4 labels= 32 nonzero-cross cases= 64
+six-body endpoint (2,32,4,4,4,4): all 15 exact reductions PASS
+exact finite-field checks q= 8 labels= 128 nonzero-cross cases= 256
+exact finite-field checks q= 9 labels= 162 nonzero-cross cases= 324
+exact finite-field checks q= 16 labels= 512 nonzero-cross cases= 1024

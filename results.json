@@ -1,0 +1,791 @@
+[
+  {
+    "id": "QMOA-001",
+    "title": "一个可变局部维数的五体构造",
+    "group": "五体",
+    "source": "I39:th:single",
+    "strength": "2",
+    "statement": "设 $q,m\\ge2$ 为整数。参数为 $(m,q,q,q,q)$ 的 QMOA 存在当且仅当下列条件之一成立。条件成立时，相应二均匀态可取为等模态：\n\\begin{enumerate}[label=(\\roman*)]\n\\item $q\\ge3$ 且 $2\\le m\\le q^2$；\n\\item $q=2$ 且 $m=2$ 或 $4$。\n\\end{enumerate}\n此外，当 $q\\ge3$ 时，四个 $q$ 维子系统上亦存在等模二均匀纯态（对应 $m=1$）。",
+    "proof": "proofs/QMOA-001.md",
+    "coverage": "Chen 2026明确m=q²、2q及m|q(q≥4,q≠6,10)；m=q同维已知；q²亦由六体母态合并。q奇或4|q的普通存在性全归027(k=2)交集。独立素数层方法在本材料中恰要求m|q²且排除q≡2 mod4,m奇。其余截断候选继续查新，不把已知母态称原创。",
+    "dependencies": [
+      "eq:cross",
+      "eq:single-frame",
+      "lem:g",
+      "lem:wheel",
+      "pr:equiv"
+    ],
+    "bibliography": [
+      "brouwer",
+      "todorov"
+    ],
+    "priority_status": "部分重合",
+    "proof_status": "必要界、二元反对称交换不等式、K(q)六/十维母族、Pauli分组及三MOLS删项全证链复读；72个六维直方图及30个十维行对精确复算。 见 audit-foundations-v110.md；未形式化/外审。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-002",
+    "title": "五个局部维数为同一整数的幂",
+    "group": "五体",
+    "source": "I39:th:powers",
+    "strength": "2",
+    "statement": "设 $q,e_1,\\ldots,e_5$ 为整数，$q\\ge2$，$1\\le e_1\\le\\cdots\\le e_5$。参数为 $(q^{e_1},\\ldots,q^{e_5})$ 的 QMOA 存在的充要条件为\n\\[\ne_4+e_5\\le e_1+e_2+e_3.\n\\]\n条件成立时，相应二均匀态可取为等模态。",
+    "proof": "proofs/QMOA-002.md",
+    "coverage": "q≥3全族可由已知等模AME4/5/6及本稿统一指数分解推出，未找到同一完整分类的外文陈述。至少5的素因子（含等号）均可由Feng矩阵判据结合概率细化或母态推得。q=2优先特别分解x2=1,x3=y=0且x4+x5>0依特殊十比特图证书的分支，非全球首创。",
+    "dependencies": [
+      "lem:g",
+      "lem:wheel",
+      "th:single"
+    ],
+    "bibliography": [],
+    "priority_status": "部分重合",
+    "proof_status": "伴随矩阵、指数非负分解及特殊二元图全部10个分组割复核；1626组有限分解及p=5秩界复算。 见 audit-foundations-v110.md；未形式化/外审。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-003",
+    "title": "五体三个相同局部维数",
+    "group": "五体",
+    "source": "I39:th:int",
+    "strength": "2",
+    "statement": "设 $a,b,q$ 为整数，$2\\le a\\le b\\le q$。若下列条件之一成立：\n\\begin{enumerate}[label=(\\alph*)]\n\\item $q=bt$，其中 $t$ 为整数且 $1\\le t\\le a$；\n\\item $b=2g,\\ q=3g$，其中 $g\\ge2$ 为整数；\n\\item $q\\mid ab$，\n\\end{enumerate}\n则存在参数为 $(a,b,q,q,q)$ 的 QMOA，且相应二均匀态可取为等模态。",
+    "proof": "proofs/QMOA-003.md",
+    "coverage": "分支(a)的t=1归001，t≥3或t=2,a≥4归006(a)交集；(b)g≥3,a≥3全由006(a)的一般母族推得。q=ab由Chen或四体六维母态拆分。其余比例特殊构造与q|ab非明文范围继续核查。",
+    "dependencies": [
+      "app:four-proof",
+      "app:ratio-three",
+      "le:2c",
+      "le:diff",
+      "lem:combine",
+      "lem:g",
+      "lem:xi",
+      "pr:firsttwo",
+      "th:single"
+    ],
+    "bibliography": [],
+    "priority_status": "部分重合",
+    "proof_status": "(a)全部t分支、三类比值附证，(b)小维及再分层，(c)环字符与奇偶分拆逐式复读；新增(4,4,6,6,6)全部十个约化矩阵精确验证。 见 audit-foundations-v110.md；未形式化/外审。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-004",
+    "title": "五体共同因子构造",
+    "group": "五体",
+    "source": "I39:th:sync",
+    "strength": "2",
+    "statement": "设 $a,b,q$ 为整数，$2\\le a\\le b\\le q$，并令 $g=\\gcd(b,q)$。若\n\\[\nb^2+q^2-abq\\le g^2,\n\\]\n则对每个正整数 $h$，存在参数为 $(a,ahb,ahq,ahq,ahq)$ 的 QMOA。",
+    "proof": "proofs/QMOA-004.md",
+    "coverage": "a=2归001或005偶数s（以004为证明来源）；b|q或q/b=3/2归003；达到007的共同因子条件也有重叠。Antipin等距映射与Bryan三体原理为已知工具。剩余族未发现相同明文，非全球首创认证。",
+    "dependencies": [
+      "eq:encoding-average",
+      "eq:encoding-external",
+      "lem:g",
+      "lem:w",
+      "lem:wheel",
+      "th:single"
+    ],
+    "bibliography": [],
+    "priority_status": "部分重合",
+    "proof_status": "定理解析通过：三体补投影归纳及边着色、两层等距映射、全部10对约化；母态引用保留。 详见 audit-five-v108.md 或 legacy-placement-v108.md。未形式化/外审。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-005",
+    "title": "第一方维数为2的五体构造",
+    "group": "五体",
+    "source": "I39:th:two-complete",
+    "strength": "2",
+    "statement": "设 $n,s$ 为整数，$n\\ge2$，$s\\ge2$。则存在参数为\n\\[\n (2,ns,(n+1)s,(n+1)s,(n+1)s)\n\\]\n的 QMOA。",
+    "proof": "proofs/QMOA-005.md",
+    "coverage": "n=2归003，所有偶数s归004；奇合数s由同n奇素因子参数乘四体AME(s/p)推出，完整族保留但优先查奇素数s。",
+    "dependencies": [
+      "eq:encoding-average",
+      "eq:encoding-external",
+      "lem:pinch",
+      "th:int",
+      "th:sync"
+    ],
+    "bibliography": [
+      "bryan2019"
+    ],
+    "priority_status": "部分重合",
+    "proof_status": "三体偏差矩阵、中央四维傅里叶消项、至多六色压缩及受控Weyl十对偏迹复核；n=3..100有限支撑测试。 见 audit-foundations-v110.md；未形式化/外审。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-006",
+    "title": "五体公因子构造的两类充分条件",
+    "group": "五体",
+    "source": "I39:th:gcd",
+    "strength": "2",
+    "statement": "设以下参数均为正整数，且 $g\\ge3$。下列两类 QMOA 均存在，且相应二均匀态可取为等模态。\n\\begin{enumerate}[label=(\\alph*)]\n\\item 在 $(h,gu,gv,gv,gv)$ 上，要求 $1\\le u\\le v$、$v\\ge2$，且满足\n\\[\n\\begin{cases}\nh\\ge v,&v\\ge3,\\\\\nh\\ge4,&v=2.\n\\end{cases}\n\\]\n此外要求 $h\\le K(g)$。\n\\item 在 $(a,ag,vg,vg,vg)$ 上，要求 $2\\le a\\le v$，且 $v=as+r$，其中 $0\\le r<a$、$s+r\\le a$。当 $r>0$ 时，另要求 $a\\le g^2$ 且存在两张 $v$ 阶正交拉丁方。\n\\end{enumerate}",
+    "proof": "proofs/QMOA-006.md",
+    "coverage": "003(a)大部分比值族及003(b)g≥3,a≥3与006(a)重合；(b)r=0归003(a)。余非整除与K(g)分支仍需外部查新。",
+    "dependencies": [
+      "eq:combine",
+      "lem:combine",
+      "lem:pinch",
+      "lem:xi",
+      "th:int"
+    ],
+    "bibliography": [],
+    "priority_status": "部分重合",
+    "proof_status": "combine与xi全部边缘复读；六阶七符号表独立核验；(b)分组相位和计算基压缩、pinch全部偏迹复核。 见 audit-foundations-v110.md；未形式化/外审。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-007",
+    "title": "五体较大公因子构造",
+    "group": "五体",
+    "source": "I39:pr:large",
+    "strength": "2",
+    "statement": "设 $a,b,q$ 为整数，$2\\le a\\le b\\le q$。令\n\\[\ng=\\gcd(b,q),\\quad u=b/g,\\quad v=q/g.\n\\]\n若 $v=1$ 或 $2$，则存在参数为 $(a,b,q,q,q)$ 的 QMOA。若 $v\\ge3$ 且下列三个条件同时成立，结论仍然成立：\n\\begin{enumerate}[label=(\\roman*)]\n\\item $u^2+v^2-auv\\le1$（等价于 $b^2+q^2-abq\\le g^2$）；\n\\item $g\\ge a^2$；\n\\item 存在指标为一的 $\\operatorname{OA}(g^2,5,g,2)$。\n\\end{enumerate}\n特别地，第(ii)、(iii)项可合并为充分条件 $g\\ge a^2$ 且 $g\\notin\\{6,10\\}$。",
+    "proof": "proofs/QMOA-007.md",
+    "coverage": "v=1,2归001/003；a=2,v≥3归005；在v≥3原假设下，a|g当且仅当参数可按004直接覆盖（取h=1,b=gu/a,q=gv/a），无需u≥a。余a≥3,a∤g扣除其他交集。",
+    "dependencies": [
+      "eq:encoding-average",
+      "eq:encoding-external",
+      "le:OA",
+      "lem:g",
+      "lem:w",
+      "th:int",
+      "th:single"
+    ],
+    "bibliography": [
+      "brouwer",
+      "todorov"
+    ],
+    "priority_status": "部分重合",
+    "proof_status": "三体边缘、OA去极化和三MOLS存在条件复核；3808个有限参数验证007→004。 见 audit-foundations-v110.md；未形式化/外审。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-008",
+    "title": "五体局部维数乘积构造",
+    "group": "五体",
+    "source": "I39:th:product",
+    "strength": "2",
+    "statement": "设 $Q,x,y,z,m$ 为正整数，$Q\\ge2$，$1\\le x\\le y\\le z$，$m\\ge2$。考虑参数为\n\\[\n(m,Qx,Qy,Qz,Qxyz)\n\\]\n的 QMOA，其存在的必要条件为 $z^2\\le m\\le Q^2$。在此条件下，若满足下列条件之一，则存在，且相应二均匀态可取为等模态：\n\\begin{enumerate}[label=(\\roman*)]\n\\item $Q\\ge3$，且 $m\\le K(Q)$ 或 $z=1$；\n\\item $Q=2$，且 $m\\in\\{2,4\\}$。\n\\end{enumerate}\n当 $Q\\ge3$ 时，若 $K(Q)=Q^2$ 或 $z=1$，则上述必要条件也是充分条件。若 $Q=2$，上述必要条件与 $m\\in\\{2,4\\}$ 合在一起即为充要条件。",
+    "proof": "proofs/QMOA-008.md",
+    "coverage": "z=1归001；Q=2,z=2,m=4归002；其余Q≥3,z≥2以K(Q)和原参数界为准，扣除009/010/035重合；外部待查。",
+    "dependencies": [
+      "eq:combine",
+      "eq:cross",
+      "lem:combine",
+      "th:powers",
+      "th:single"
+    ],
+    "bibliography": [],
+    "priority_status": "部分重合",
+    "proof_status": "必要界、三个Bell因子的单体与平均二体约化、combine及Q=2三种指数分支复读通过。 见 audit-foundations-v110.md；未形式化/外审。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-009",
+    "title": "五体正交阵列乘积推论",
+    "group": "五体",
+    "source": "I39:cor:oa-product",
+    "strength": "2",
+    "statement": "设 $u,x,y,g\\ge1$、$a\\ge2$ 均为整数。若满足下列条件之一，则存在参数为 $(a,g,ug,uxg,u^2yg)$ 的 QMOA，且相应二均匀态可取为等模态：\n\\begin{enumerate}[label=(\\roman*)]\n\\item $u^2xy\\le a$、$g\\ge a^2$，且存在指标一的 $\\operatorname{OA}(g^2,5,g,2)$；\n\\item $y=xh^2$、$h\\mid g$（$h\\ge1$ 为整数），$Q_0=g/h\\ge2$，且 $u^2xy\\le a$。当 $Q_0\\ge3$ 时，要求 $a\\le K(Q_0)$ 或 $u=x=h=1$；当 $Q_0=2$ 时，要求 $a\\in\\{2,4\\}$。此外均要求 $a\\le Q_0^2$。\n\\end{enumerate}\n必要条件为 $a\\ge u^2xy$。在 $g\\ge a^2$ 且所需正交阵列存在时，此条件也是充分条件。若 $y=xh^2$、$h\\mid g$，还须 $a\\le Q_0^2$；当 $Q_0\\ge3$ 且 $K(Q_0)=Q_0^2$ 时，两个界为充要条件。",
+    "proof": "proofs/QMOA-009.md",
+    "coverage": "(ii)全归008；(i)用轮图母态和指标一OA的去极化构造，扣除满足008等内部范围；不把OA母态称原创。",
+    "dependencies": [
+      "le:OA",
+      "th:product"
+    ],
+    "bibliography": [],
+    "priority_status": "部分重合",
+    "proof_status": "轮图不相邻外顶点投影、标签确定、等模及OA去极化公式复读；平方分支的代换与界检查。 见 audit-foundations-v110.md；未形式化/外审。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-010",
+    "title": "五体两个增维因子的构造",
+    "group": "五体",
+    "source": "I39:th:rt",
+    "strength": "2",
+    "statement": "设 $Q,s,t,m$ 为正整数，$2\\le s\\le t$。参数为 $(m,Q,Q,sQ,tQ)$ 的 QMOA 存在的必要条件为\n\\[\nst\\le m\\le\\frac{sQ^2}{t}.\n\\]\n当 $Q$ 为奇数或四的倍数且 $(st)^2\\mid Q$ 时，上述条件也是充分条件。若 $t=sh^2$、$h\\mid Q$（$h$ 为正整数）、$Q_0=Q/h\\ge3$，则 $st\\le m\\le K(Q_0)$ 为充分条件；当 $K(Q_0)=Q_0^2$ 时，上述必要条件也是充分条件。\n在这些充分条件下，相应二均匀态可取为等模态。",
+    "proof": "proofs/QMOA-010.md",
+    "coverage": "部分重合：平方比分支由第8号直接推出，k=2 与第31、32号相交；V38 扩展范围待外部复核。 V107边界：t=sh²,h|Q,Q/h≥3且m≤K(Q/h)归008；一般31/32交集扣重；剩余：(st)²|Q的区间中不满足已有内部及外部判据部分。",
+    "dependencies": [
+      "app:rt",
+      "aux:rt-nonsquare",
+      "th:product"
+    ],
+    "bibliography": [],
+    "priority_status": "部分重合",
+    "proof_status": "V38 放宽平方比分支；原稿证明已同步，非平方分支待进一步核查。 V38 的 K(Q) 扩张：若 Q=6v 或10v 且 v 为奇数，对应母向量逐方张量，交叉偏迹由至少一层不同标签消去；新分支依母态。 V39 最新陈述与证明同步；改变条件的独立全证状态不自动升级。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-011",
+    "title": "五体不同局部维数的公因子判据",
+    "group": "五体",
+    "source": "I39:th:commongcd",
+    "strength": "2",
+    "statement": "设 $a,b,c,d,e$ 为整数，$2\\le a\\le b\\le c<d\\le e$。记\n\\[\nN=abcde,\\qquad L=\\gcd(d,e),\n\\]\n并记\n\\[\ng_1=\\gcd(a,L),\\quad g_2=\\gcd(b,L),\\quad g_3=\\gcd(c,L),\\qquad G=g_1g_2g_3.\n\\]\n令\n\\[\ns=\\gcd(g_1,g_2,g_3),\\quad Q=L/s,\\quad u_i=g_i/s\\ (i=1,2,3),\n\\]\n以及\n\\[\n(h_1,h_2,h_3,u,v)=(a/g_1,b/g_2,c/g_3,d/L,e/L).\n\\]\n若下列条件之一成立，则存在参数为 $(a,b,c,d,e)$ 的 QMOA：\n\\begin{enumerate}[label=(\\alph*)]\n\\item $N\\le G^2$；\n\\item 从 $(h_1,h_2,h_3,u,v)$ 中作如下操作：第 $j$ 次分别从三个不同位置取出因子 $r_j,r_j,z_j$，并将这三个位置上的整数除以相应因子，其中\n\\[\nr_j\\ge2,\\qquad 2\\le z_j\\le r_j^2.\n\\]\n共进行 $\\ell\\ge1$ 次操作，记最后剩余的五个整数为 $(h'_1,h'_2,h'_3,u',v')$。若 $Q=2$ 且某个 $u_i=2$，另要求 $u',v'\\ge2$。\n\n并要求\n\\[\nN\\le G^2\\prod_{j=1}^{\\ell}z_j.\n\\]\n\\end{enumerate}\n特别地，若 $a,b,c$ 均整除 $d,e$ 且 $abc\\ge de$，则条件 (a) 自动成立。",
+    "proof": "proofs/QMOA-011.md",
+    "coverage": "部分重合：Pang 2020 条件性 IrMOA 转换仅覆盖满足其阵列条件的子族；Feng 2023 逐素数指数平衡且位点足够的情形属文献推导；一般投影秩条件及跨素数例仍待查。 V107边界：Pang条件性IrMOA转换；Feng通过位点或矩阵效验者为文献推导；剩余：投影秩充分条件其余、特别跨素数不平衡者。",
+    "dependencies": [
+      "aux:rank",
+      "eq:encoding-external",
+      "lem:wheel"
+    ],
+    "bibliography": [],
+    "priority_status": "部分重合",
+    "proof_status": "本轮复核公共因子分解、投影秩、Q=2 特殊投影及纯化等距映射，全部逻辑分支有依据；程序重算20个轮图切割、6个四比特二体约化及旋转平均。一般证明依已列母态，无形式化。 V39 最新陈述与证明同步；改变条件的独立全证状态不自动升级。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-012",
+    "title": "五体相同基维数的推论",
+    "group": "五体",
+    "source": "I39:cor:common",
+    "strength": "2",
+    "statement": "设 $Q,s,t$ 为正整数，$Q\\ge2$，$1\\le s\\le t$。参数为 $(Q,Q,Q,Qs,Qt)$ 的 QMOA 存在的充要条件为 $st\\le Q$。",
+    "proof": "proofs/QMOA-012.md",
+    "coverage": "内部推论：由第1、11号；Feng 2023 的逐素数平衡和位点条件成立时亦可推出，不能将全部 st≤Q 认定原创。",
+    "dependencies": [
+      "th:commongcd",
+      "th:single"
+    ],
+    "bibliography": [],
+    "priority_status": "内部推论",
+    "proof_status": "逐式复核充要条件：最后两方 Schmidt 界、s=1 归第1号、s≥2 归第11号；常数与 Q=2 情形一致。 V39 最新陈述与证明同步；改变条件的独立全证状态不自动升级。",
+    "attribution": "内部推论／汇总（不独立计数）"
+  },
+  {
+    "id": "QMOA-013",
+    "title": "五体正交投影上界构造",
+    "group": "五体",
+    "source": "I39:th:endpoint-upper",
+    "strength": "2",
+    "statement": "设 $Q,d,s,t$ 为正整数，$d\\mid Q$，$s\\ge2$，$2\\le t\\le d$。令 $u=Q/d$，若 $u$ 为奇数或四的倍数，取 $(b,L)=(1,u^2)$；若 $u=2v$ 且 $v$ 为奇数，取 $(b,L)=(2,2v^2)$。设非负整数 $h,c$ 满足 $h+c\\le L$，并满足：\n\\begin{enumerate}[label=(\\roman*)]\n\\item 若 $h>0$，则 $s^2\\le dt$；\n\\item 若 $c>0$，则 $c\\ge s$，且有整数 $1\\le r<s$ 使 $rs\\le dt$。\n\\end{enumerate}\n若 $m=bd(sh+rc)>0$（$c=0$ 时令 $rc=0$），则存在参数为 $(m,Q,Q,sQ,tQ)$ 的 QMOA，且相应二均匀态可取为等模态。\n特别地，若 $2\\le s\\le t$ 且 $t\\mid Q$，令 $U=sQ^2/t$，则取 $m=U$ 时结论成立。",
+    "proof": "proofs/QMOA-013.md",
+    "coverage": "与第10、14、31号上端点相交；V38 扩展 d|Q 与混合批；外部一般覆盖待核。 V107边界：上端m=sQ²/t与014及010/031/032相交；剩余：实际批次数给出的其余参数，差集以后者条件定义。",
+    "dependencies": [
+      "app:endpoint-details"
+    ],
+    "bibliography": [],
+    "priority_status": "部分重合",
+    "proof_status": "V38 附录完整构造已同步；新增 d=4,Q=12 的整数参数检验通过；一般投影拼接仍依原稿证明。 V39 最新陈述与证明同步；改变条件的独立全证状态不自动升级。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-014",
+    "title": "五体整除条件下的正交投影",
+    "group": "五体",
+    "source": "I39:th:endpoint-multiple",
+    "strength": "2",
+    "statement": "设 $Q,s,t$ 为正整数，$2\\le s\\le t\\le Q$，$t\\mid Q$。令 $u=Q/t$、$U=sQ^2/t$，并按定理\\ref{th:endpoint-upper}取 $(b,L)$（即取 $d=t$）。若满足下列条件之一，则存在参数为 $(m,Q,Q,sQ,tQ)$ 的 QMOA：\n\\begin{enumerate}[label=(\\roman*)]\n\\item $m=U$，或者 $L\\ge(s-1)(2s-1)$ 且 $m=btj$，其中 $j$ 为整数、$s\\le j\\le sL-s$；\n\\item $s=2$、$u\\equiv2\\pmod4$，且 $m$ 为 $2t$ 的正整数倍、$2t\\le m\\le U$。\n\\end{enumerate}\n在上述条件下，相应二均匀态可取为等模态，并可由维数为 $(U,Q,Q,sQ,tQ)$ 的二均匀纯态在第一方作秩为 $m$ 的正交投影、再归一化得到。被投影的纯态可随 $m$ 改变。",
+    "proof": "proofs/QMOA-014.md",
+    "coverage": "部分重合：上端点与第13号重合；只计其余满足条件的参数，覆盖未完。 V107边界：V39(i)由013选批或整批，m=U同013；原(ii)交013按实际参数检查；剩余：V39的统一行数间隔及(ii)未被013覆盖的参数，保留投影性质。",
+    "dependencies": [
+      "app:endpoint-details",
+      "th:endpoint-upper"
+    ],
+    "bibliography": [],
+    "priority_status": "部分重合",
+    "proof_status": "原稿证明已提取，完整独立数学复核未结束 V38 改用统一附录（app:endpoint-details）。 V39 最新陈述与证明同步；改变条件的独立全证状态不自动升级。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-015",
+    "title": "五体局部维数含12或18的参数",
+    "group": "五体",
+    "source": "I39:cor:smallQ",
+    "strength": "2",
+    "statement": "对于下表中每组 $(m,Q)$，均存在参数为 $(m,Q,Q,2Q,3Q)$ 的 QMOA。除 $Q=18,m=9$ 外，下表各参数的相应二均匀态可取为等模态。\n\\begin{center}\n\\begin{tabular}{clc}\n\\toprule\n$Q$ & 第一列的水平数 $m$ & 参数个数 \\\\\n\\midrule\n12 & $6,9,\\ldots,90$，$8,96$，以及 $12,16,\\ldots,72$ & 41 \\\\\n18 & $6,8,\\ldots,162$，$9$，以及 $168,174,\\ldots,216$ & 89 \\\\\n\\bottomrule\n\\end{tabular}\n\\end{center}",
+    "proof": "proofs/QMOA-015.md",
+    "coverage": "130个参数（41+89）；均不满足 Feng 有理函数域逐素数位点充分测试，不等于排除其他方法。Q=12,m=8 来自13号新分支；Q=18,m=9 来自11号，不独立计数。 130例中6例逐素数平衡，AG及Feng定理20均为0；不能认定130例全部原创。",
+    "dependencies": [
+      "app:endpoint-details",
+      "th:commongcd"
+    ],
+    "bibliography": [],
+    "priority_status": "参数汇总",
+    "proof_status": "最新有限参数表穷举复核通过；(8,12,12,24,36) 由 d=4,s=2,t=3,h=1,c=0 给出等模；(9,18,18,36,54) 前三维均整除后两维且乘积界成立，仅普通存在；m=210 依互补投影证明。 V39 最新陈述与证明同步；改变条件的独立全证状态不自动升级。",
+    "attribution": "内部推论／汇总（不独立计数）"
+  },
+  {
+    "id": "QMOA-016",
+    "title": "四组五体特殊参数",
+    "group": "五体",
+    "source": "I39:th:cases",
+    "strength": "2",
+    "statement": "下列参数的 QMOA 均存在：\n\\[\n(2,3,4,4,4),\\quad (3,6,8,8,8),\\quad (2,3,3,3,6),\\quad (2,8,9,12,12).\n\\]",
+    "proof": "proofs/QMOA-016.md",
+    "coverage": "部分重合：四组特殊参数中 (2,8,9,12,12) 与第19号 s=1 重合；需要逐项核查外部同参数。 四例均不满足逐素数Schmidt平衡，排除按素数独立张量的同一维数构造；未排除耦合方法。 V107边界：(2,8,9,12,12)归019 s=1；(2,3,3,3,6)归020第一族；剩余：另外两具体参数及未被其他族覆盖的范围。",
+    "dependencies": [
+      "app:23336-detail",
+      "app:23444-gram",
+      "app:2891212-detail",
+      "app:36888-detail",
+      "eq:23444-row",
+      "pr:equiv"
+    ],
+    "bibliography": [],
+    "priority_status": "部分重合",
+    "proof_status": "前三个特殊参数全部30个两体约化矩阵经分圆环精确核验；第四参数九向量框架已精确核验，仍依赖一般母构造。 V39 最新陈述与证明同步；改变条件的独立全证状态不自动升级。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-017",
+    "title": "五体 (3,3,4,4,4)",
+    "group": "五体",
+    "source": "I39:pr:33444",
+    "strength": "2",
+    "statement": "存在参数为 $(3,3,4,4,4)$ 的 QMOA。",
+    "proof": "proofs/QMOA-017.md",
+    "coverage": "精确参数未找到相同明文；同尺度IrMOA需至少144行却最多36行，独立素数层在3层失衡。优先原创候选。",
+    "dependencies": [
+      "app:33444-polys"
+    ],
+    "bibliography": [],
+    "priority_status": "待核",
+    "proof_status": "完整解析证链复核及精确46点系数、伴随矩阵、有理残差、Hessian证书重跑通过。 详见 audit-five-v108.md 或 legacy-placement-v108.md。未形式化/外审。",
+    "attribution": "定理级原创候选（尚待查新）"
+  },
+  {
+    "id": "QMOA-018",
+    "title": "五体两类张量积参数",
+    "group": "五体",
+    "source": "I39:cor:tensor-special",
+    "strength": "2",
+    "statement": "设 $s,m$ 为正整数。若 $s\\ge3$、$1\\le m\\le s^2$，或 $s=2$、$m\\in\\{2,4\\}$，则下列两类参数的 QMOA 均存在：\n\\[\n(2s,2gs,3gm,3gs,3gs)\\quad(g\\ge2),\\qquad\n(2s,3s,4m,4s,4s).\n\\]",
+    "proof": "proofs/QMOA-018.md",
+    "coverage": "内部推论：由第1、3、16号张量积及 V38 扩展母态条件推出；仅查询条目。",
+    "dependencies": [
+      "th:cases",
+      "th:int",
+      "th:single"
+    ],
+    "bibliography": [],
+    "priority_status": "内部推论",
+    "proof_status": "V38 扩大 m 范围：s≥3 时 1≤m≤s²；s=2 时 m=2,4。逐因子张量积保持二均匀性；依赖母定理。 V39 最新陈述与证明同步；改变条件的独立全证状态不自动升级。",
+    "attribution": "内部推论／汇总（不独立计数）"
+  },
+  {
+    "id": "QMOA-019",
+    "title": "五体 (2,8s,9s,12s,12s)",
+    "group": "五体",
+    "source": "I39:th:289s",
+    "strength": "2",
+    "statement": "设 $s\\ge1$ 为整数，则存在参数为 $(2,8s,9s,12s,12s)$ 的 QMOA。",
+    "proof": "proofs/QMOA-019.md",
+    "coverage": "部分重合：s=1 为第16号；对精确族名检索未找到独立明确相同结果，未穷尽全文及仓库。 V107边界：s=1归016；s≥2若满足其他内部充分条件则扣除；剩余：s≥2的族，精确文献参数未检索命中。",
+    "dependencies": [
+      "app:2891212-detail",
+      "eq:abcqq-twirl",
+      "eq:nine-bells",
+      "pr:equiv",
+      "th:cases",
+      "th:single"
+    ],
+    "bibliography": [],
+    "priority_status": "部分重合",
+    "proof_status": "十种二体约化分组复核；九 Bell 紧框架精确重算通过，母态条件依第1号及第16号。 V39 最新陈述与证明同步；改变条件的独立全证状态不自动升级。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-020",
+    "title": "五体 (2,6s,6s,8s,9s)",
+    "group": "五体",
+    "source": "I39:th:266s",
+    "strength": "2",
+    "statement": "设 $s\\ge2$ 为整数，则下列两类参数的 QMOA 均存在：\n\\[\n(2,s,s,s,2s),\\qquad (2,6s,6s,8s,9s).\n\\]",
+    "proof": "proofs/QMOA-020.md",
+    "coverage": "第一族s=2或偶数s≥6由已知AME母态张量推出；s=4归002，s=3及其奇倍≥9归016母态张量。第二族任意s的3层失衡且同尺度IrMOA至少432s²行、最多72s²行；完整族未发现相同明文。较大倍数不重复计独立构造。",
+    "dependencies": [
+      "app:2891212-detail",
+      "eq:266s-complement",
+      "eq:nine-bells",
+      "lem:wheel",
+      "pr:equiv",
+      "th:289s",
+      "th:cases",
+      "th:single"
+    ],
+    "bibliography": [],
+    "priority_status": "部分重合",
+    "proof_status": "两阶段全部十种边缘复核通过；九Bell框架、组内正交及Pauli迹证书复跑。 详见 audit-five-v108.md 或 legacy-placement-v108.md。未形式化/外审。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-021",
+    "title": "五体 (2,q−1,q,q,q)",
+    "group": "五体",
+    "source": "I39:th:adjacent",
+    "strength": "2",
+    "statement": "设 $q\\ge4$ 为整数。若下列四个条件之一成立，则存在参数为 $(2,q-1,q,q,q)$ 的 QMOA：\n\\begin{enumerate}\n\\item $q\\in\\{4,27,33\\}$；\n\\item $4\\mid q$ 且 $q\\ge12$；\n\\item $q\\ge39$ 为奇合数且 $q\\ne49$；\n\\item $q=hm$，其中 $h,m$ 为正整数，$h$ 为偶数、$m\\ge3$ 为奇数，且存在三张两两正交的 $h$ 阶拉丁方。\n\\end{enumerate}",
+    "proof": "proofs/QMOA-021.md",
+    "coverage": "q=4归016。任意q≥4同尺度IrMOA至少q²(q−1)行却最多2q(q−1)行；q−1的素因子使独立素数层的AB割失衡。原定理其余范围优先候选。",
+    "dependencies": [
+      "app:adj-33",
+      "app:adj-even-product",
+      "app:adj-odd",
+      "app:adj-pair-cases",
+      "eq:adj-pair",
+      "th:cases"
+    ],
+    "bibliography": [],
+    "priority_status": "部分重合",
+    "proof_status": "配对、OA、奇乘积、q=33四向量补偿及参数分支完整解析复核；整数与根式证书复跑通过。 详见 audit-five-v108.md 或 legacy-placement-v108.md。未形式化/外审。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-022",
+    "title": "一个可变首维的一般多体强度二充要条件",
+    "group": "一般多体",
+    "source": "III24:thm:main",
+    "strength": "2",
+    "statement": "设 $n,q,m,R$ 为整数，$n\\ge5$、$q\\ge2$、$m\\ge2$、$R\\ge1$，且 $q\\ge3$ 或 $n$ 为偶数。则\n\\[\n \\QMOA(R,n+1;(m,q^{[n]}),2)\n\\]\n存在的充要条件为 $2\\le m\\le q^{n-2}$。",
+    "proof": "proofs/QMOA-022.md",
+    "coverage": "部分重合：奇数 q 或偶数 n 全区间可由 Looi 图码推出；q=2b、b奇数≥3、n奇数时已有 m≤B_n b^(n−2)，距离三码另给 q^(n−4) 下区间，素数幂端点与 Grassl–Rötteler 重合；只保留剩余候选。 V107边界：Looi图码覆盖奇q或偶n；偶q带奇因子且n奇时m≤B_n b^(n−2)；已知纯距离三码下段q^(n−4)，QMDS端点；剩余：仅q=2b,b奇数≥3,n奇数及扣除已知区间后的m。",
+    "dependencies": [
+      "eq:balance2p",
+      "eq:pair2p",
+      "lem:conditional",
+      "lem:four6",
+      "lem:phase",
+      "lem:seed10",
+      "thm:2pcriterion",
+      "thm:allprimes",
+      "thm:three"
+    ],
+    "bibliography": [],
+    "priority_status": "部分重合",
+    "proof_status": "III24 证明已同步；十维和十四维标签相位的100+140个二体约化精确复算通过；一般递推仍待续查。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-023",
+    "title": "奇数个二维子系统的强度二构造",
+    "group": "一般多体",
+    "source": "III24:thm:binarymain",
+    "strength": "2",
+    "statement": "设 $n\\ge5$ 为奇数，$m,R$ 为整数，$m\\ge2$、$R\\ge1$。则\n\\[\n \\QMOA(R,n+1;(m,2^{[n]}),2)\n\\]\n对任意 $m$ 满足 $2\\le m\\le L_n$ 均存在，其中\n\\[\n L_n=\\begin{cases}\n 6,&n=5,\\\\\n 24,&n=7,\\\\\n 100,&n=9,\\\\\n 13\\cdot2^{n-6},&n\\ge11.\n \\end{cases}\n\\]\n特别地，当 $n=5$ 时，$2\\le m\\le6$ 也是必要条件。",
+    "proof": "proofs/QMOA-023.md",
+    "coverage": "部分重合：Rains Lemma 5 的纯距离二码递推已知但不保证逐行二均匀；原35条中的候选区间维持，未把一般码递推算原创。 V107边界：Rains码递推及已知小码不是逐行二均匀结论；n=5上界已知方法；剩余：具体L_n剩余区间及附加逐行性质。",
+    "dependencies": [
+      "eq:cross",
+      "lem:conditional",
+      "prop:twoextend",
+      "thm:binarylarge"
+    ],
+    "bibliography": [
+      "Rains99"
+    ],
+    "priority_status": "部分重合",
+    "proof_status": "III24 原证书已复算；本轮进一步复核两比特扩张保留单方 Pauli 误差检测、PZ_iZ_jP=0 和逐态二均匀性；与 Rains 的一般码扩张严格区分。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-024",
+    "title": "六体 (a,b,q,q,q,q) 三类结果",
+    "group": "六体",
+    "source": "I39:th:sixdual",
+    "strength": "2",
+    "statement": "设 $q,a,b,R$ 为整数，$q,a,b\\ge2$、$R\\ge1$。关于\n\\[\n \\operatorname{QMOA}(R,6;(a,b,q,q,q,q),2)\n\\]\n的存在性，有下列结论：\n\\begin{enumerate}[label=(\\roman*)]\n\\item 若 $2\\le a\\le b$，且满足下列两个条件之一：$ab\\le q^2$；$q\\ge3$、$q\\not\\equiv2\\pmod4$ 且 $b\\le q^2$，则存在。\n\\item 若 $a=2$、$q\\not\\equiv2\\pmod4$，且存在素数 $p$ 使 $p^2\\mid q$，则存在的充要条件为 $2\\le b\\le2q^2$。\n\\item 若 $a=2$、$q\\ge3$ 为奇数，则当 $2\\le b\\le(3q^2-q)/2$ 时均存在。\n\\end{enumerate}",
+    "proof": "proofs/QMOA-024.md",
+    "coverage": "部分重合：V38 去掉 ab>q² 限制且扩展素数幂分支。Bajalan等2026例6.10显式 IrMOA 推出 (2,2,4,4,4,4)；Chen 2026 在 ab|q 且 OA 条件下重合；AME 合并分支属文献推导。其余待查。 V107边界：ab≤q²由001拆分；Chen ab|q且OA；Bajalan例(2,2,4⁴)；(q²,q⁵)由AME合并；剩余：第(i)超平方矩形中剩余，(ii)复合平方因子及(iii)奇平方自由扩大段，扣除其他内部。",
+    "dependencies": [
+      "eq:six-special",
+      "eq:sixseven-error",
+      "eq:sixseven-shift",
+      "lem:sixseven-graph",
+      "pr:equiv",
+      "th:single"
+    ],
+    "bibliography": [],
+    "priority_status": "部分重合",
+    "proof_status": "V38 新增 ab≤q²（包括q=2和q≡2 mod4），由第1号(m=ab)的五体二均匀态拆分首方得到；必要的任意两方约化由原二体约化取偏迹或指标分拆保持。V38 范围扩大；两组六体端点30个二体约化及有限域判据精确重算；扩展参数的独立一般复核待续。 V39 最新陈述与证明同步；改变条件的独立全证状态不自动升级。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-025",
+    "title": "七体 (m,d,d,q,q,q,q) 充要条件",
+    "group": "七体",
+    "source": "I39:th:seven",
+    "strength": "2",
+    "statement": "设 $q,d,m,R$ 为整数，$q\\ge3$、$q\\not\\equiv2\\pmod4$、$2\\le d\\le q$、$m\\ge2$ 且 $R\\ge1$。则\n\\[\n \\operatorname{QMOA}(R,7;(m,d,d,q,q,q,q),2)\n\\]\n存在的充要条件为 $2\\le m\\le d^2q^2$。",
+    "proof": "proofs/QMOA-025.md",
+    "coverage": "部分重合：I38 含 Seven8 奇数阶普通族；Seven8 等模陪集、整除完整基性质为额外强化，独立归属待核；Chen、Pang、Feng 整除交集仍按既有记录。 V107边界：d=q的同维及m=2,m=4q文献子族；m≤q²且d<q可由024拆分；Chen md²|q、Pang及Feng整除；剩余：主要q²<m≤d²q²,d<q及尚未覆盖分支；S7强化分开。",
+    "dependencies": [
+      "eq:seven-phi",
+      "lem:sixseven-graph",
+      "pr:equiv"
+    ],
+    "bibliography": [],
+    "priority_status": "部分重合",
+    "proof_status": "普通存在性使用 I38 较广范围。Seven8 另有奇数阶直接陪集等模及完整基强化证书，本轮核对 q=5,9,d=4 共30个二体约化与48个单体交叉偏迹；强化范围单独附证，不增加普通条目。 V39 最新陈述与证明同步；改变条件的独立全证状态不自动升级。 Seven8五项强化另经逐式复核，见专项报告。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-026",
+    "title": "利用线性码的一般参数构造",
+    "group": "一般多体",
+    "source": "III24:th:mds",
+    "strength": "一般 k",
+    "statement": "设 $R,k,n$ 为正整数，$k\\ge2$，$n\\ge2k$。设\n$d_i=\\prod_{\\lambda}Q_\\lambda^{e_{\\lambda i}}\\ge2$，$1\\le i\\le n$，\n其中 $Q_\\lambda$ 为素数幂，$e_{\\lambda i}$ 为非负整数。略去全零的层，并记\n\\[\n L_\\lambda=\\sum_i e_{\\lambda i},\\qquad\n s_\\lambda=\\sum_{j=1}^{k}e_{\\lambda,(j)},\\qquad\n t_\\lambda=\\sum_{j=1}^{k-1}e_{\\lambda,(j)},\n\\]\n其中 $e_{\\lambda,(1)}\\ge\\cdots\\ge e_{\\lambda,(n)}$ 是该层指数从大到小的排列。若对每个 $\\lambda$ 均满足下列条件：\n\\begin{enumerate}[label=(\\roman*)]\n \\item $2s_\\lambda\\le L_\\lambda$；\n \\item 存在两两互素的首一多项式 $P_{\\lambda i}\\in\\F_{Q_\\lambda}[X]$，$\\deg P_{\\lambda i}=e_{\\lambda i}$，其中 $i$ 遍历 $e_{\\lambda i}>0$ 的下标，\n\\end{enumerate}\n则对任意\n\\[\n 2\\le m\\le K:=\\prod_\\lambda Q_\\lambda^{L_\\lambda-2t_\\lambda},\n\\]\n均存在\n\\[\n \\operatorname{QMOA}(R,n+1,(m,d_1,\\ldots,d_n),k).\n\\]\n若存在 $J\\subseteq[n]$，$|J|=k-1$，使 $\\sum_{i\\in J}e_{\\lambda i}=t_\\lambda$ 对每个 $\\lambda$ 成立，则上述 QMOA 存在当且仅当 $2\\le m\\le K$。特别地，若每层 $Q_\\lambda\\ge |\\{i:e_{\\lambda i}>0\\}|$，则条件 (ii) 成立。",
+    "proof": "proofs/QMOA-026.md",
+    "coverage": "部分重合：Feng 2023 的 AG 码及矩阵构造子族；Bajalan等2026定理6.9提供 IrMOA 距离判据，但未明确覆盖全部 CRT 陪集任意 m 范围；其余待查。 V107边界：Feng有理函数域位点及相位判据；Bajalan IrMOA转换；剩余：逐层CRT多项式构造的任意首维，扣除实际判据通过者。",
+    "dependencies": [
+      "lem:conditional",
+      "lem:mds"
+    ],
+    "bibliography": [],
+    "priority_status": "部分重合",
+    "proof_status": "本轮逐式复核：CRT 投影维数、两种交叉偏迹、局部 Fourier 等模化、多域张量积、Schmidt 必要界；理论推导通过，非 Lean 形式化。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-027",
+    "title": "奇数体最高强度的局部维数条件",
+    "group": "一般多体",
+    "source": "III24:th:herm",
+    "strength": "一般 k",
+    "statement": "设 $R,k,q$ 为正整数，$k\\ge2$，$q\\ge2$。将 $q$ 分解为极大素数幂的乘积 $q=\\prod_\\lambda q_\\lambda$。若对每个 $q_\\lambda$，下列两个条件至少有一个成立：\n\\[\n q_\\lambda\\ge2k-1;\\qquad\n q_\\lambda\\text{ 为奇数且 }k\\le q_\\lambda-1.\n\\]\n则对整数 $m\\ge2$，\n\\[\n \\operatorname{QMOA}(R,2k+1,(m,q^{[2k]}),k)\n \\text{ 存在}\\quad\\Longleftrightarrow\\quad 2\\le m\\le q^2.\n\\]",
+    "proof": "proofs/QMOA-027.md",
+    "coverage": "部分重合：Hontarenko–Życzkowski 2026 V2 S5 给出奇素数幂 q、2k+2≤2q 的母 AME，合并两方直接覆盖 m=q²；全部测量结果及任意 m 的区间为从该文献母态进一步推导，非原文明确 QMOA。另有 Feng、已有 QMDS 等分支。 V107边界：Hermitian母AME可合并两方给m=q²，Feng例3亦给端点；旧QMDS及同质m=q已知；剩余：内部连续首维中未明确外部给出的区间；母态推导单列。",
+    "dependencies": [
+      "lem:conditional",
+      "lem:mds"
+    ],
+    "bibliography": [
+      "hont"
+    ],
+    "priority_status": "部分重合",
+    "proof_status": "三分支复核：CRT、自对偶扩展RS及其子码、Hontarenko–Życzkowski V2 S5 成对测量；全部测量结果局部 Weyl 等价与 k−1 交叉偏迹推导复读通过。文献母态证明不重复形式化。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-028",
+    "title": "含公共素数幂因子的局部维数",
+    "group": "一般多体",
+    "source": "III24:th:overlap",
+    "strength": "一般 k",
+    "statement": "设 $R,n,k$ 为正整数，$n\\ge2k$、$k\\ge2$。设 $I_\\lambda\\subseteq[n]$，$q_\\lambda$ 为素数幂，且 $2k\\le|I_\\lambda|\\le q_\\lambda$。令 $\\nu_\\lambda=|I_\\lambda|-2k$，置\n\\[\n V=\\prod_\\lambda V_\\lambda,\\qquad\n V_\\lambda=\n \\begin{cases}\\F_{q_\\lambda},&\\nu_\\lambda=0,\\\\\n \\F_{q_\\lambda}^{\\nu_\\lambda},&\\nu_\\lambda>0,\\end{cases}\n \\qquad\n G=\\prod_{\\nu_\\lambda=0}q_\\lambda\\prod_{\\nu_\\lambda>0}q_\\lambda^2 .\n\\]\n设 $s_i\\ge1$，$d_i=s_i\\prod_{\\lambda:i\\in I_\\lambda} q_\\lambda\\ge2$，记\n$\\mathcal A=\\prod_i\\{0,\\ldots,s_i-1\\}$。设有两个映射\n\\[\n \\alpha:\\mathcal A\\to\\{0,\\ldots,P-1\\},\\qquad\n \\beta:\\mathcal A\\to\\{0,\\ldots,M-1\\},\n\\]\n满足下列两个条件（$d_H$ 表示两个向量不同坐标的个数）：\n\\[\n\\begin{array}{ll}\n\\alpha(u)\\ne\\alpha(u'),&1\\le d_H(u,u')\\le k-1,\\\\\n\\beta(u)\\ne\\beta(u'),&1\\le d_H(u,u')\\le k.\n\\end{array}\n\\]若 $V$ 中某 $P$ 元集合有 $B$ 个互不相交的平移集合，则对任意满足\n\\begin{equation}\n gM\\le m\\le gB,\\qquad m\\ge2,\\qquad 1\\le g\\le G\n\\end{equation}\n的整数 $g,m$，均存在\n\\[\n \\operatorname{QMOA}(R,n+1,(m,d_1,\\ldots,d_n),k).\n\\]\n这里 $m,g,P,M,B$ 均为正整数。特别地，若 $B\\ge2M-1$，则对 $[M,GB]$ 中的每个整数 $m\\ge2$，上述 QMOA 均存在。",
+    "proof": "proofs/QMOA-028.md",
+    "coverage": "部分重合：s_i=1 来自第26号；Feng 逐素数指数平衡且位点足够子族可交叉覆盖；对跨域扩展非齐次因子一般族未发现完全相同明确定理（非全面优先权证明）。 V107边界：s_i=1时与026在相应层条件交集；Feng逐素数测试通过者；剩余：有额外辅助因子及具体编号、非平衡层的其余。",
+    "dependencies": [
+      "lem:cauchy"
+    ],
+    "bibliography": [],
+    "priority_status": "部分重合",
+    "proof_status": "跨域 Cauchy 核约束、同组平移不变、互不相交平移及两种偏迹分组逐式复核；548个模素数线性约束满秩验证。特征2二次相位由原稿解析公式支持。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-029",
+    "title": "长阵列参数的充分条件",
+    "group": "一般多体",
+    "source": "III24:th:long",
+    "strength": "一般 k",
+    "statement": "设 $R,k,\\nu,n$ 为正整数，$k\\ge2$、$\\nu\\ge1$、$n\\ge2k+\\nu$。设 $I\\subseteq[n]$，$|I|=2k+\\nu$。设 $s_i\\ge1$，$d_i=q^{\\mathbf1_{i\\in I}}s_i\\ge2$。若素数幂 $r\\ge\\max(n,s_1,\\ldots,s_n)$，素数 $q\\ge r^k+r^{k-1}$，则对满足下式的每个整数 $m$，均存在\n$\\operatorname{QMOA}(R,n+1,(m,d_1,\\ldots,d_n),k)$：\n\\begin{equation}\n 2\\le m\\le q^{\\nu+1}\\left\\lfloor q/r^{k-1}\\right\\rfloor .\n\\end{equation}",
+    "proof": "proofs/QMOA-029.md",
+    "coverage": "部分重合：第28号相关框架，Feng 方法的位点条件子族；两种编号法扩大到 m≥2，非平凡范围仍待查。 V107边界：与028编号层及Feng位点子族相交；剩余：低m及非平衡层；严格扣除用028达到的同一范围。",
+    "dependencies": [
+      "lem:cauchy"
+    ],
+    "bibliography": [],
+    "priority_status": "部分重合",
+    "proof_status": "两种编号构造逐式复核，组内消去与整数区间衔接通过；依赖第28号 Cauchy 引理。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-030",
+    "title": "一般强度二的局部维数组构造",
+    "group": "一般多体",
+    "source": "III24:th:tight",
+    "strength": "2",
+    "statement": "设 $R,\\ell,q$ 为正整数，$a_i\\ge2$（$1\\le i\\le\\ell$）为整数，令 $h=\\prod_{i=1}^\\ell a_i$。若 $q\\ge\\max_{1\\le i\\le\\ell}a_i^2$，则存在\n\\[\n \\operatorname{QMOA}(R,\\ell+4,(a_1,\\ldots,a_\\ell,q,q,q,qh),2).\n\\]",
+    "proof": "proofs/QMOA-030.md",
+    "coverage": "部分重合：h|q 且 q/h≠2 子族由既有四体态张量推出；Antipin 2024 已有等距构造框架，不据此宣称覆盖全部具体维数组。 V107边界：h|q且q/h≠2母态张量；Antipin等距工具；剩余：其余非整除q等具体参数，逐层障碍可作筛选。",
+    "dependencies": [
+      "eq:tightblock"
+    ],
+    "bibliography": [
+      "bose",
+      "bruzda"
+    ],
+    "priority_status": "部分重合",
+    "proof_status": "四种保留对分类复核：频率 u+a_i v 在 q≥a_i² 时互异，Bell 投影平均及母态单方交叉偏迹消去；母四体六维依公开二酉矩阵。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-031",
+    "title": "奇数体多个辅助维数的充要条件",
+    "group": "一般多体",
+    "source": "III24:th:indep",
+    "strength": "一般 k",
+    "statement": "设 $k\\ge2$、$s_1,\\ldots,s_k\\ge2$，记 $M=\\prod_i s_i$、$s=\\min_i s_i$。设正整数 $Q$ 满足：\n\\begin{enumerate}[label=(\\roman*)]\n\\item $M^2\\mid Q$；\n\\item $Q$ 的每个极大素数幂因子均不小于 $2k$；\n\\item\n\\begin{equation}\n Q^2\\ge M^3 C(k,M)\\left(1+12\\left\\lceil s^2/4\\right\\rceil(M^2-M)\\right).\n\\end{equation}\n\\end{enumerate}\n则对任意正整数 $R$ 和整数 $m\\ge2$，\n\\[\n \\operatorname{QMOA}(R,2k+1,(m,Q^{[k]},Qs_1,\\ldots,Qs_k),k)\n\\]\n存在当且仅当 $M\\le m\\le Q^2s^2/M$。",
+    "proof": "proofs/QMOA-031.md",
+    "coverage": "与第10、13、32号有内部交集；Feng 2023 的逐素数层方法要求 M|m，且 m 的素因子均整除Q。Q=5904例全区间11619061个m中仅45个满足层平衡，AG及定理20充分条件均不通过；这不是排除其他文献方法。全区间定理是优先原创候选。 V107边界：M|m且m素因子均整除Q是素数层必要条件；与010/013/032交集；剩余：优先M∤m或m有Q外素因子；其余未命中AG/Feng20的参数。",
+    "dependencies": [
+      "eq:cap",
+      "eq:exact",
+      "eq:gramcriterion",
+      "eq:ind-gram",
+      "lem:gram",
+      "lem:matching",
+      "lem:tracephase"
+    ],
+    "bibliography": [],
+    "priority_status": "部分重合",
+    "proof_status": "V24 全证明链逐式复核通过：必要界、Cauchy同组相位、Gram偏迹、最小维因子边缘、Weyl差映射、匹配补偿和容量衔接。详见 audit-31-32-v106.md；未形式化、未外审。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-032",
+    "title": "降低一般参数构造的维数门槛",
+    "group": "一般多体",
+    "source": "III24:th:lowcap",
+    "strength": "一般 k",
+    "statement": "设 $k\\ge2$、$s_1,\\ldots,s_k\\ge2$，记 $s=\\min_i s_i$、$M=\\prod_i s_i$，并假设 $s\\mid s_i$ 对所有 $i$ 成立。令 $p_*$ 为 $M$ 的最小素因子，记\n\\[\n C_*=\\prod_{p\\mid M,\\ p\\ne p_*}\\frac p{p-1}.\n\\]\n假设正整数 $Q$ 满足下列条件：\n\\begin{enumerate}[label=(\\roman*)]\n\\item $(M/s)^2\\mid Q$；\n\\item $Q$ 的每个极大素数幂因子均不小于 $2k$，且对每个 $p\\mid M$ 有 $p^{v_p(Q)}\\ge2kp$；\n\\item\n\\begin{equation}\n Q\\ge\\max\\left\\{sM,\\ \\frac{M^2}{s^2}C_*,\\\n \\frac{M}{s}\\sqrt{(2M-1)C(k,M)}\\right\\}.\n\\end{equation}\n\\end{enumerate}\n则对任意正整数 $R$ 和整数 $m\\ge2$，\n\\[\n \\operatorname{QMOA}(R,2k+1,(m,Q^{[k]},Qs_1,\\ldots,Qs_k),k)\n\\]\n存在当且仅当 $M\\le m\\le Q^2s^2/M$。",
+    "proof": "proofs/QMOA-032.md",
+    "coverage": "与31号重合处不重复计数。Feng 逐素数层要求 M|m；五个原稿实例仅7、9、9、7、25个m满足层平衡，其中7、9、9、7、20个通过AG或定理20测试。非整除连续范围是优先原创候选，非全球首创认证。 V107边界：与031重叠处一次计；逐层已知测试通过者；剩余：优先非整除全区间，尤其较低Q且031不适用。",
+    "dependencies": [
+      "eq:density",
+      "eq:exact",
+      "eq:ind-gram",
+      "eq:ind-state",
+      "eq:k-move",
+      "eq:spectralbatch",
+      "lem:cauchy",
+      "lem:gram",
+      "lem:lowbatch",
+      "lem:tracephase",
+      "th:indep"
+    ],
+    "bibliography": [],
+    "priority_status": "部分重合",
+    "proof_status": "V24 全证明链逐式复核通过：低段核、phaseplane、谱批次（k=2和k≥3）、Gauss系数、方向回填与容量分配。五种群的30个删项集合精确有理数复算；有限测试不替代一般证明。未形式化、未外审。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-033",
+    "title": "素数幂辅助维数推论",
+    "group": "一般多体",
+    "source": "III24:cor:lowpowers",
+    "strength": "一般 k",
+    "statement": "设 $R,k$ 为正整数，$k\\ge3$，$p$ 为素数，$a_i$ 为正整数（$1\\le i\\le k$）。令 $s_i=p^{a_i}$，$D=\\sum_i a_i$、$a=\\min_i a_i$、$d=\\lceil\\log_p(2k)\\rceil$。若下列两个条件之一成立：\n\\begin{enumerate}[label=(\\roman*)]\n \\item $p=2$，$Q=2^t$，且\n \\[\n t\\ge\\max\\{2(D-a),\\lceil(3D-2a+d)/2\\rceil\\};\n \\]\n \\item $p$ 为奇素数，$Q=up^t$，其中 $u\\ge1$ 为整数，$\\gcd(u,p)=1$，$u$ 的每个极大素数幂因子均不小于 $2k$（$u=1$ 时该条件为空），且\n \\[\n t\\ge2(D-a),\\qquad u^2 p^{2t-2(D-a)-d+1}\\ge2M-1,\n \\]\n\\end{enumerate}\n则\n\\[\n \\operatorname{QMOA}(R,2k+1,(m,Q^{[k]},Qs_1,\\ldots,Qs_k),k)\n \\text{ 存在}\n \\quad\\Longleftrightarrow\\quad M\\le m\\le Q^2s^2/M.\n\\]\n其中 $M=p^D$、$s=p^a$。",
+    "proof": "proofs/QMOA-033.md",
+    "coverage": "032的素数幂特化，内部推论，不独立计数。",
+    "dependencies": [
+      "th:lowcap"
+    ],
+    "bibliography": [],
+    "priority_status": "内部推论",
+    "proof_status": "逐项核实032的整除、域大小、三项容量条件及p=2不等式，代数推导通过。 见 audit-foundations-v110.md；未形式化/外审。",
+    "attribution": "内部推论／汇总（不独立计数）"
+  },
+  {
+    "id": "QMOA-034",
+    "title": "七体强度三的93个参数",
+    "group": "一般多体",
+    "source": "III24:cor:16end",
+    "strength": "3",
+    "statement": "设 $R,t$ 为正整数，$t\\ge4$，令 $Q=2^t$、$B=Q^2/16$。对整数 $0\\le r\\le7$，按下表定义 $h_r$。\n\\[\n \\begin{array}{c|rrrrrrrr}\n r&0&1&2&3&4&5&6&7\\\\ \\hline\n h_r&0&7&3&7&1&7&3&7\n \\end{array}\n\\]\n在 $(m,Q,Q,Q,2Q,2Q,2Q)$ 上，若整数 $m,j$ 满足\n\\begin{equation}\n m=8(h_r+j+1)-r,\\qquad 0\\le j\\le B-1-h_r ,\n\\end{equation}\n则存在\n\\[\n \\operatorname{QMOA}(R,7,(m,Q,Q,Q,2Q,2Q,2Q),3).\n\\]\n特别地，$Q=16$ 时，本推论给出以下 $93$ 个第一子系统的局部维数：\n\\[\n \\{8,12,16,20,24\\}\\ \\cup\\\n \\{26,28,\\ldots,54\\}\\ \\cup\\\n \\bigl([56,128]\\cap\\Z\\bigr).\n\\]",
+    "proof": "proofs/QMOA-034.md",
+    "coverage": "部分重合：Q=16 的93个参数中8、32、64、128为 Feng 位点法可推出，剩余89仅为相对该方法未覆盖；Q≥32 的全部由第32号覆盖。 93例中5例逐素数平衡，4例经AG判据通过（8,32,64,128），Feng20为0。 V107边界：Q≥32由032；Q=16中m=8,32,64,128通过AG；剩余：仅Q=16的另外89个相对该特定测试未覆盖。",
+    "dependencies": [
+      "eq:binary-intervals",
+      "eq:density",
+      "eq:ind-gram",
+      "eq:ind-state",
+      "eq:k-move",
+      "eq:spectralbatch",
+      "lem:gram",
+      "lem:lowbatch",
+      "th:lowcap"
+    ],
+    "bibliography": [],
+    "priority_status": "部分重合",
+    "proof_status": "整数参数集合及位点覆盖核验通过；完整一般构造尚未独立机械验证",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-035",
+    "title": "具有辅助整数因子的五体构造（恢复条目）",
+    "group": "五体",
+    "strength": "2",
+    "source": "I39:th:aux",
+    "proof": "proofs/QMOA-035.md",
+    "priority_status": "部分重合",
+    "coverage": "平方分支全归008。独立素数层必须满足a³h²|m且m|aQ²；重点保留a|m而违反其一的非平方分支（还须满足原定理）。方法未命中不等于全球首创。",
+    "proof_status": "必要界、平方重写及十种约化详细复核；三组有限证书共132个交叉矩阵和18个平均边缘复跑通过。母族K(Q)仍依001。 详见 audit-five-v108.md 或 legacy-placement-v108.md。未形式化/外审。",
+    "statement": "设 $Q\\ge3$、$a\\ge2$、$h\\ge1$、$2\\le t,u\\le ah$ 均为整数。令 $s=a^2h$、$S=tsu$，并设 $m\\ge2$ 为整数。若\n\\[\n a^3h^2\\le m\\le aK(Q),\\qquad a\\mid m,\n\\]\n则存在参数为 $(m,aQt,Qs,Qu,QS)$ 的 QMOA，且相应二均匀态可取为等模态。\n当 $K(Q)=Q^2$ 且 $a\\mid m$ 时，上述两个界为充要条件。\n此外，若 $a=r^2$（$r\\ge2$ 为整数）且 $r\\mid u$，则在 $a^3h^2\\le m\\le K(rQ)$ 时同样存在，不要求 $a\\mid m$。",
+    "dependencies": [
+      "eq:cross",
+      "th:product"
+    ],
+    "bibliography": [],
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-036",
+    "title": "七体强度三：后六方四维",
+    "group": "七体",
+    "strength": "3",
+    "source": "LegacyAtlas2026-12-22:3.6",
+    "statement": "对于任意整数 $R\\ge1$ 及 $2\\le m\\le16$，存在 $\\operatorname{QMOA}(R,7;(m,4,4,4,4,4,4),3)$。",
+    "proof": "proofs/QMOA-036.md",
+    "coverage": "同维 m=4 已知；端点 m=16 由 Grassl–Rötteler (2015) 的纯 [[6,2,3]]_4 母码直接纯化推出（非原文QMOA明文）。其余13组为嵌套码具体构造候选，不主张新母码。",
+    "dependencies": [],
+    "bibliography": [],
+    "priority_status": "部分重合",
+    "proof_status": "GF16 原枚举及新增3465项低重量误差排除通过；辛实现、字符投影、交叉偏迹与纯化端点证明复核。 见 audit-legacy-v109.md；未外审/形式化。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-037",
+    "title": "七体强度三：后六方六维或十维",
+    "group": "七体",
+    "strength": "3",
+    "source": "LegacyAtlas2026-12-22:4.5–4.9",
+    "statement": "设 $R$ 为正整数。当 $q=6$ 且 $m\\in\\{2,3,\\ldots,24\\}\\cup\\{27\\}$，或 $q=10$ 且 $2\\le m\\le65$ 时，存在 $\\operatorname{QMOA}(R,7;(m,q,q,q,q,q,q),3)$。",
+    "proof": "proofs/QMOA-037.md",
+    "coverage": "q=6,m=6 和 q=10,m=10 为 Shi 等2026同维结果；q=6,m=3,9 及 q=10,m=2..25（排除10）为母态/内部条件族推导。剩余21+40组候选，均超出独立素数层纯态张量法，未声称全球首创。",
+    "dependencies": [],
+    "bibliography": [],
+    "priority_status": "部分重合",
+    "proof_status": "全部40260项直接线性像排除、两套三方跨割核验及三元组46655稳定子指标复算通过。 见 audit-legacy-v109.md；未外审/形式化。",
+    "attribution": "部分重合／其余范围候选"
+  },
+  {
+    "id": "QMOA-038",
+    "title": "七体强度三：六倍局部维数的条件推广",
+    "group": "七体",
+    "strength": "3",
+    "source": "LegacyAtlas2026-12-22:4.10",
+    "statement": "若 $s$ 维六方上存在 $s^2$ 个共同等模三均匀条件态，且任意两方交叉偏迹满足 $\\operatorname{Tr}_{T^c}|g_i\\rangle\\langle g_j|=\\delta_{ij}I_T/s^2$，则 $q=6s$ 时，$2\\le m\\le23s^2$ 或 $m=3h$（$1\\le h\\le9s^2$）的局部维数组 $(m,q,q,q,q,q,q)$ 存在强度3的QMOA。",
+    "proof": "proofs/QMOA-038.md",
+    "coverage": "内部张量推论；若6s满足027，普通存在性已覆盖。共同等模仍为旧定理假设；不能由普通母态自动推得此附加性质。",
+    "dependencies": [
+      "QMOA-037"
+    ],
+    "bibliography": [],
+    "priority_status": "内部推论",
+    "proof_status": "逐方张量和完整三元组平均复核；不将整组分支误写成连续区间。 见 audit-legacy-v109.md；未外审/形式化。",
+    "attribution": "内部推论／汇总（不独立计数）"
+  },
+  {
+    "id": "QMOA-039",
+    "title": "七体强度三含四维因子的合数维数推广",
+    "group": "七体",
+    "strength": "3",
+    "source": "LegacyAtlas2026-12-22:5.1",
+    "statement": "设 $q=4u$，$u>1$ 为奇数且每个极大素数幂因子均至少为 $5$。对于任意正整数 $R$，七体 $\\operatorname{QMOA}(R,7;(m,q,q,q,q,q,q),3)$ 存在当且仅当 $2\\le m\\le q^2$。",
+    "proof": "proofs/QMOA-039.md",
+    "coverage": "内部张量推论：依036及027；同维m=q已知，m=q²由端点母态张量推导；4不满足027的k=3门槛，故保留本条但不独立计数。",
+    "dependencies": [
+      "QMOA-036",
+      "QMOA-027"
+    ],
+    "bibliography": [],
+    "priority_status": "内部推论",
+    "proof_status": "q=4u，u各极大素数幂≥5；三方均匀、两方交叉偏迹、Schmidt界复核。 见 audit-legacy-v109.md；未外审/形式化。",
+    "attribution": "内部推论／汇总（不独立计数）"
+  }
+]

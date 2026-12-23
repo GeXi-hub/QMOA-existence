@@ -1,0 +1,24 @@
+[
+  {
+    "source": "I39",
+    "sha256": "791ed3b63beda7883563184a75333ee5a2c0aca09d61931c57edb50b63fac2ad",
+    "auxiliary_blocks": 16,
+    "label_snippets": 50
+  },
+  {
+    "source": "III24",
+    "sha256": "19ae7f5249dca86f133b99a1cb44e7f9c2d7c7d9ed27b9974c8ba1dd22cd8200",
+    "auxiliary_blocks": 18,
+    "label_snippets": 83
+  },
+  {
+    "source": "Seven8",
+    "sha256": "e57b3bdfaa4e64c2522f9a00b66c7a72621016296dd868e928320860e6bbc753",
+    "scope": "强化性质"
+  },
+  {
+    "source": "LegacyAtlas2026-12-22",
+    "sha256": "40e8107786c4b777e1fca060ab7177df6c5b9db66b29ac4cf05613156cee35d3",
+    "scope": "旧图谱定理3.6、4.5–4.10，仅恢复数学结论和证书；原PDF不附"
+  }
+]

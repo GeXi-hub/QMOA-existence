@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these proof notes or verification programs, please cite this version and the cited original sources."
+title: "Quantum Mixed Orthogonal Arrays: Existence Results"
+authors:
+  - family-names: "gexi"
+    orcid: "https://orcid.org/0009-0009-3316-5622"
+version: "1.1.0"
+date-released: 2026-12-23
+repository-code: "https://github.com/GeXi-hub/QMOA-existence"
+type: software

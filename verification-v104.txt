@@ -1,0 +1,6 @@
+6-body wheel: 20 integer unit determinants
+Q=2 projection: 6 pair and 4 single exact marginals; rotation averages n=2..6
+Cauchy constraint systems: 548 full column rank checks
+Seven-party phase stitching: dynamic program d<=300 and uniform threshold checks
+Coset V8 q=5,d=4: 15 exact pair marginals; 24 exact cross-traces
+Coset V8 q=9,d=4: 15 exact pair marginals; 24 exact cross-traces

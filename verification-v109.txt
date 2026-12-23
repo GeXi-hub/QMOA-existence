@@ -1,0 +1,11 @@
+6 23 15 injective signature tests 20 invertible cross-blocks
+10 65 15 injective signature tests 20 invertible cross-blocks
+6 27 15 injective signature tests 
+q6 grouped stabilizer tests 12
+GF16 C and S weights 4 5 S nonzero 255
+6 23 3795 direct image exclusions; kernel checks PASS
+10 65 31200 direct image exclusions; kernel checks PASS
+6 27 5265 direct image exclusions; kernel checks PASS
+3465 nonzero weight <=2 errors excluded from Hermitian dual of S
+6 only possible product-layer first dimensions: [3, 9]
+10 only possible product-layer first dimensions: [5, 25]

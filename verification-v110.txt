@@ -1,0 +1,20 @@
+001 Pauli weights, commutators, and five finite additive-set tests PASS
+002 10 binary-cut ranks and 1626 finite exponent decompositions and p=5 bounds PASS
+003 (4,4,6,6,6): all ten Gram matrices exact PASS
+005 coloring support and central exact cosine condition n=3..100 PASS
+007 -> 004: 3808 finite implication checks PASS
+006 six-order array check PASS
+Appendix F: (3,b,2b,2b,2b), b=4 192 10/10 exact
+Appendix F: (3,b,2b,2b,2b), b=5 300 10/10 exact
+Appendix F: (3,b,2b,2b,2b), b=7 588 10/10 exact
+Lemma 3.4, g=2 144 10/10 exact
+Lemma 3.4, g=3 324 10/10 exact
+Lemma 3.4, g=4 576 10/10 exact
+Lemma 3.4, g=5 900 10/10 exact
+Lemma 3.4, g=6 1296 10/10 exact
+Lemma 3.4, g=7 1764 10/10 exact
+Lemma 3.4, g=8 2304 10/10 exact
+Lemma 3.4, g=9 2916 10/10 exact
+Lemma 3.4, g=10 3600 10/10 exact
+q=6: 72 phase histograms exact
+q=10: 30 phase pairs exact

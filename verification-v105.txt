@@ -1,0 +1,71 @@
+
+=== verify_QMOA_cases.py ===
+Exact 23444: all 10 marginals PASS
+Exact 36888: all 10 marginals PASS
+Exact 23336: all 10 marginals PASS
+
+=== verify_QMOA_33444.py ===
+46-point exact coefficient verification and polynomial counts: PASS
+Integer determinant, inverse bounds, residual bounds, Hessian: PASS
+
+=== verify_phase_tables.py ===
+Appendix F: (3,b,2b,2b,2b), b=4 192 10/10 exact
+Appendix F: (3,b,2b,2b,2b), b=5 300 10/10 exact
+Appendix F: (3,b,2b,2b,2b), b=7 588 10/10 exact
+Lemma 3.4, g=2 144 10/10 exact
+Lemma 3.4, g=3 324 10/10 exact
+Lemma 3.4, g=4 576 10/10 exact
+Lemma 3.4, g=5 900 10/10 exact
+Lemma 3.4, g=6 1296 10/10 exact
+Lemma 3.4, g=7 1764 10/10 exact
+Lemma 3.4, g=8 2304 10/10 exact
+Lemma 3.4, g=9 2916 10/10 exact
+Lemma 3.4, g=10 3600 10/10 exact
+q=6: 72 phase histograms exact
+q=10: 30 phase pairs exact
+
+=== verify_nine_frame.py ===
+Exact frame / unitarity / group orthogonality / averaged Bell projectors: PASS
+
+=== verify_restored_aux.py ===
+Restored theorem a=2,h=1,t=2,u=2,M=8: all 32 cross-trace matrices and 6 averaged pairs PASS
+Restored theorem a=2,h=1,t=2,u=2,M=9: all 36 cross-trace matrices and 6 averaged pairs PASS
+Restored theorem a=2,h=2,t=2,u=2,M=16: all 64 cross-trace matrices and 6 averaged pairs PASS
+
+=== verify_six_seven.py ===
+exact finite-field checks q= 3 labels= 12 nonzero-cross cases= 12
+six-body endpoint (2,12,3,3,3,3): all 15 exact reductions PASS
+seven-body (36,2,2,3,3,3,3): all 21 exact reductions PASS
+seven-body (81,3,3,3,3,3,3): all 21 exact reductions PASS
+exact finite-field checks q= 4 labels= 32 nonzero-cross cases= 64
+six-body endpoint (2,32,4,4,4,4): all 15 exact reductions PASS
+exact finite-field checks q= 8 labels= 128 nonzero-cross cases= 256
+exact finite-field checks q= 9 labels= 162 nonzero-cross cases= 324
+exact finite-field checks q= 16 labels= 512 nonzero-cross cases= 1024
+
+=== verify_parameter_arithmetic.py ===
+Q=12: 41 listed parameters and arithmetic PASS
+Q=18: 89 listed parameters and arithmetic PASS
+
+ALL EXACT VERIFICATIONS PASSED
+
+9 qubits: 4950 codeword pairs; 36 rank checks
+11 qubits: 86320 codeword pairs; 5720 rank checks; 104 groups; Z10 Z11 compression zero
+q=6 partition (0, 1) : 1296 exact inner products
+q=6 partition (0, 2) : 1296 exact inner products
+q=6 partition (0, 3) : 1296 exact inner products
+q= 10 : balance and 30 pair congruences passed
+q= 14 : balance and 42 pair congruences passed
+Corollary 5.9: 93 distinct parameters, 28 undecided by corollary.
+5 qubits: projected one-party error condition; 10 rank checks
+7 qubits: projected one-party error condition; 21 rank checks
+408-dimensional code graph: 55 rank checks; first vertex has neighbours 10,11; no codeword verification
+General mod-4 construction: 43 primes from 7 through 199 passed.
+All included checks passed.
+q=10 exact two-subsystem reductions checked: 100
+q=14 exact two-subsystem reductions checked: 140
+6 23 15 injective signature tests 20 invertible cross-blocks
+10 65 15 injective signature tests 20 invertible cross-blocks
+6 27 15 injective signature tests 
+q6 grouped stabilizer tests 12
+GF16 C and S weights 4 5 S nonzero 255

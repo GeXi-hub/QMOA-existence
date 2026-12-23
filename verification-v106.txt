@@ -1,0 +1,32 @@
+9 qubits: 4950 codeword pairs; 36 rank checks
+11 qubits: 86320 codeword pairs; 5720 rank checks; 104 groups; Z10 Z11 compression zero
+q=6 partition (0, 1) : 1296 exact inner products
+q=6 partition (0, 2) : 1296 exact inner products
+q=6 partition (0, 3) : 1296 exact inner products
+q= 10 : balance and 30 pair congruences passed
+q= 14 : balance and 42 pair congruences passed
+Corollary 5.9: 93 distinct parameters, 28 undecided by corollary.
+5 qubits: projected one-party error condition; 10 rank checks
+7 qubits: projected one-party error condition; 21 rank checks
+408-dimensional code graph: 55 rank checks; first vertex has neighbours 10,11; no codeword verification
+General mod-4 construction: 43 primes from 7 through 199 passed.
+All included checks passed.
+q=10 exact two-subsystem reductions checked: 100
+q=14 exact two-subsystem reductions checked: 140
+exact direction refill: {2: 3} M 8 directions 7 N0 7 deletions 6
+exact direction refill: {3: 3} M 27 directions 13 N0 26 deletions 6
+exact direction refill: {2: 3, 3: 1} M 24 directions 15 N0 30 deletions 6
+exact direction refill: {2: 2, 3: 2} M 36 directions 19 N0 47 deletions 6
+exact direction refill: {2: 2, 3: 1, 5: 1} M 60 directions 15 N0 88 deletions 6
+COVER 3 5904 (2, 2, 3) 12 11619072 11619061 45 0 0 0
+COVER 3 32 (2, 2, 2) 8 512 505 7 7 3 7
+COVER 3 64 (2, 2, 2) 8 2048 2041 9 9 6 9
+COVER 4 256 (2, 2, 2, 4) 32 8192 8161 9 9 4 9
+COVER 4 729 (3, 3, 3, 3) 81 59049 58969 7 7 5 7
+COVER 3 432 (2, 2, 6) 24 31104 31081 25 20 0 20
+015 130 balance 6 AG 0 Feng20 0 other known 0
+016 4 balance 0 AG 0 Feng20 0 other known 0
+017 1 balance 0 AG 0 Feng20 0 other known 0
+034 93 balance 5 AG 4 Feng20 0 other known 0
+036 15 balance 4 AG 0 Feng20 0 other known 1
+037 88 balance 14 AG 0 Feng20 0 other known 25

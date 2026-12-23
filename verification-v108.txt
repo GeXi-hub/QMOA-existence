@@ -1,0 +1,23 @@
+### verify_QMOA_33444.py
+46-point exact coefficient verification and polynomial counts: PASS
+Integer determinant, inverse bounds, residual bounds, Hessian: PASS
+### verify_adjacent.py
+Both four-dimensional boundary matrices: exact orthogonality and weighted diagonal/twirl checks PASS
+q=33: 16 squared lengths, triangle/polygon inequalities and h>=13 uniform bound PASS
+Boundary partition and sign checks: odd h<=201, gcd(h,3)=1 PASS
+q=16: quotient basis and all seven Gray edges PASS
+Odd-factor pairing: q=27,45,105,315 PASS
+### verify_nine_bells.py
+PASS: nine unit vectors, within-group orthogonality, exact 9/4 tight-frame identity, and Pauli-basis twirl.
+### verify_restored_aux.py
+Restored theorem a=2,h=1,t=2,u=2,M=8: all 32 cross-trace matrices and 6 averaged pairs PASS
+Restored theorem a=2,h=1,t=2,u=2,M=9: all 36 cross-trace matrices and 6 averaged pairs PASS
+Restored theorem a=2,h=2,t=2,u=2,M=16: all 64 cross-trace matrices and 6 averaged pairs PASS
+### verify_legacy7.py
+6 23 15 injective signature tests 20 invertible cross-blocks
+10 65 15 injective signature tests 20 invertible cross-blocks
+6 27 15 injective signature tests 
+q6 grouped stabilizer tests 12
+GF16 C and S weights 4 5 S nonzero 255
+004 range arithmetic: 7300 finite triples; 017,020,021 same-scale IrMOA and prime-layer obstructions PASS
+035 necessary divisibility:  96051 finite parameter cases PASS
