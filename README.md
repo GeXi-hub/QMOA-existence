@@ -2,6 +2,10 @@
 
 **gexi · Version 1.1.0 · 23 December 2026**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25553970.svg)](https://doi.org/10.5281/zenodo.25553970) · [All versions (concept DOI)](https://doi.org/10.5281/zenodo.25553969) · [ORCID](https://orcid.org/0009-0009-3316-5622)
+
+**[Download the complete versioned archive](https://github.com/GeXi-hub/QMOA-existence/releases/tag/v1.1.0)** · 126 files · SHA-256: `a8847a4bfaca0fccce1dac79649667c426de975071df4bf453ee3a3fc25af2cc`
+
 An existence-results archive for heterogeneous quantum mixed orthogonal arrays (QMOAs), using the double-sum definition of Pang, Zhang and Zhang. It records theorem statements, mathematical proofs, computational certificates and scoped comparisons with the literature. The AME existence archive, comprehensive quantum-combinatorial archive and separate literature survey are not duplicated here.
 
 ## Research highlights
