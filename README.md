@@ -13,6 +13,9 @@
 
 An existence-results archive for heterogeneous quantum mixed orthogonal arrays (QMOAs), using the double-sum definition of Pang, Zhang and Zhang. It records theorem statements, mathematical proofs, computational certificates and scoped comparisons with the literature. The AME existence archive, comprehensive quantum-combinatorial archive and separate literature survey are not duplicated here.
 
+
+**[Theorem-by-theorem literature coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html)** · [Living literature survey](https://gexi-hub.github.io/QMOA-existence-survey/) · compare exact points and broader source methods; no global priority certification.
+
 ## Latest research increment — 23 December 2026
 
 **[Seven-party strength-three classification and certificates](qmoa-dec23-strength3.md)** · [Live register](results-live.json)
@@ -36,51 +39,51 @@ The archive uses the [Pang double-sum definition](https://doi.org/10.1587/transf
 
 | Record | Subject | Parties | Strength | Attribution status |
 |---|---|---|---|---|
-| [QMOA-001](proofs/QMOA-001.md) | Five parties with one variable local dimension | 5 parties | 2 | Partial overlap / scoped candidate |
-| [QMOA-002](proofs/QMOA-002.md) | Five local dimensions that are powers of a common integer | 5 parties | 2 | Partial overlap / scoped candidate |
-| [QMOA-003](proofs/QMOA-003.md) | Five parties with three equal local dimensions | 5 parties | 2 | Partial overlap / scoped candidate |
-| [QMOA-004](proofs/QMOA-004.md) | Five-party common-factor construction | 5 parties | 2 | Partial overlap / scoped candidate |
-| [QMOA-005](proofs/QMOA-005.md) | Five-party construction with first dimension two | 5 parties | 2 | Partial overlap / scoped candidate |
-| [QMOA-006](proofs/QMOA-006.md) | Two sufficient conditions involving common factors | 5 parties | 2 | Partial overlap / scoped candidate |
-| [QMOA-007](proofs/QMOA-007.md) | Five-party construction with a larger common factor | 5 parties | 2 | Partial overlap / scoped candidate |
-| [QMOA-008](proofs/QMOA-008.md) | Five-party local-dimension product construction | 5 parties | 2 | Partial overlap / scoped candidate |
-| [QMOA-009](proofs/QMOA-009.md) | Product constructions from orthogonal arrays | 5 parties | 2 | Partial overlap / scoped candidate |
-| [QMOA-010](proofs/QMOA-010.md) | Five-party construction with two dimension multipliers | 5 parties | 2 | Partial overlap / scoped candidate |
-| [QMOA-011](proofs/QMOA-011.md) | Five-party common-factor criterion | 5 parties | 2 | Partial overlap / scoped candidate |
-| [QMOA-012](proofs/QMOA-012.md) | Five-party corollary with common base dimension | 5 parties | 2 | Internal corollary |
-| [QMOA-013](proofs/QMOA-013.md) | Five-party orthogonal-projection construction | 5 parties | 2 | Partial overlap / scoped candidate |
-| [QMOA-014](proofs/QMOA-014.md) | Five-party orthogonal projection with divisibility conditions | 5 parties | 2 | Partial overlap / scoped candidate |
-| [QMOA-015](proofs/QMOA-015.md) | Five-party parameters involving dimensions 12 or 18 | 5 parties | 2 | Parameter summary |
-| [QMOA-016](proofs/QMOA-016.md) | Four special five-party dimension tuples | 5 parties | 2 | Partial overlap / scoped candidate |
-| [QMOA-017](proofs/QMOA-017.md) | Five parties with dimensions (3,3,4,4,4) | 5 parties | 2 | Priority pending |
-| [QMOA-018](proofs/QMOA-018.md) | Two tensor-product families of five-party parameters | 5 parties | 2 | Internal corollary |
-| [QMOA-019](proofs/QMOA-019.md) | Five parties with dimensions (2,8s,9s,12s,12s) | 5 parties | 2 | Partial overlap / scoped candidate |
-| [QMOA-020](proofs/QMOA-020.md) | Five parties with dimensions (2,s,s,s,2s) and (2,6s,6s,8s,9s) | 5 parties | 2 | Partial overlap / scoped candidate |
-| [QMOA-021](proofs/QMOA-021.md) | Five parties with dimensions (2,q−1,q,q,q) | 5 parties | 2 | Partial overlap / scoped candidate |
-| [QMOA-022](proofs/QMOA-022.md) | General strength-two classification with one variable initial dimension | General | 2 | Partial overlap / scoped candidate |
-| [QMOA-023](proofs/QMOA-023.md) | Strength-two construction with an odd number of qubit subsystems | General | 2 | Partial overlap / scoped candidate |
-| [QMOA-024](proofs/QMOA-024.md) | Six-party results with dimensions (a,b,q,q,q,q) | 6 parties | 2 | Partial overlap / scoped candidate |
-| [QMOA-025](proofs/QMOA-025.md) | Seven-party strength-two classification with dimensions (m,d,d,q,q,q,q) | 7 parties | 2 | Partial overlap / scoped candidate |
-| [QMOA-026](proofs/QMOA-026.md) | General dimension construction using linear codes | General | general k | Partial overlap / scoped candidate |
-| [QMOA-027](proofs/QMOA-027.md) | Local dimensions for maximal strength in an odd number of parties | General | general k | Partial overlap / scoped candidate |
-| [QMOA-028](proofs/QMOA-028.md) | Local dimensions with common prime-power factors | General | general k | Partial overlap / scoped candidate |
-| [QMOA-029](proofs/QMOA-029.md) | Sufficient conditions for long arrays | General | general k | Partial overlap / scoped candidate |
-| [QMOA-030](proofs/QMOA-030.md) | General heterogeneous strength-two construction | General | 2 | Partial overlap / scoped candidate |
-| [QMOA-031](proofs/QMOA-031.md) | Exact existence criterion for odd-party arrays with multiple auxiliary dimensions | General | general k | Partial overlap / scoped candidate |
-| [QMOA-032](proofs/QMOA-032.md) | Reduced sufficient threshold for the general construction | General | general k | Partial overlap / scoped candidate |
-| [QMOA-033](proofs/QMOA-033.md) | Prime-power auxiliary-dimension corollary | General | general k | Internal corollary |
-| [QMOA-034](qmoa-dec23-strength3.md) | Exact seven-party strength-three classification; 121 values at q=4 | 7 parties | 3 | Scoped candidate / overlap (live; [archived subset](https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-034.md)) |
-| [QMOA-035](proofs/QMOA-035.md) | Five-party construction with an auxiliary integer factor | 5 parties | 2 | Partial overlap / scoped candidate |
-| [QMOA-036](proofs/QMOA-036.md) | Seven-party strength three: six four-dimensional parties | 7 parties | 3 | Partial overlap / scoped candidate |
-| [QMOA-037](proofs/QMOA-037.md) | Seven-party strength three: six parties of dimension six or ten | 7 parties | 3 | Partial overlap / scoped candidate |
-| [QMOA-038](proofs/QMOA-038.md) | Conditional strength-three extension by a factor of six | 7 parties | 3 | Internal corollary |
-| [QMOA-039](proofs/QMOA-039.md) | Strength-three extension to composite dimensions with factor four | 7 parties | 3 | Internal corollary |
-| [QMOA-040](qmoa-dec23-strength3.md) | Ternary-factor sufficient range | 7 parties | 3 | Scoped candidate / overlap (live) |
-| [QMOA-041](qmoa-dec23-strength3.md) | 26 values at q=6 | 7 parties | 3 | Scoped candidate / overlap (live) |
+| [QMOA-001](proofs/QMOA-001.md) | Five parties with one variable local dimension | 5 parties | 2 | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-001) |
+| [QMOA-002](proofs/QMOA-002.md) | Five local dimensions that are powers of a common integer | 5 parties | 2 | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-002) |
+| [QMOA-003](proofs/QMOA-003.md) | Five parties with three equal local dimensions | 5 parties | 2 | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-003) |
+| [QMOA-004](proofs/QMOA-004.md) | Five-party common-factor construction | 5 parties | 2 | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-004) |
+| [QMOA-005](proofs/QMOA-005.md) | Five-party construction with first dimension two | 5 parties | 2 | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-005) |
+| [QMOA-006](proofs/QMOA-006.md) | Two sufficient conditions involving common factors | 5 parties | 2 | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-006) |
+| [QMOA-007](proofs/QMOA-007.md) | Five-party construction with a larger common factor | 5 parties | 2 | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-007) |
+| [QMOA-008](proofs/QMOA-008.md) | Five-party local-dimension product construction | 5 parties | 2 | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-008) |
+| [QMOA-009](proofs/QMOA-009.md) | Product constructions from orthogonal arrays | 5 parties | 2 | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-009) |
+| [QMOA-010](proofs/QMOA-010.md) | Five-party construction with two dimension multipliers | 5 parties | 2 | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-010) |
+| [QMOA-011](proofs/QMOA-011.md) | Five-party common-factor criterion | 5 parties | 2 | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-011) |
+| [QMOA-012](proofs/QMOA-012.md) | Five-party corollary with common base dimension | 5 parties | 2 | Internal corollary  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-012) |
+| [QMOA-013](proofs/QMOA-013.md) | Five-party orthogonal-projection construction | 5 parties | 2 | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-013) |
+| [QMOA-014](proofs/QMOA-014.md) | Five-party orthogonal projection with divisibility conditions | 5 parties | 2 | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-014) |
+| [QMOA-015](proofs/QMOA-015.md) | Five-party parameters involving dimensions 12 or 18 | 5 parties | 2 | Parameter summary  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-015) |
+| [QMOA-016](proofs/QMOA-016.md) | Four special five-party dimension tuples | 5 parties | 2 | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-016) |
+| [QMOA-017](proofs/QMOA-017.md) | Five parties with dimensions (3,3,4,4,4) | 5 parties | 2 | Priority pending  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-017) |
+| [QMOA-018](proofs/QMOA-018.md) | Two tensor-product families of five-party parameters | 5 parties | 2 | Internal corollary  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-018) |
+| [QMOA-019](proofs/QMOA-019.md) | Five parties with dimensions (2,8s,9s,12s,12s) | 5 parties | 2 | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-019) |
+| [QMOA-020](proofs/QMOA-020.md) | Five parties with dimensions (2,s,s,s,2s) and (2,6s,6s,8s,9s) | 5 parties | 2 | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-020) |
+| [QMOA-021](proofs/QMOA-021.md) | Five parties with dimensions (2,q−1,q,q,q) | 5 parties | 2 | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-021) |
+| [QMOA-022](proofs/QMOA-022.md) | General strength-two classification with one variable initial dimension | General | 2 | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-022) |
+| [QMOA-023](proofs/QMOA-023.md) | Strength-two construction with an odd number of qubit subsystems | General | 2 | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-023) |
+| [QMOA-024](proofs/QMOA-024.md) | Six-party results with dimensions (a,b,q,q,q,q) | 6 parties | 2 | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-024) |
+| [QMOA-025](proofs/QMOA-025.md) | Seven-party strength-two classification with dimensions (m,d,d,q,q,q,q) | 7 parties | 2 | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-025) |
+| [QMOA-026](proofs/QMOA-026.md) | General dimension construction using linear codes | General | general k | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-026) |
+| [QMOA-027](proofs/QMOA-027.md) | Local dimensions for maximal strength in an odd number of parties | General | general k | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-027) |
+| [QMOA-028](proofs/QMOA-028.md) | Local dimensions with common prime-power factors | General | general k | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-028) |
+| [QMOA-029](proofs/QMOA-029.md) | Sufficient conditions for long arrays | General | general k | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-029) |
+| [QMOA-030](proofs/QMOA-030.md) | General heterogeneous strength-two construction | General | 2 | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-030) |
+| [QMOA-031](proofs/QMOA-031.md) | Exact existence criterion for odd-party arrays with multiple auxiliary dimensions | General | general k | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-031) |
+| [QMOA-032](proofs/QMOA-032.md) | Reduced sufficient threshold for the general construction | General | general k | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-032) |
+| [QMOA-033](proofs/QMOA-033.md) | Prime-power auxiliary-dimension corollary | General | general k | Internal corollary  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-033) |
+| [QMOA-034](qmoa-dec23-strength3.md) | Exact seven-party strength-three classification; 121 values at q=4 | 7 parties | 3 | Scoped candidate / overlap (live; [archived subset](https://github.com/GeXi-hub/QMOA-existence/blob/v1.1.0/proofs/QMOA-034.md))  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-034) |
+| [QMOA-035](proofs/QMOA-035.md) | Five-party construction with an auxiliary integer factor | 5 parties | 2 | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-035) |
+| [QMOA-036](proofs/QMOA-036.md) | Seven-party strength three: six four-dimensional parties | 7 parties | 3 | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-036) |
+| [QMOA-037](proofs/QMOA-037.md) | Seven-party strength three: six parties of dimension six or ten | 7 parties | 3 | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-037) |
+| [QMOA-038](proofs/QMOA-038.md) | Conditional strength-three extension by a factor of six | 7 parties | 3 | Internal corollary  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-038) |
+| [QMOA-039](proofs/QMOA-039.md) | Strength-three extension to composite dimensions with factor four | 7 parties | 3 | Internal corollary  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-039) |
+| [QMOA-040](qmoa-dec23-strength3.md) | Ternary-factor sufficient range | 7 parties | 3 | Scoped candidate / overlap (live)  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-040) |
+| [QMOA-041](qmoa-dec23-strength3.md) | 26 values at q=6 | 7 parties | 3 | Scoped candidate / overlap (live)  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-041) |
 
 ## Strengthened results
 
-See [five strengthened records](seven-strengthened.md), [machine-readable register](strengthened-results.json) and [supporting mathematics](proofs/seven8-positive-support.md). These properties require their own hypotheses and are not inferred from ordinary existence.
+See [five strengthened records](seven-strengthened.md), [machine-readable register](strengthened-results.json) and [supporting mathematics](proofs/seven8-positive-support.md). These properties require their own hypotheses and are not inferred from ordinary existence. [All five coverage notes](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#S7-01).
 
 ## Reproducibility
 
@@ -92,3 +95,7 @@ See [five strengthened records](seven-strengthened.md), [machine-readable regist
 Original code: [MIT](LICENSE-CODE); original proof notes and data: [CC BY 4.0](LICENSE-RESULTS.md). Third-party rights are retained. See [citation metadata](CITATION.cff).
 
 ChatGPT assisted with organizing research records, drafting and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation. ChatGPT is not an author.
+
+## Automated literature screening
+
+The [coverage register](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html) distinguishes known parameters, method-derived subfamilies, internal corollaries and remaining priority questions. The [read-only overlap workflow](https://github.com/GeXi-hub/QMOA-existence/actions) runs [point matching](scan_overlap.py) against the public survey when the research register changes. It reports exact membership and review leads, not automatic priority conclusions. The survey also runs the scanner on updates and daily. The frozen research archive, proof files and DOI are unchanged.
