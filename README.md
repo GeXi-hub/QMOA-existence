@@ -1,5 +1,8 @@
 # Quantum Mixed Orthogonal Arrays: Existence Results
 
+**[Fixed research references and incremental update citations](RESEARCH_UPDATES.md)**
+
+
 **gexi · Living register · 23 December 2026** (frozen research archive V1.1.0)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25553970.svg)](https://doi.org/10.5281/zenodo.25553970) · [All versions (concept DOI)](https://doi.org/10.5281/zenodo.25553969) · [ORCID](https://orcid.org/0009-0009-3316-5622)
