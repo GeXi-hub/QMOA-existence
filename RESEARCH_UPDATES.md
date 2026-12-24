@@ -23,3 +23,7 @@ The DOI above identifies the exact earlier archived version, not the 23 December
 ## Maintenance
 
 When adding a verified result, append its date, scope, proof path and full published commit hash to this register. Keep previous entries unchanged. Record verification limits and literature overlap; a timestamp and finite certificate do not establish global novelty or peer review.
+
+## 25 December 2026 — general recursions
+
+[Four recovered results and proof](qmoa-dec25-recursions.md) · [Deduplication and pending review](qmoa-dec25-review.md). Four earlier results already in the live register; three proposed refinements await full proof review. 45 ordinary records. No new release or DOI.

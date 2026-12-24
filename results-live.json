@@ -408,5 +408,45 @@
     "formula": "(m,24,24,24,48,48,48)",
     "summary": "Existence for m = 8(a+3b+9c), a,b,c nonnegative integers with 1 ≤ a+b+c ≤ 4 (26 distinct values). Sufficient conditions only.",
     "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/main/qmoa-dec23-strength3.md"
+  },
+  {
+    "id": "QMOA-042",
+    "title": "Strength-preserving uniform-state recursion",
+    "parties": "General",
+    "strength": "k",
+    "status": "Priority pending",
+    "formula": "(a,bq^r,d₃,…) → (aq,bq,q^[r],d₃,…)",
+    "summary": "For integers k≥2, q≥2, r≥k−1, a≥2, b≥1 with q≥3 or r even: a k-uniform input on the left implies a k-uniform state on the right. QMOA exists for every positive R; sufficient conditional transformation.",
+    "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/main/qmoa-dec25-recursions.md"
+  },
+  {
+    "id": "QMOA-043",
+    "title": "Two-uniform recursion for all integer local dimensions",
+    "parties": "General",
+    "strength": "2",
+    "status": "Priority pending",
+    "formula": "(a,q,d₃,…) → (aq²,q,q,q,d₃,…)",
+    "summary": "For a,q,dᵢ≥2, a two-uniform input on the left implies a two-uniform state on the right. For q≥3 this follows twice from QMOA-042; the direct permutation also handles q=2.",
+    "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/main/qmoa-dec25-recursions.md"
+  },
+  {
+    "id": "QMOA-044",
+    "title": "Three-uniform families for every integer q",
+    "parties": "General",
+    "strength": "3",
+    "status": "Internal corollary",
+    "formula": "(q^[N−5],(q²)^[5]); (q^[N−5],(q²)^[4],q³)",
+    "summary": "For q≥2, the first family exists for odd N≥7; the second for even N≥8. Derived from known AME(6,q²) parents and QMOA-042.",
+    "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/main/qmoa-dec25-recursions.md"
+  },
+  {
+    "id": "QMOA-045",
+    "title": "Higher-strength family by recursion",
+    "parties": "General",
+    "strength": "k",
+    "status": "Internal corollary",
+    "formula": "(q²,q^(r−1),q^[r+1],(q^r)^[2k−2])",
+    "summary": "For prime-power q, k≥3, r≥k−1, q^r≥2k−1 and q≥3 or r even, existence follows from an extended Reed–Solomon AME parent and QMOA-042.",
+    "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/main/qmoa-dec25-recursions.md"
   }
 ]

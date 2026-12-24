@@ -1,0 +1,3 @@
+PASS: 6083 exact modular basis triples (q=2,...,12), permutation inverses and Weyl generator identities.
+PASS: arithmetic only: 7 already-recorded complete slices; 26 old q=6 points; 137 proposed even points, 111 not in old set.
+The proposed ternary refinements are pending proof review; arithmetic does not establish existence.

@@ -3,7 +3,7 @@
 **[Fixed research references and incremental update citations](RESEARCH_UPDATES.md)**
 
 
-**gexi · Living register · 23 December 2026** (frozen research archive V1.1.0)
+**gexi · Living register · 25 December 2026** (frozen research archive V1.1.0)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25553970.svg)](https://doi.org/10.5281/zenodo.25553970) · [All versions (concept DOI)](https://doi.org/10.5281/zenodo.25553969) · [ORCID](https://orcid.org/0009-0009-3316-5622)
 
@@ -16,13 +16,21 @@ An existence-results archive for heterogeneous quantum mixed orthogonal arrays (
 
 **[Theorem-by-theorem literature coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html)** · [Living literature survey](https://gexi-hub.github.io/QMOA-existence-survey/) · compare exact points and broader source methods; no global priority certification.
 
-## Latest research increment — 23 December 2026
+## Latest research increment — 25 December 2026
+
+**[General recursions and full proofs](qmoa-dec25-recursions.md)** · [Deduplication / pending review](qmoa-dec25-review.md)
+
+- Four recovered result records QMOA-042–045: two conditional recursions and two internal corollaries.
+- Four proposed five/six/seven-party statements already follow from QMOA-032, 023, 022 and 034. Three ternary-factor refinements are pending proof review, outside the existence count.
+- 45 ordinary living records, five separate strengthened records. The V1.1.0 DOI remains frozen.
+
+## Prior research increment — 23 December 2026
 
 **[Seven-party strength-three classification and certificates](qmoa-dec23-strength3.md)** · [Live register](results-live.json)
 
 - QMOA-034 now covers every admissible integer m for q ≥ 4, v₃(q) ≠ 1, with 8 ≤ m ≤ 8q². At q=4: 121/121, replacing the earlier 93/121 subset.
 - QMOA-040 and QMOA-041 supply sufficient ternary-factor constructions including 26 values at q=6. They do not settle every q with v₃(q)=1.
-- 41 living ordinary records and 5 separate strengthened records; these are not independent new theorems. The 39 archived records and V1.1.0 DOI remain frozen.
+- 41 ordinary records at that date and 5 separate strengthened records; these are not independent new theorems. The 39 archived records and V1.1.0 DOI remain frozen.
 
 ## Research highlights
 - Exact ordinary existence criteria and explicit constructions for five-party heterogeneous local dimensions, including (3,3,4,4,4), (2,8s,9s,12s,12s) for s≥1, and (2,6s,6s,8s,9s) for s≥2.
@@ -80,6 +88,11 @@ The archive uses the [Pang double-sum definition](https://doi.org/10.1587/transf
 | [QMOA-039](proofs/QMOA-039.md) | Strength-three extension to composite dimensions with factor four | 7 parties | 3 | Internal corollary  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-039) |
 | [QMOA-040](qmoa-dec23-strength3.md) | Ternary-factor sufficient range | 7 parties | 3 | Scoped candidate / overlap (live)  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-040) |
 | [QMOA-041](qmoa-dec23-strength3.md) | 26 values at q=6 | 7 parties | 3 | Scoped candidate / overlap (live)  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-041) |
+
+| [QMOA-042](qmoa-dec25-recursions.md) | Strength-preserving uniform-state recursion | General | k | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-042) |
+| [QMOA-043](qmoa-dec25-recursions.md) | Two-uniform recursion for all integer local dimensions | General | 2 | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-043) |
+| [QMOA-044](qmoa-dec25-recursions.md) | Three-uniform families for every integer q | General | 3 | Internal corollary · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-044) |
+| [QMOA-045](qmoa-dec25-recursions.md) | Higher-strength family by recursion | General | k | Internal corollary · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-045) |
 
 ## Strengthened results
 
