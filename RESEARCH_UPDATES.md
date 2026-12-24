@@ -27,3 +27,7 @@ When adding a verified result, append its date, scope, proof path and full publi
 ## 25 December 2026 — general recursions
 
 [Four recovered results and proof](qmoa-dec25-recursions.md) · [Deduplication and pending review](qmoa-dec25-review.md). Four earlier results already in the live register; three proposed refinements await full proof review. 45 ordinary records. No new release or DOI.
+
+## 25 December 2026 — second research increment
+
+[High-strength proof notes](qmoa-dec25-high-strength.md) · [Deduplication and representative ranges](qmoa-dec25b-review.md). QMOA-046–057; 57 ordinary records, five separate strengthened properties; pending proposals not counted. Original archive and DOI unchanged.

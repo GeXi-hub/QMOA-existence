@@ -140,6 +140,7 @@ run('verify_binary_graph.py')
 run('verify_foundations_v110.py')
 # Current exact Pauli/cross-rank certificates and finite parameter enumeration.
 run('qmoa-dec23-verify.py')
+run('qmoa-dec25b-verify.py')
 print("Scope: archive integrity; local records; selected exact binary graph, "
       "foundation, Pauli/rotation, ternary and arithmetic checks.")
 print("Not a proof audit of every catalogue record or external literature/priority verification.")

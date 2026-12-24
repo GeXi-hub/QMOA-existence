@@ -16,13 +16,19 @@ An existence-results archive for heterogeneous quantum mixed orthogonal arrays (
 
 **[Theorem-by-theorem literature coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html)** · [Living literature survey](https://gexi-hub.github.io/QMOA-existence-survey/) · compare exact points and broader source methods; no global priority certification.
 
-## Latest research increment — 25 December 2026
+## Latest research increment — 25 December 2026 (second update)
+
+**[High-strength theorem proof notes](qmoa-dec25-high-strength.md)** · [Deduplication and representative ranges](qmoa-dec25b-review.md) · [Exact replay log](qmoa-dec25b-verification.txt)
+
+12 recovered family records QMOA-046–057, including the CRT phase construction, subfield and finite-plane constructions, binary anti-diagonal and q=25 ten-party classifications. Five corollaries are included with their parent results; two strengthened cases are integrated. Four older proposals remain pending full proof review. 57 ordinary living records and five separate strengthened records. Priority remains pending.
+
+## Prior research increment — 25 December 2026
 
 **[General recursions and full proofs](qmoa-dec25-recursions.md)** · [Deduplication / pending review](qmoa-dec25-review.md)
 
 - Four recovered result records QMOA-042–045: two conditional recursions and two internal corollaries.
 - Four proposed five/six/seven-party statements already follow from QMOA-032, 023, 022 and 034. Three ternary-factor refinements are pending proof review, outside the existence count.
-- 45 ordinary living records, five separate strengthened records. The V1.1.0 DOI remains frozen.
+- 45 ordinary living records at that date, five separate strengthened records. The V1.1.0 DOI remains frozen.
 
 ## Prior research increment — 23 December 2026
 
@@ -93,6 +99,19 @@ The archive uses the [Pang double-sum definition](https://doi.org/10.1587/transf
 | [QMOA-043](qmoa-dec25-recursions.md) | Two-uniform recursion for all integer local dimensions | General | 2 | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-043) |
 | [QMOA-044](qmoa-dec25-recursions.md) | Three-uniform families for every integer q | General | 3 | Internal corollary · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-044) |
 | [QMOA-045](qmoa-dec25-recursions.md) | Higher-strength family by recursion | General | k | Internal corollary · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-045) |
+
+| [QMOA-046](qmoa-dec25-high-strength.md) | Coprime polynomial encoding with mixed auxiliary dimensions | General | k | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-046) |
+| [QMOA-047](qmoa-dec25-high-strength.md) | Binary four-column phase construction | General | k | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-047) |
+| [QMOA-048](qmoa-dec25-high-strength.md) | Five-column phase construction and row concatenation | General | k | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-048) |
+| [QMOA-049](qmoa-dec25-high-strength.md) | Subfield two-block construction | General | k | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-049) |
+| [QMOA-050](qmoa-dec25-high-strength.md) | Alternating form over a subfield | General | k | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-050) |
+| [QMOA-051](qmoa-dec25-high-strength.md) | Ternary characteristic complete three-block range | General | k | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-051) |
+| [QMOA-052](qmoa-dec25-high-strength.md) | Additive direct-sum three-block construction | General | k | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-052) |
+| [QMOA-053](qmoa-dec25-high-strength.md) | Two evaluation projection values | General | k | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-053) |
+| [QMOA-054](qmoa-dec25-high-strength.md) | Restricted projection for odd extension degree | General | k | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-054) |
+| [QMOA-055](qmoa-dec25-high-strength.md) | Binary trace-subspace full-range theorem | General | k | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-055) |
+| [QMOA-056](qmoa-dec25-high-strength.md) | Binary anti-diagonal full-range theorem | General | k | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-056) |
+| [QMOA-057](qmoa-dec25-high-strength.md) | Ten-party strength-four q=25 classification | 10 | 4 | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-057) |
 
 ## Strengthened results
 

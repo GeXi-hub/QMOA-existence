@@ -1,0 +1,8 @@
+PASS: 10 core coprime F3 cubics, two auxiliaries; CRT degree bounds for 4031 cut patterns.
+PASS: 10 rows, exact determinant fibers 22
+PASS: 11 rows, exact determinant fibers 24
+PASS: 13 rows, exact determinant fibers 24
+PASS: fourteen-row matrix, exact determinant fibers 40
+PASS: 1022 binary anti-diagonal residual matrices invertible (b=2..10).
+PASS: 56 GF(25) product conditions, 35840 column Gram checks across d=2..5 (counting repeated matrices).
+Checks establish finite algebraic ingredients, not a machine formalization of the full analytic argument.
