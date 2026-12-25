@@ -31,3 +31,7 @@ When adding a verified result, append its date, scope, proof path and full publi
 ## 25 December 2026 — second research increment
 
 [High-strength proof notes](qmoa-dec25-high-strength.md) · [Deduplication and representative ranges](qmoa-dec25b-review.md). QMOA-046–057; 57 ordinary records, five separate strengthened properties; pending proposals not counted. Original archive and DOI unchanged.
+
+## 25 December 2026 — third research increment
+
+[Full proofs QMOA-058–060](qmoa-dec25c-expanded.md). 60 ordinary existence records and five separate strengthened properties. No new archived release or DOI.

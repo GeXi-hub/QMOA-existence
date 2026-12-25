@@ -16,7 +16,11 @@ An existence-results archive for heterogeneous quantum mixed orthogonal arrays (
 
 **[Theorem-by-theorem literature coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html)** · [Living literature survey](https://gexi-hub.github.io/QMOA-existence-survey/) · compare exact points and broader source methods; no global priority certification.
 
-## Latest research increment — 25 December 2026 (second update)
+## Latest research increment — 25 December 2026 (third update)
+
+[Full proof notes: QMOA-058–060](qmoa-dec25c-expanded.md) · 60 ordinary living records, five separate strengthened records. The five-party doubled-level family has two unresolved small cases; the parent encoding and partial-column Fourier construction are separate sufficient criteria. Priority remains pending; earlier proofs and the frozen DOI are unchanged.
+
+## Prior research increment — 25 December 2026 (second update)
 
 **[High-strength theorem proof notes](qmoa-dec25-high-strength.md)** · [Deduplication and representative ranges](qmoa-dec25b-review.md) · [Exact replay log](qmoa-dec25b-verification.txt)
 
@@ -112,6 +116,9 @@ The archive uses the [Pang double-sum definition](https://doi.org/10.1587/transf
 | [QMOA-055](qmoa-dec25-high-strength.md) | Binary trace-subspace full-range theorem | General | k | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-055) |
 | [QMOA-056](qmoa-dec25-high-strength.md) | Binary anti-diagonal full-range theorem | General | k | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-056) |
 | [QMOA-057](qmoa-dec25-high-strength.md) | Ten-party strength-four q=25 classification | 10 | 4 | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-057) |
+| [QMOA-058](qmoa-dec25c-expanded.md) | Five-party classification with a doubled level | 5 | 2 | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-058) |
+| [QMOA-059](qmoa-dec25c-expanded.md) | Strength increase by AME parent encoding | General | k | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-059) |
+| [QMOA-060](qmoa-dec25c-expanded.md) | Partial-column Fourier construction | General | k | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-060) |
 
 ## Strengthened results
 

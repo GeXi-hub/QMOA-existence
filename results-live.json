@@ -568,5 +568,35 @@
     "formula": "(m,5d,25^[8])",
     "summary": "For integer 2≤d≤5, existence iff 2≤m≤3125d, including d=3 and 4 with upper endpoints 9375 and 12500. Corrected phase includes the essential αᵢc term.",
     "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/main/qmoa-dec25-high-strength.md"
+  },
+  {
+    "id": "QMOA-058",
+    "title": "Five-party classification with a doubled level",
+    "parties": "5",
+    "strength": "2",
+    "status": "Priority pending",
+    "formula": "(a,b,b,b,2b)",
+    "summary": "For b=4 or b≥6, existence iff 2≤a≤floor(b²/2). For b=3, a=2,3; for b=5, a=2 or 4≤a≤12. The b=2 case is QMOA-020. Two small cases (4,3,3,3,6) and (3,5,5,5,10) remain open.",
+    "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/main/qmoa-dec25c-expanded.md"
+  },
+  {
+    "id": "QMOA-059",
+    "title": "Strength increase by AME parent encoding",
+    "parties": "General",
+    "strength": "k",
+    "status": "Priority pending",
+    "formula": "(m,d₁^[2k−1],…,d_s^[2k−1])",
+    "summary": "If a one-uniform input (m,d₁,…,d_s) and every AME(2k,d_i) exist, a k-uniform output exists. In particular (2,d^[2k−1],(d+1)^[2k−1]) given both AME parents; for k=2 all d≥3. Known-code-method application.",
+    "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/main/qmoa-dec25c-expanded.md"
+  },
+  {
+    "id": "QMOA-060",
+    "title": "Partial-column Fourier construction",
+    "parties": "General",
+    "strength": "k",
+    "status": "Priority pending",
+    "formula": "(m,a,q^[n])",
+    "summary": "Prime power q, k≥2, 2k≤n≤q−1, 1≤B≤a, a≥2 and aB≤q imply existence for 2≤m≤B q^(n−2k+2). Sufficient condition only; B=a overlaps QMOA-046.",
+    "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/main/qmoa-dec25c-expanded.md"
   }
 ]

@@ -1,0 +1,7 @@
+GF3: frame, balanced-cut rank, phase checks passed
+GF4: frame, balanced-cut rank, phase checks passed
+GF5 exponent rows [[0, 2, 4, 1, 3], [0, 3, 1, 4, 2], [0, 0, 0, 0, 0]]
+GF5: frame, balanced-cut rank, phase checks passed
+GF9: frame, balanced-cut rank, phase checks passed
+C5 stabilizer supports and error spans passed
+Product sumsets passed
