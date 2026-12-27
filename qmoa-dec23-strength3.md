@@ -34,4 +34,4 @@ The earlier 93-value subset already overlaps general methods. The comparison to 
 
 Original code: MIT. Original proof and data: CC BY 4.0. Third-party rights retained.
 
-ChatGPT assisted with organizing research records, drafting and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation. ChatGPT is not an author.
+ChatGPT assisted with organizing research records, developing and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation. ChatGPT is not an author.

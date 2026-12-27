@@ -133,7 +133,7 @@ See [five strengthened records](seven-strengthened.md), [machine-readable regist
 
 Original code: [MIT](LICENSE-CODE); original proof notes and data: [CC BY 4.0](LICENSE-RESULTS.md). Third-party rights are retained. See [citation metadata](CITATION.cff).
 
-ChatGPT assisted with organizing research records, drafting and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation. ChatGPT is not an author.
+ChatGPT assisted with organizing research records, developing and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation. ChatGPT is not an author.
 
 ## Automated literature screening
 
