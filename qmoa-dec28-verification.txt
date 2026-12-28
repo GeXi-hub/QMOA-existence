@@ -1,0 +1,37 @@
+--- seven_strength_three_v32.py ---
+4 3559 16 36 all checks passed
+8 2632 15 36 all checks passed
+ternary and integer checks passed
+literature comparison graph witnesses passed
+--- seven_graphs_extended.py ---
+six-party trivariate graph family over F5: 20 and 15 determinants PASS
+Z6/Z10 graph label sets; 23, 65, and nine complete triples: PASS
+--- r4_weighted_projection.py ---
+R4 q=3t: weighted correction, 8 / 59 added deficits PASS
+R4 q=6: four group sums and all 202 parameters PASS
+--- r5_walsh_projection.py ---
+Walsh target multiplicities, rank witnesses and all 194 deficits: PASS
+Walsh target multiplicities, rank witnesses and all 194 deficits: PASS
+R4 inclusion and increments 93 / 42: PASS
+--- r6_coset_projection.py ---
+R6 inter-coset Weyl phase signs, three correction rows and 256 paired weights: PASS
+R6 q=6: 226 ranks including 130 even; 24 added: [212, 218, 220, 222, 226, 228, 230, 232, 234, 236, 238, 242, 244, 246, 248, 252, 254, 256, 258, 260, 264, 270, 272, 276]
+--- r7_joint_certificate.py ---
+R7 independent binary compression, 15 rotation rows, ternary diagonal characters and 34 cases: PASS
+R7 seven historical targets plus m=280 proved; total 260, even 138 of 141; missing even: 278,284,286
+R7 new ranks: [214, 217, 219, 221, 223, 225, 227, 229, 231, 233, 235, 237, 239, 241, 243, 245, 247, 249, 250, 251, 253, 255, 257, 259, 261, 262, 265, 266, 268, 271, 273, 274, 280, 282]
+--- r8_additional_certificate.py ---
+R8 rank 201 exact checks PASS
+R8 rank 205 exact checks PASS
+R8 rank 209 exact checks PASS
+R8 rank 211 exact checks PASS
+R8 rank 213 exact checks PASS
+R8 rank 203 exact checks PASS
+R8 rank 207 exact checks PASS
+R8 rank 279 exact checks PASS
+R8 rank 263 exact checks PASS
+R8 rank 267 exact checks PASS
+R8 rank 215 exact checks PASS
+R8 new [201, 203, 205, 207, 209, 211, 213, 215, 263, 267, 279] total 271 even 138 remaining [269, 275, 277, 278, 281, 283, 284, 285, 286, 287]
+Exactly the same ten deficit exceptions as the q=3t, t>=4 branch; nonrepresentability in the weight method only.
+ALL QMOA-040/041 EXACT CHECKS PASSED

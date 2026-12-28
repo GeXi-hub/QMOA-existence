@@ -3,7 +3,7 @@
 **[Fixed research references and incremental update citations](RESEARCH_UPDATES.md)**
 
 
-**gexi · Living register · 25 December 2026** (frozen research archive V1.1.0)
+**gexi · Living register · 28 December 2026** (frozen research archive V1.1.0)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25553970.svg)](https://doi.org/10.5281/zenodo.25553970) · [All versions (concept DOI)](https://doi.org/10.5281/zenodo.25553969) · [ORCID](https://orcid.org/0009-0009-3316-5622)
 
@@ -16,7 +16,11 @@ An existence-results archive for heterogeneous quantum mixed orthogonal arrays (
 
 **[Theorem-by-theorem literature coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html)** · [Living literature survey](https://gexi-hub.github.io/QMOA-existence-survey/) · compare exact points and broader source methods; no global priority certification.
 
-## Latest research increment — 25 December 2026 (third update)
+## Latest research increment — 28 December 2026
+
+**[QMOA-040 and QMOA-041: strengthened ternary-factor existence](qmoa-dec28-strength3.md)** · For q≥4 with v₃(q)=1, only ten deficits remain outside the sufficient range. At q=6, 271 proved first dimensions, formerly 26; 245 additional indexed values. [Exact replay](qmoa-dec28-verification.txt) · [Verifier](verify_qmoa_dec28_strength3.py) · [271-point CSV](qmoa-dec28-q6.csv). Two existing family records strengthened, no additional theorem IDs or new DOI.
+
+## Prior research increment — 25 December 2026 (third update)
 
 [Full proof notes: QMOA-058–060](qmoa-dec25c-expanded.md) · 60 ordinary living records, five separate strengthened records. The five-party doubled-level family has two unresolved small cases; the parent encoding and partial-column Fourier construction are separate sufficient criteria. Priority remains pending; earlier proofs and the frozen DOI are unchanged.
 
@@ -39,7 +43,7 @@ An existence-results archive for heterogeneous quantum mixed orthogonal arrays (
 **[Seven-party strength-three classification and certificates](qmoa-dec23-strength3.md)** · [Live register](results-live.json)
 
 - QMOA-034 now covers every admissible integer m for q ≥ 4, v₃(q) ≠ 1, with 8 ≤ m ≤ 8q². At q=4: 121/121, replacing the earlier 93/121 subset.
-- QMOA-040 and QMOA-041 supply sufficient ternary-factor constructions including 26 values at q=6. They do not settle every q with v₃(q)=1.
+- QMOA-040 and QMOA-041 formerly supplied sufficient ternary-factor constructions including 26 values at q=6; superseded by the 28 December strengthening above.
 - 41 ordinary records at that date and 5 separate strengthened records; these are not independent new theorems. The 39 archived records and V1.1.0 DOI remain frozen.
 
 ## Research highlights
@@ -96,8 +100,8 @@ The archive uses the [Pang double-sum definition](https://doi.org/10.1587/transf
 | [QMOA-037](proofs/QMOA-037.md) | Seven-party strength three: six parties of dimension six or ten | 7 parties | 3 | Partial overlap / scoped candidate  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-037) |
 | [QMOA-038](proofs/QMOA-038.md) | Conditional strength-three extension by a factor of six | 7 parties | 3 | Internal corollary  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-038) |
 | [QMOA-039](proofs/QMOA-039.md) | Strength-three extension to composite dimensions with factor four | 7 parties | 3 | Internal corollary  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-039) |
-| [QMOA-040](qmoa-dec23-strength3.md) | Ternary-factor sufficient range | 7 parties | 3 | Scoped candidate / overlap (live)  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-040) |
-| [QMOA-041](qmoa-dec23-strength3.md) | 26 values at q=6 | 7 parties | 3 | Scoped candidate / overlap (live)  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-041) |
+| [QMOA-040](qmoa-dec28-strength3.md) | Ternary-factor sufficient range | 7 parties | 3 | Scoped candidate / overlap (live)  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-040) |
+| [QMOA-041](qmoa-dec28-strength3.md) | 271 values at q=6 | 7 parties | 3 | Scoped candidate / overlap (live)  · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-041) |
 
 | [QMOA-042](qmoa-dec25-recursions.md) | Strength-preserving uniform-state recursion | General | k | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-042) |
 | [QMOA-043](qmoa-dec25-recursions.md) | Two-uniform recursion for all integer local dimensions | General | 2 | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-043) |

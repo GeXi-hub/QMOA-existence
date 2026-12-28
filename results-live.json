@@ -396,8 +396,8 @@
     "strength": "3",
     "status": "Scoped candidate / overlap",
     "formula": "(m,4q,4q,4q,8q,8q,8q)",
-    "summary": "For q = 3t, t ≥ 4 and 3 ∤ t, existence holds for 8 ≤ m ≤ 8q²−204 or 72 ≤ m ≤ 8q² with 9 | m; the explicit finite sumset adds further upper-end values. At most 111 admissible values per q remain undecided by these constructions.",
-    "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/main/qmoa-dec23-strength3.md"
+    "summary": "For q = 3t, t ≥ 4, 3 ∤ t, existence for 8 ≤ m ≤ 8q² with 8q² − m not in {1,2,3,4,5,7,10,11,13,19}, for every positive R. Ten remaining values are not decided by this sufficient construction.",
+    "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/main/qmoa-dec28-strength3.md"
   },
   {
     "id": "QMOA-041",
@@ -406,8 +406,8 @@
     "strength": "3",
     "status": "Scoped candidate / overlap",
     "formula": "(m,24,24,24,48,48,48)",
-    "summary": "Existence for m = 8(a+3b+9c), a,b,c nonnegative integers with 1 ≤ a+b+c ≤ 4 (26 distinct values). Sufficient conditions only.",
-    "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/main/qmoa-dec23-strength3.md"
+    "summary": "For every positive R, existence at 8 ≤ m ≤ 288 except {269,275,277,278,281,283,284,285,286,287}: 271 proved values (formerly 26). Sufficient conditions only; the ten exceptions are not asserted nonexistent.",
+    "proof": "https://github.com/GeXi-hub/QMOA-existence/blob/main/qmoa-dec28-strength3.md"
   },
   {
     "id": "QMOA-042",

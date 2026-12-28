@@ -66,3 +66,7 @@ Full proof commits:
 - Increment 1: [`d23496adbdf4f6a0ccbec5c08a68723acf3befea`](https://github.com/GeXi-hub/QMOA-existence/commit/d23496adbdf4f6a0ccbec5c08a68723acf3befea); [proof notes](https://github.com/GeXi-hub/QMOA-existence/blob/d23496adbdf4f6a0ccbec5c08a68723acf3befea/qmoa-dec25-recursions.md).
 - Increment 2: [`fcd1e85583dce93c48d701e6b3969e9b767d0d9f`](https://github.com/GeXi-hub/QMOA-existence/commit/fcd1e85583dce93c48d701e6b3969e9b767d0d9f); [proof notes](https://github.com/GeXi-hub/QMOA-existence/blob/fcd1e85583dce93c48d701e6b3969e9b767d0d9f/qmoa-dec25-high-strength.md).
 - Increment 3: [`45a694b0a28c7c8675f648b636fc98e43985ca52`](https://github.com/GeXi-hub/QMOA-existence/commit/45a694b0a28c7c8675f648b636fc98e43985ca52); [proof notes](https://github.com/GeXi-hub/QMOA-existence/blob/45a694b0a28c7c8675f648b636fc98e43985ca52/qmoa-dec25c-expanded.md).
+
+## 28 December 2026
+
+[QMOA-040 and QMOA-041 strengthened proofs](qmoa-dec28-strength3.md) · [exact certificate replay](qmoa-dec28-verification.txt) · [271 q=6 parameter values](qmoa-dec28-q6.csv). Existing IDs; no new DOI.
