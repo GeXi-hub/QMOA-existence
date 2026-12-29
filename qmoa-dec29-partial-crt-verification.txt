@@ -1,0 +1,2 @@
+56 CRT retained surjectivity ranks; 56 erased injectivity ranks; 28 nonzero character differences; L=4374: PASS
+Polynomials ascending coefficients: [[1, 2, 0, 1], [2, 2, 0, 1], [2, 0, 1, 1], [2, 1, 1, 1], [1, 2, 1, 1], [1, 0, 2, 1]]
