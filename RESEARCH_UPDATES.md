@@ -70,3 +70,7 @@ Full proof commits:
 ## 28 December 2026
 
 [QMOA-040 and QMOA-041 strengthened proofs](qmoa-dec28-strength3.md) · [exact certificate replay](qmoa-dec28-verification.txt) · [271 q=6 parameter values](qmoa-dec28-q6.csv). Existing IDs; no new DOI.
+
+## 29 December 2026
+
+QMOA-046 second sufficient branch recovered under the existing ID; 60 ordinary live records, five strengthened records. [Proof and exact verifier at 84680e5](https://github.com/GeXi-hub/QMOA-existence/blob/84680e5dfafaf76314a66d26a0c786bbe225a0a8/qmoa-dec29-partial-crt.md). Both branches are retained; no new DOI or independent theorem count.

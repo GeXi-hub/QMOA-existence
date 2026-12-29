@@ -3,7 +3,7 @@
 **[Fixed research references and incremental update citations](RESEARCH_UPDATES.md)**
 
 
-**gexi · Living register · 28 December 2026** (frozen research archive V1.1.0)
+**gexi · Living register · 29 December 2026** (frozen research archive V1.1.0)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25553970.svg)](https://doi.org/10.5281/zenodo.25553970) · [All versions (concept DOI)](https://doi.org/10.5281/zenodo.25553969) · [ORCID](https://orcid.org/0009-0009-3316-5622)
 
@@ -16,7 +16,11 @@ An existence-results archive for heterogeneous quantum mixed orthogonal arrays (
 
 **[Theorem-by-theorem literature coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html)** · [Living literature survey](https://gexi-hub.github.io/QMOA-existence-survey/) · compare exact points and broader source methods; no global priority certification.
 
-## Latest research increment — 28 December 2026
+## Latest research increment — 29 December 2026
+
+**[QMOA-046: recovered second CRT sufficient branch](https://github.com/GeXi-hub/QMOA-existence/blob/84680e5dfafaf76314a66d26a0c786bbe225a0a8/qmoa-dec29-partial-crt.md)** · For a=pʳc, aB≤q and the specified polynomial conditions, the range extends to m≤pʳB q^(n−2k+2). Example: strength 3 on (m,12,27^[6]) for 2≤m≤4374. This adds the omitted branch to the existing record, not a new theorem ID. [Verifier](https://github.com/GeXi-hub/QMOA-existence/blob/84680e5dfafaf76314a66d26a0c786bbe225a0a8/verify_partial_crt_dec29.py) · [Exact replay](https://github.com/GeXi-hub/QMOA-existence/blob/84680e5dfafaf76314a66d26a0c786bbe225a0a8/qmoa-dec29-partial-crt-verification.txt). Frozen DOI unchanged.
+
+## Prior research increment — 28 December 2026
 
 **[QMOA-040 and QMOA-041: strengthened ternary-factor existence](qmoa-dec28-strength3.md)** · For q≥4 with v₃(q)=1, only ten deficits remain outside the sufficient range. At q=6, 271 proved first dimensions, formerly 26; 245 additional indexed values. [Exact replay](qmoa-dec28-verification.txt) · [Verifier](verify_qmoa_dec28_strength3.py) · [271-point CSV](qmoa-dec28-q6.csv). Two existing family records strengthened, no additional theorem IDs or new DOI.
 
@@ -108,7 +112,7 @@ The archive uses the [Pang double-sum definition](https://doi.org/10.1587/transf
 | [QMOA-044](qmoa-dec25-recursions.md) | Three-uniform families for every integer q | General | 3 | Internal corollary · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-044) |
 | [QMOA-045](qmoa-dec25-recursions.md) | Higher-strength family by recursion | General | k | Internal corollary · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-045) |
 
-| [QMOA-046](qmoa-dec25-high-strength.md) | Coprime polynomial encoding with mixed auxiliary dimensions | General | k | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-046) |
+| [QMOA-046](https://github.com/GeXi-hub/QMOA-existence/blob/84680e5dfafaf76314a66d26a0c786bbe225a0a8/qmoa-dec29-partial-crt.md) | Coprime polynomial encoding with mixed auxiliary dimensions (including recovered sufficient branch) | General | k | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-046) |
 | [QMOA-047](qmoa-dec25-high-strength.md) | Binary four-column phase construction | General | k | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-047) |
 | [QMOA-048](qmoa-dec25-high-strength.md) | Five-column phase construction and row concatenation | General | k | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-048) |
 | [QMOA-049](qmoa-dec25-high-strength.md) | Subfield two-block construction | General | k | Priority pending · [Coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html#QMOA-049) |

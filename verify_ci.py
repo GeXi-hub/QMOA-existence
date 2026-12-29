@@ -143,6 +143,7 @@ run('qmoa-dec23-verify.py')
 run('qmoa-dec25b-verify.py')
 run('verify_qmoa_dec25c.py')
 run('verify_qmoa_dec28_strength3.py')
+run('verify_partial_crt_dec29.py')
 print("Scope: archive integrity; local records; selected exact binary graph, "
       "foundation, Pauli/rotation, ternary and arithmetic checks.")
 print("Not a proof audit of every catalogue record or external literature/priority verification.")

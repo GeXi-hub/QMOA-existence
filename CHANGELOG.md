@@ -41,3 +41,7 @@
 
 ## 1.1.0 (2026-12-23, 私有)
 - 基础母态与五体8项、一般推论1项复核；新增001方法边界、002母态归属及p=5覆盖、003/006、004/007精确去重。
+
+## 29 December 2026 — living register only
+
+Recovered the V40 second sufficient CRT branch of QMOA-046. The analytical statement, exact finite verifier, log and scoped literature comparison are public. Historical V1.1.0 is unchanged.
