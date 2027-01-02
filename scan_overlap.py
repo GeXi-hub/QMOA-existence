@@ -103,23 +103,23 @@ def five(i,ds):
             for h in divs(math.gcd(b//a,c//a)):
                 B=b//(a*h);Q=c//(a*h)
                 if a<=B<=Q and B*B+Q*Q-a*B*Q<=math.gcd(B,Q)**2:return True
-        if i==5 and a==2 and c==d==e and c>b and (s:=c-b)>=2 and b%s==0 and b//s>=2:return True
+        if i==5 and a==2 and c==d==e and b<=c and math.gcd(b,c)>=2 and (c==b or b%(c-b)==0):return True
         if i==6 and c==d==e:
             for g in divs(math.gcd(b,c)):
                 if g<3:continue
                 u,v=b//g,c//g
-                if v>=2 and 1<=u<=v and (a>=v if v>=3 else a>=4) and a<=K(g):return True
+                if v>=2 and 1<=u<=v and (a>=v if v>=3 else a>=4) and a<=g*g:return True
                 if u==a and 2<=a<=v:
                     s,r=divmod(v,a)
                     if s+r<=a and (r==0 or a<=g*g and is_pp(v) and v>=3):return True
         if i==7 and c==d==e and a<=b<=c:
             g=math.gcd(b,c);u,v=b//g,c//g
-            if v<=2 or (u*u+v*v-a*u*v<=1 and g>=a*a and aux_sufficient(g)):return True
+            if v<=2 or (u*u+v*v-a*u*v<=1 and g>=a*a and g not in (6,10)):return True
         if i==8:
             for Q in divs(math.gcd(b,c,d,e)):
                 if Q<2:continue
                 x,y,z=b//Q,c//Q,d//Q
-                if 1<=x<=y<=z and e==Q*x*y*z and z*z<=a<=Q*Q and ((Q>=3 and (a<=K(Q) or z==1)) or (Q==2 and a in (2,4))):return True
+                if 1<=x<=y<=z and e==Q*x*y*z and z*z<=a<=Q*Q and (Q>=3 or (Q==2 and a in (2,4))):return True
         if i==9 and c%b==0 and d%c==0:
             g=b;u=c//b;x=d//c
             if e%(u*u*g):continue
@@ -131,7 +131,7 @@ def five(i,ds):
             if i==12 and m==Q and s*t<=Q:return True
             if i==10 and s>=2 and s*t<=m and m*t<=s*Q*Q:
                 if (Q%2 or Q%4==0) and Q%(s*t)**2==0:return True
-                if t%s==0 and (h:=math.isqrt(t//s))**2==t//s and Q%h==0 and Q//h>=3 and m<=K(Q//h):return True
+                if t%s==0 and (h:=math.isqrt(t//s))**2==t//s and Q%h==0:return True
             if i==13 and s>=2 and t>=2:
                 if s<=t and Q%t==0 and m*t==s*Q*Q:return True
                 for D in divs(Q):
@@ -161,6 +161,7 @@ def five(i,ds):
         if i==21 and a==2 and c==d==e==b+1 and c>=4:
             if c in (4,27,33) or c%4==0 and c>=12 or c%2 and c>=39 and c!=49 and not is_pp(c) or c%2 and c>=39 and c!=49 and len(factor(c))==1 and next(iter(factor(c).values()))>1:return True
             if any(h%2==0 and c//h>=3 and (c//h)%2 and is_pp(h) and h>=4 for h in divs(c)):return True
+            if c%4==2 and c//2 not in (9,15,25) and sum(factor(c//2).values())>=2:return True
     return False
 
 def conditional_parents(i,ds,k):
@@ -305,10 +306,10 @@ def supported(i,ds,k):
         return n>=5 and n%2==1 and any(q==2 and 2<=r[0]<={5:6,7:24,9:100}.get(n,13*2**max(0,n-6)) for q,r in equal_tail(ds,n))
     if i==24:
         if N!=6:return False
-        return any((a*b<=q*q or (q>=3 and q%4!=2 and b<=q*q) or (a==2 and q%4!=2 and any(v>=2 for v in factor(q).values()) and b<=2*q*q) or (a==2 and q>=3 and q%2 and 2*b<=3*q*q-q)) for q,(a,b) in equal_tail(ds,4))
+        return any((a*b<=q*q or (q>=3 and q%4!=2 and b<=q*q) or (a==2 and q%4!=2 and any(v>=2 for v in factor(q).values()) and b<=2*q*q) or (a==2 and q>=3 and q%2 and 2*b<=3*q*q-q) or (q==16 and ((a==12 and b<=3072) or (b==12 and a<=3072))) or (q==25 and ((a==15 and b<=9375) or (b==15 and a<=9375)))) for q,(a,b) in equal_tail(ds,4))
     if i==25:
         if N!=7:return False
-        return any(q>=3 and q%4!=2 and D<=q and D>=2 and 2<=s[0]<=D*D*q*q for q,r in equal_tail(ds,4) for D,s in equal_tail(r,2))
+        return any(q>=3 and D>=2 and s[0]>=2 and ((q%4!=2 and D<=q and s[0]<=D*D*q*q) or s[0]*D*D<=q*q) for q,r in equal_tail(ds,4) for D,s in equal_tail(r,2))
     if i==26:return N>=2*k+1 and code026(ds,k)
     if i==27:return N==2*k+1 and any(all(x>=2*k-1 or x%2 and k<=x-1 for x in ppowers(q)) and 2<=r[0]<=q*q for q,r in equal_tail(ds,2*k))
     if i==28:return False # witness-dependent Hamming maps and disjoint translates, deliberately human review
@@ -360,9 +361,9 @@ def supported(i,ds,k):
                     if a<2 or S0%(a*a):continue
                     h=S0//(a*a);t=b//(a*Q)
                     if not (2<=t<=a*h and 2<=u<=a*h and S==t*S0*u and a**3*h*h<=m):continue
-                    if a<=m and m%a==0 and m<=a*K(Q):return True
+                    if a<=m and m%a==0 and m<=a*Q*Q:return True
                     root=math.isqrt(a)
-                    if root>=2 and root*root==a and u%root==0 and m<=K(root*Q):return True
+                    if root>=2 and root*root==a and u%root==0 and m<=a*Q*Q:return True
         return False
     if i==36:return N==7 and any(q==4 and 2<=r[0]<=16 for q,r in equal_tail(ds,6))
     if i==37:return N==7 and any((q==6 and (2<=r[0]<=24 or r[0]==27)) or (q==10 and 2<=r[0]<=65) for q,r in equal_tail(ds,6))
@@ -375,7 +376,7 @@ def signature(row):
 
 # Explicitly reviewed source-register fingerprints prevent silently applying old
 # predicates to changed statements. Update after checking the changed proof.
-FINGERPRINTS={'QMOA-001': '2b5b0c652ceb6c880a89217d9374daedaf2d49d2b5eb089c7505dc84cc20a5d7', 'QMOA-002': 'e40bee7020c49953c90d9460d5593ec6981e9b01f4d8ea8d12a612213953fd7b', 'QMOA-003': 'caae32d6233a2c72718b92e6279c6c47b5e630bb506fcd4e8716d780e948d215', 'QMOA-004': 'a1a967a99ce01723e882b8a764a64d124ebccef7fc7a0bdc10653720bcdfc3b6', 'QMOA-005': 'a23c4b4f8b8986d95f0b09bca1d4c95fd6535e9c12bb3630a51d616725316dae', 'QMOA-006': 'a0d79be45247b228a46d815d6a4538fbca892948fa67c106c9ea3cd2f997e5c3', 'QMOA-007': '2f0684111cb13981395eaa1d543aa58d37d4ba702b105c144e66f3504bb68f85', 'QMOA-008': '6682ecc3a01a37cbbfdb28f33efbfba13e42b85f54e160ed74da8da773201dcb', 'QMOA-009': '65e77c7469d4c1e02cd2a5585280bcc80005eb0ca9563c42ec93314e3d21edbf', 'QMOA-010': '2b70fd86fbcff724d85c05aa0edddfe2180bf829161a47222717c7fb5480f875', 'QMOA-011': '8d7cb7841e6adcb3902ca8e1f0f3c15ebabbceb465dc888ecb12be37b6111441', 'QMOA-012': 'd2bf7aed7962432e471110117a680374a0f8faadf57dcbf4dc440e9c11a86f48', 'QMOA-013': '974df5698042eb81b9125f17146bc76fdad42fcfec7e733c819ba375e91441dc', 'QMOA-014': 'fa7a74aee3839542682adaa6553265ce83920e4760d3ac08c7abb9f42fa044b9', 'QMOA-015': '7d3aa9b0111a543220d1d4cdb8890acd8c7cf49fd0a05ef9f388dda4160a8e75', 'QMOA-016': '3e88619578be2f1f7f01466772b3288a57b3718ff2d8317f07c7727b0d9cc97e', 'QMOA-017': '9d67c4bb95e52428e8e6e6620d6faef0244e51918481c63e3a1bd088e76a060d', 'QMOA-018': 'e1eb73aef0eccc14756ecd5197adc0e33525661adf80fe1053849415ce636c73', 'QMOA-019': 'b4f824a118e73b91bd6560107763de78c8ee3a062b295bcbb66fd619f45851a9', 'QMOA-020': 'c83ea0dad8689e980e3ab8d6dafc5434c81cfc0fc5aa855064032b3e012f306c', 'QMOA-021': '4d269e72610c8e1997d355795501423df5dbc31525263de2a548bb95bf9b8226', 'QMOA-022': 'fae8f3f623c2a25be4e1e44739e917675176349f96781b6daebdb844285bad7b', 'QMOA-023': 'fb682d0d0bad5aed9eacd101f5f1e50238f8e213a95aec9cc6bc6379468828a6', 'QMOA-024': '6383fc5b29350d9dc601953b4d78c75196d1a901095707bd12216e4888500ad3', 'QMOA-025': 'c1957e58ac2222b2e7c7103f65711e176ab158b9e3f8d66b2dd9cf5da769d6dc', 'QMOA-026': '9e3b60ba1362ffb674f1973758dad83f1e89ff8d8cdbe5d60174239784cf38e0', 'QMOA-027': '9683d848510e84398bf83a2fdbff12a3fdf41033abe65e0b649260bf5f22181d', 'QMOA-028': '15d102bb425a101e5c57be992670423f1aa1d14b74bf91772c49ea0519d1ab5c', 'QMOA-029': '5e0eca46e1234781b021807f98dcdb58bfdba6ee23989779121052358745b61c', 'QMOA-030': 'bd9107670e5e7af7c42f93c481bb8d0e914b1de245c5af40ddd522397298888a', 'QMOA-031': 'ef0c7ae600af1c2332d91083012c6783bf088a78098fa29da6a3fecf75200029', 'QMOA-032': 'a744ed1e77ba2488998b66537ef0d3b96629b7c7e1fcc7d8d00a6938f469bcbd', 'QMOA-033': '197ed41a83eccd4c70a3f9efa2262caeb7d4561bdf3fcdb1ce1e21f6e82b95dd', 'QMOA-034': '0116be5c361afce571968c9df4936bdd2490c1f6d66c0b0325ca8b6b735f4ae4', 'QMOA-035': 'dcd3e31edb817027d5be8b063504deec262ad2d9e84ef84165739ae75c64824b', 'QMOA-036': '9fec4023c46c435035e3863f714cfc58b4d34fc8b54e8b9567705d433a32ebf3', 'QMOA-037': '8e843c4f6dbc17a4109196432537121220753086088cfebfca6c0d1b15da0505', 'QMOA-038': 'b8f49dc49b31a669912fa43c5112fb37c3accaa32e31e9c995d861a19cbcda8c', 'QMOA-039': 'd22a68c0beb8e513f57d608668bd0ad0d07c5e0582649442e9cbf460401641c9', 'QMOA-040': '4a5eab19322fe63d68965845d843578515910988ce9ac7c1cab0109e64a9f5f7', 'QMOA-041': 'f01088928847d8c31983d1c6d769b47be7952590c6d957fcb80960517cf3af75'}
+FINGERPRINTS={'QMOA-001': '2b5b0c652ceb6c880a89217d9374daedaf2d49d2b5eb089c7505dc84cc20a5d7', 'QMOA-002': 'e40bee7020c49953c90d9460d5593ec6981e9b01f4d8ea8d12a612213953fd7b', 'QMOA-003': 'a93c9a882514e80f23fcd60e70745aa5858c3992ca0afec6d5db4854631a5d3f', 'QMOA-004': '358ef2f289811edecf0b077d1bc271fc8081d1605a44672dc362efcf8e4c188d', 'QMOA-005': 'f5966e73ea492223e87f1d6d103b7a739c1de37b741726ac5d9e0c51ec638e38', 'QMOA-006': '99210535f79e9a969e37f30384fec9a4032b2a411ec7560980ee7d8615a944e0', 'QMOA-007': '01c02067f548f3fd556d34c637bbef165f74e68921c148ea170ae4b513933af8', 'QMOA-008': '178b084b3e3ee02896130d843da25fbb3474cec33f7947cdcdf908753c74bbe1', 'QMOA-009': '65e77c7469d4c1e02cd2a5585280bcc80005eb0ca9563c42ec93314e3d21edbf', 'QMOA-010': '171567722797e30e3d18f62ab3d37044f82e6bb32a3e067c66afdad627750bcf', 'QMOA-011': '8d7cb7841e6adcb3902ca8e1f0f3c15ebabbceb465dc888ecb12be37b6111441', 'QMOA-012': 'd2bf7aed7962432e471110117a680374a0f8faadf57dcbf4dc440e9c11a86f48', 'QMOA-013': '974df5698042eb81b9125f17146bc76fdad42fcfec7e733c819ba375e91441dc', 'QMOA-014': 'fa7a74aee3839542682adaa6553265ce83920e4760d3ac08c7abb9f42fa044b9', 'QMOA-015': '7d3aa9b0111a543220d1d4cdb8890acd8c7cf49fd0a05ef9f388dda4160a8e75', 'QMOA-016': '3e88619578be2f1f7f01466772b3288a57b3718ff2d8317f07c7727b0d9cc97e', 'QMOA-017': '9d67c4bb95e52428e8e6e6620d6faef0244e51918481c63e3a1bd088e76a060d', 'QMOA-018': 'e1eb73aef0eccc14756ecd5197adc0e33525661adf80fe1053849415ce636c73', 'QMOA-019': 'b4f824a118e73b91bd6560107763de78c8ee3a062b295bcbb66fd619f45851a9', 'QMOA-020': 'c83ea0dad8689e980e3ab8d6dafc5434c81cfc0fc5aa855064032b3e012f306c', 'QMOA-021': '8368b365e41a09cce77ea79177f53c6e387ada5b470ab53eb8c66d01c571cd43', 'QMOA-022': 'fae8f3f623c2a25be4e1e44739e917675176349f96781b6daebdb844285bad7b', 'QMOA-023': 'fb682d0d0bad5aed9eacd101f5f1e50238f8e213a95aec9cc6bc6379468828a6', 'QMOA-024': '9595d4c02b58d0eb0a7229d3e3495c3ba24a4129405b5ed9330deb8f68bf3beb', 'QMOA-025': 'ce03a8887aa0f33089081d31616f5f33f95f7caa8c9677ae2b239b247b90a51f', 'QMOA-026': '9e3b60ba1362ffb674f1973758dad83f1e89ff8d8cdbe5d60174239784cf38e0', 'QMOA-027': '9683d848510e84398bf83a2fdbff12a3fdf41033abe65e0b649260bf5f22181d', 'QMOA-028': '0933ffaff440774579739112ee9ef531e45eca904a87671f8825415cb846f2e5', 'QMOA-029': '5e0eca46e1234781b021807f98dcdb58bfdba6ee23989779121052358745b61c', 'QMOA-030': 'bd9107670e5e7af7c42f93c481bb8d0e914b1de245c5af40ddd522397298888a', 'QMOA-031': 'ef0c7ae600af1c2332d91083012c6783bf088a78098fa29da6a3fecf75200029', 'QMOA-032': 'a744ed1e77ba2488998b66537ef0d3b96629b7c7e1fcc7d8d00a6938f469bcbd', 'QMOA-033': '197ed41a83eccd4c70a3f9efa2262caeb7d4561bdf3fcdb1ce1e21f6e82b95dd', 'QMOA-034': '0116be5c361afce571968c9df4936bdd2490c1f6d66c0b0325ca8b6b735f4ae4', 'QMOA-035': 'af12b3cf9a394254c7f42a0e8b1db0d90326152bfe423fb0fc9063488b8dd2c0', 'QMOA-036': '9fec4023c46c435035e3863f714cfc58b4d34fc8b54e8b9567705d433a32ebf3', 'QMOA-037': '8e843c4f6dbc17a4109196432537121220753086088cfebfca6c0d1b15da0505', 'QMOA-038': 'b8f49dc49b31a669912fa43c5112fb37c3accaa32e31e9c995d861a19cbcda8c', 'QMOA-039': 'd22a68c0beb8e513f57d608668bd0ad0d07c5e0582649442e9cbf460401641c9', 'QMOA-040': '4a5eab19322fe63d68965845d843578515910988ce9ac7c1cab0109e64a9f5f7', 'QMOA-041': 'f01088928847d8c31983d1c6d769b47be7952590c6d957fcb80960517cf3af75'}
 FINGERPRINTS.update({'QMOA-042': '498faacf0d1d001403e8441ac0de08d5a1710499be7ab3d56e25f6a37bfad75e', 'QMOA-043': '8e0a1e68db801e21178868656336749c95e915445f857be6afc2465be574a9c0', 'QMOA-044': '61d71d0f3fd27a4fd5cd4704959ee959412ecd412df8aba1dcbe41ae9c1b8445', 'QMOA-045': '99f21a2b143b604b1ea061dcfe7fde81e48eaac78bf227c35fdda70213187410', 'QMOA-046': '7ed6fadd519de46d00cdb66eb129a64f26ee96c9e856e25279c7df8672ea12cf', 'QMOA-047': '9c1c85e490ccda1eaf97d60ec29acb8d75468de512ba9ecad989e31d2ce447d9', 'QMOA-048': '0466eae17313d2cda56a12a919d316a747815af0303284b868e2c0fd4d927ce3', 'QMOA-049': '8d57eef535ebe593d3d4093b972ff78f0a279e180a390a4165af0c36db2b35e1', 'QMOA-050': '1d1d7a23aa03b2380c8f866f50dbe87ec56b73e9b67fd585cecaf00a2109c250', 'QMOA-051': 'eeda32de6804867b418c7d953ba9a397fbab507e2f7bcdd6e515e0df4b68aee5', 'QMOA-052': 'ccd1833f1a92ea374bc515b3e7e58f30835f82a954e2f0c0964fadc6caeac74e', 'QMOA-053': 'a6c7ecc4648b27cdc98339a9c881d486e8d8917d6bcd4a4cad7037f6e509f979', 'QMOA-054': 'ad728ef3a4fdfe490bb4b0a2cc195ac0c3cbf97248a316e89f4407ed31a64298', 'QMOA-055': '247edffe710f9aa36de38f5360def43abd767f92ca0b2a256cfcc72a9250337e', 'QMOA-056': 'c75811befb0c82c6246696fd47678f19104f6bbcb70c7d5c7d99724da06aa4e1', 'QMOA-057': 'c16f23e73f70afea534233ccfd96bed6c8aea2d52d6f53d9da52c432b821a3cb'})
 PARTIAL={6:'only the K(g) and known prime-power Latin-square branches',7:'OA field-construction branch only',9:'known OA and square-factor branch only',11:'direct gcd inequality only; iterative extraction not evaluated',13:'exact endpoint; bounded batch search h≤1000 and r≤100 (larger witnesses remain untested)',21:'explicit branches and prime-power Latin-square branch only',26:'one layer per prime; distinct irreducible witness counts only',29:'all q-divisible parties active and minimal feasible prime-power r',40:'sufficient range except ten deficits; outside not classified'}
 PARTIAL.update({
@@ -389,6 +390,13 @@ UNIMPLEMENTED={28:'Hamming-map and disjoint-translate witnesses',31:'full C(k,M)
 
 FINGERPRINTS.update({'QMOA-058': '53425532f01125b1ab260f0e134be01f54caae05f52bc5e6ba9cd55572a25204', 'QMOA-059': '93bb960d86559b38ec13d19b936098d5aade106edb8d0e42d16c635b56bde737', 'QMOA-060': '8eef35b3d77283a6832df1128bcfa22f95a325bc1a030fe4b49f9f6255c92b3c'})
 PARTIAL[59]="Only the adjacent-dimension corollary with known parent existence; other conditional witnesses require manual review."
+# 2 January 2027: refreshed living summaries are matched against the exact
+# R49/V65 ranges linked in QMOA_ARCHIVE_ALIGNMENT_2027-01-02.md.
+# Witness-dependent cases remain deliberately partial or unimplemented.
+PARTIAL[6]="Full R49 bound for the first branch; prime-power Latin-square specialization for the second."
+PARTIAL[7]="R49's explicit OA-existence branch and v=1,2; further OA witnesses not enumerated."
+PARTIAL[21]="Explicit branches including the twice-odd-composite branch; general MOLS witnesses restricted to prime-power construction."
+
 
 def read_json(path,url):
     if path: raw=Path(path).read_bytes()

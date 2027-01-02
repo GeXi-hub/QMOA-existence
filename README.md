@@ -16,6 +16,10 @@ An existence-results archive for heterogeneous quantum mixed orthogonal arrays (
 
 **[Theorem-by-theorem literature coverage](https://gexi-hub.github.io/QMOA-existence-survey/coverage.html)** · [Living literature survey](https://gexi-hub.github.io/QMOA-existence-survey/) · compare exact points and broader source methods; no global priority certification.
 
+## 2 January 2027 — latest English supplements and proof alignment
+
+[Archive alignment and theorem concordance](QMOA_ARCHIVE_ALIGNMENT_2027-01-02.md) · five-, six- and seven-party R49: [preprint](https://gexi-hub.github.io/preprints/xg-2026-004/), [concept DOI](https://doi.org/10.5281/zenodo.25861293), [fixed English supplement v1.1.0](https://doi.org/10.5281/zenodo.25869367) · general heterogeneous uniform states V65: [preprint](https://gexi-hub.github.io/preprints/xg-2026-005/), [concept DOI](https://doi.org/10.5281/zenodo.25861346), [fixed English supplement v1.1.0](https://doi.org/10.5281/zenodo.25870209). The latest ordinary-existence scope and two exact six-party ranges are linked to existing IDs. No new independent theorem IDs, no changed historical DOI.
+
 ## Latest research increment — 29 December 2026
 
 **[QMOA-046: recovered second CRT sufficient branch](https://github.com/GeXi-hub/QMOA-existence/blob/84680e5dfafaf76314a66d26a0c786bbe225a0a8/qmoa-dec29-partial-crt.md)** · For a=pʳc, aB≤q and the specified polynomial conditions, the range extends to m≤pʳB q^(n−2k+2). Example: strength 3 on (m,12,27^[6]) for 2≤m≤4374. This adds the omitted branch to the existing record, not a new theorem ID. [Verifier](https://github.com/GeXi-hub/QMOA-existence/blob/84680e5dfafaf76314a66d26a0c786bbe225a0a8/verify_partial_crt_dec29.py) · [Exact replay](https://github.com/GeXi-hub/QMOA-existence/blob/84680e5dfafaf76314a66d26a0c786bbe225a0a8/qmoa-dec29-partial-crt-verification.txt). Frozen DOI unchanged.

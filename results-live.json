@@ -26,8 +26,9 @@
     "strength": "2",
     "status": "Scoped candidate / overlap",
     "formula": "(a,b,q,q,q)",
-    "summary": "For 2 ≤ a ≤ b ≤ q, any of q = bt with 1 ≤ t ≤ a, (b,q) = (2g,3g) with g ≥ 2, or q dividing ab is sufficient. Equimodular realizations are available.",
-    "proof": "proofs/QMOA-003.md"
+    "summary": "For 2 ≤ a ≤ b ≤ q, any of q = bt with 1 ≤ t ≤ a, (b,q) = (2g,3g) with g ≥ 2, or q dividing ab is sufficient. R49 Theorem 3(1) records necessity and sufficiency for its first two branches. Earlier equimodular properties retain their original proof scope.",
+    "proof": "QMOA_ARCHIVE_ALIGNMENT_2027-01-02.md",
+    "historical_proof": "proofs/QMOA-003.md"
   },
   {
     "id": "QMOA-004",
@@ -36,8 +37,9 @@
     "strength": "2",
     "status": "Scoped candidate / overlap",
     "formula": "(a,ahb,ahq,ahq,ahq)",
-    "summary": "For 2 ≤ a ≤ b ≤ q, g = gcd(b,q), and positive h, the condition b² + q² − abq ≤ g² is sufficient.",
-    "proof": "proofs/QMOA-004.md"
+    "summary": "For 2 ≤ a ≤ b ≤ q, g = gcd(b,q), and positive h, the condition b² + q² − abq ≤ g² is necessary and sufficient (R49 Theorem 3(2)).",
+    "proof": "QMOA_ARCHIVE_ALIGNMENT_2027-01-02.md",
+    "historical_proof": "proofs/QMOA-004.md"
   },
   {
     "id": "QMOA-005",
@@ -46,8 +48,9 @@
     "strength": "2",
     "status": "Scoped candidate / overlap",
     "formula": "(2,ns,(n+1)s,(n+1)s,(n+1)s)",
-    "summary": "Exists for all integers n,s ≥ 2.",
-    "proof": "proofs/QMOA-005.md"
+    "summary": "Exists for all integers n,s ≥ 2. R49 Theorem 3(3) also gives the exact criterion q=b or q−b divides b for (2,b,q,q,q), when 2≤b≤q and gcd(b,q)≥2.",
+    "proof": "QMOA_ARCHIVE_ALIGNMENT_2027-01-02.md",
+    "historical_proof": "proofs/QMOA-005.md"
   },
   {
     "id": "QMOA-006",
@@ -56,8 +59,9 @@
     "strength": "2",
     "status": "Scoped candidate / overlap",
     "formula": "(h,gu,gv,gv,gv); (a,ag,vg,vg,vg)",
-    "summary": "Two sufficient common-factor constructions, subject to the auxiliary bound K(g), quotient–remainder conditions and, where required, orthogonal Latin squares. Consult the exact hypotheses.",
-    "proof": "proofs/QMOA-006.md"
+    "summary": "Two sufficient common-factor constructions. R49 Theorem 3(4)(a) gives the full bound h≤g² with the original lower bounds; (b) retains the quotient–remainder conditions and, where required, orthogonal Latin squares. Earlier equimodular claims retain their original proof scope.",
+    "proof": "QMOA_ARCHIVE_ALIGNMENT_2027-01-02.md",
+    "historical_proof": "proofs/QMOA-006.md"
   },
   {
     "id": "QMOA-007",
@@ -66,8 +70,9 @@
     "strength": "2",
     "status": "Scoped candidate / overlap",
     "formula": "(a,b,q,q,q)",
-    "summary": "Write g = gcd(b,q), u = b/g, v = q/g. For 2 ≤ a ≤ b ≤ q, v = 1 or 2 suffices. For v ≥ 3 require u²+v²−auv ≤ 1, g ≥ a² and an index-one OA(g²,5,g,2).",
-    "proof": "proofs/QMOA-007.md"
+    "summary": "The v=1 or 2 cases exist. Under v≥3, g=gcd(b,q)≥a², u=b/g, v=q/g and the existence of index-one OA(g²,5,g,2), the inequality u²+v²−auv≤1 is necessary and sufficient; g∉{6,10} suffices for the OA under these conditions (R49 Theorem 3(5)).",
+    "proof": "QMOA_ARCHIVE_ALIGNMENT_2027-01-02.md",
+    "historical_proof": "proofs/QMOA-007.md"
   },
   {
     "id": "QMOA-008",
@@ -76,8 +81,9 @@
     "strength": "2",
     "status": "Scoped candidate / overlap",
     "formula": "(m,Qx,Qy,Qz,Qxyz)",
-    "summary": "For Q ≥ 2, 1 ≤ x ≤ y ≤ z and m ≥ 2, z² ≤ m ≤ Q² is necessary. Sufficiency additionally depends on K(Q), z = 1 or the special Q = 2 cases; see the theorem.",
-    "proof": "proofs/QMOA-008.md"
+    "summary": "For Q ≥ 2, 1 ≤ x ≤ y ≤ z and m ≥ 2, existence iff z²≤m≤Q², with m∈{2,4} additionally required for Q=2 (R49 Theorem 4(1)). The expanded ordinary-existence range uses the new proof; earlier equimodular claims retain their original scope.",
+    "proof": "QMOA_ARCHIVE_ALIGNMENT_2027-01-02.md",
+    "historical_proof": "proofs/QMOA-008.md"
   },
   {
     "id": "QMOA-009",
@@ -96,8 +102,9 @@
     "strength": "2",
     "status": "Scoped candidate / overlap",
     "formula": "(m,Q,Q,sQ,tQ)",
-    "summary": "For 2 ≤ s ≤ t, st ≤ m ≤ sQ²/t is necessary. It is sufficient under stated divisibility and parity conditions; a separate square-factor reduction uses K(Q/h).",
-    "proof": "proofs/QMOA-010.md"
+    "summary": "For 2 ≤ s ≤ t, st≤m≤sQ²/t is necessary. Under Q odd or divisible by four and (st)² dividing Q, it is sufficient. R49 Theorem 5(1) also proves the full compatible interval when t=sh² and h divides Q.",
+    "proof": "QMOA_ARCHIVE_ALIGNMENT_2027-01-02.md",
+    "historical_proof": "proofs/QMOA-010.md"
   },
   {
     "id": "QMOA-011",
@@ -206,8 +213,9 @@
     "strength": "2",
     "status": "Scoped candidate / overlap",
     "formula": "(2,q−1,q,q,q)",
-    "summary": "For q ≥ 4, sufficient branches are q ∈ {4,27,33}; 4 divides q and q ≥ 12; odd composite q ≥ 39 with q ≠ 49; or q = hm with h even, m ≥ 3 odd, and three mutually orthogonal Latin squares of order h.",
-    "proof": "proofs/QMOA-021.md"
+    "summary": "For q ≥ 4, sufficient branches are q ∈ {4,27,33}; 4 divides q and q ≥ 12; odd composite q ≥ 39 with q ≠ 49; or q = hm with h even, m ≥ 3 odd, and three mutually orthogonal Latin squares of order h. R49 Theorem 3(6) also states the sufficient branch q=2r, odd composite r not in {9,15,25}.",
+    "proof": "QMOA_ARCHIVE_ALIGNMENT_2027-01-02.md",
+    "historical_proof": "proofs/QMOA-021.md"
   },
   {
     "id": "QMOA-022",
@@ -236,8 +244,9 @@
     "strength": "2",
     "status": "Scoped candidate / overlap",
     "formula": "(a,b,q,q,q,q)",
-    "summary": "For 2 ≤ a ≤ b, sufficient if ab ≤ q², or q ≥ 3, q ≢ 2 mod 4 and b ≤ q². For a = 2, further results include exact b ≤ 2q² under the stated square-factor hypothesis and b ≤ (3q²−q)/2 for odd q ≥ 3.",
-    "proof": "proofs/QMOA-024.md"
+    "summary": "For 2 ≤ a ≤ b, sufficient if ab≤q², or q≥3, q≢2 mod 4 and b≤q². For a=2, exact b≤2q² under the stated square-factor hypothesis and b≤(3q²−q)/2 for odd q≥3. R49 Theorem 7(iv) additionally gives exact ranges 2≤m≤3072 for (m,12,16,16,16,16) and 2≤m≤9375 for (m,15,25,25,25,25).",
+    "proof": "QMOA_ARCHIVE_ALIGNMENT_2027-01-02.md",
+    "historical_proof": "proofs/QMOA-024.md"
   },
   {
     "id": "QMOA-025",
@@ -246,8 +255,9 @@
     "strength": "2",
     "status": "Scoped candidate / overlap",
     "formula": "(m,d,d,q,q,q,q)",
-    "summary": "For q ≥ 3, q ≢ 2 mod 4, 2 ≤ d ≤ q and R ≥ 1, existence holds iff 2 ≤ m ≤ d²q².",
-    "proof": "proofs/QMOA-025.md"
+    "summary": "For q≥3, q≢2 mod 4, 2≤d≤q and R≥1, existence holds iff 2≤m≤d²q². R49 Theorem 8(2) additionally proves ordinary existence for q≥3, m,d≥2 and md²≤q².",
+    "proof": "QMOA_ARCHIVE_ALIGNMENT_2027-01-02.md",
+    "historical_proof": "proofs/QMOA-025.md"
   },
   {
     "id": "QMOA-026",
@@ -276,8 +286,9 @@
     "strength": "k",
     "status": "Scoped candidate / overlap",
     "formula": "(m,d₁,…,dₙ)",
-    "summary": "Overlapping prime-power subsystems and two Hamming-distance labeling maps give sufficient bounds gM ≤ m ≤ gB. The exact layer and disjoint-translate requirements are in the source.",
-    "proof": "proofs/QMOA-028.md"
+    "summary": "Overlapping prime-power subsystems and two Hamming-distance labeling maps give sufficient bounds gM≤m≤gB. V65 Theorem 3 weakens the β separation condition to pairs with equal α when there is one active layer and positive excess ν; all remaining conditions are retained.",
+    "proof": "QMOA_ARCHIVE_ALIGNMENT_2027-01-02.md",
+    "historical_proof": "proofs/QMOA-028.md"
   },
   {
     "id": "QMOA-029",
@@ -346,8 +357,9 @@
     "strength": "2",
     "status": "Scoped candidate / overlap",
     "formula": "(m,aQt,Qs,Qu,QS)",
-    "summary": "With s = a²h and S = tsu, a³h² ≤ m ≤ aK(Q) and a dividing m are sufficient under the source's hypotheses. A square-factor branch relaxes divisibility.",
-    "proof": "proofs/QMOA-035.md"
+    "summary": "With Q≥3, a≥2, h≥1, 2≤t,u≤ah, s=a²h and S=tsu, existence iff a³h²≤m≤aQ² under a dividing m; the divisibility is unnecessary if a=r², r≥2, and r divides u (R49 Theorem 4(2)). Earlier equimodular claims retain their original proof scope.",
+    "proof": "QMOA_ARCHIVE_ALIGNMENT_2027-01-02.md",
+    "historical_proof": "proofs/QMOA-035.md"
   },
   {
     "id": "QMOA-036",

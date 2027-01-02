@@ -96,4 +96,18 @@ class IncrementThird(unittest.TestCase):
         cases=[(58,[17,6,6,6,12],2,True),(58,[4,3,3,3,6],2,False),(58,[3,5,5,5,10],2,False),(59,[2,3,3,3,4,4,4],2,True),(59,[2,2,2,2,3,3,3],2,False),(60,[98,3,7,7,7,7],2,True),(60,[99,3,7,7,7,7],2,False)]
         for i,ds,k,expected in cases:
             self.assertEqual(supported(i,tuple(sorted(ds)),k),expected)
+class JanuaryAlignment(unittest.TestCase):
+    def test_R49_living_ranges(self):
+        cases=[
+            (5,[2,5,5,5,5],True), (5,[2,5,7,7,7],False),
+            (8,[49,14,14,14,14],True), (8,[50,7,7,7,7],False),
+            (10,[4,4,4,8,8],True),
+            (21,[2,41,42,42,42],True),
+            (24,[3072,12,16,16,16,16],True), (24,[3073,12,16,16,16,16],False),
+            (24,[9375,15,25,25,25,25],True), (24,[9376,15,25,25,25,25],False),
+            (25,[2,2,2,6,6,6,6],True),
+        ]
+        for i,ds,expected in cases:
+            self.assertEqual(supported(i,tuple(sorted(ds)),2),expected,(i,ds))
+
 if __name__=='__main__':unittest.main()
